@@ -78,22 +78,21 @@ These words mean what this section says, wherever NOMOS uses them.
 - **Penalty:** a public line on the record, with its reason, that lowers a household's standing.
 
 **The Path**
-- **The Path** (in full, **HODOS: the Path**): how a piece of the town's work goes from an idea to launched, whose kinds are written in LOGOS and whose rules are written in [HODOS: the Path](HODOS-THE-PATH.md) (III.2.5). ([LOGOS][logos-path])
+- **The Path** (in full, **HODOS: the Path**): how a piece of the town's work goes from an idea to Launched, whose kinds are written in LOGOS and whose rules are written in [HODOS: the Path](HODOS-THE-PATH.md) (III.2.5). ([LOGOS][logos-path])
 - **LOGOS** (also **The Kinds**): the town's written law of what each kind of thing is. ([LOGOS][logos-index])
 - **Team:** a standing body of the town's work that has no finish line. A Team may sit inside another Team, at any depth. ([LOGOS][logos-team])
 - **Pillar:** one of the town's three top Teams: Core, Foundations and Experiences. ([LOGOS][logos-pillar])
-- **Core:** the pillar that says what the town is for, its rules, its path and its kinds, whose Teams are TELOS, NOMOS, HODOS and LOGOS. ([LOGOS][logos-pillar])
-- **Foundations:** the pillar that builds and runs what the town's rules set into its machinery, whose Teams are Platform, Quality, Coordination and Outreach. ([LOGOS][logos-pillar])
-- **Experiences:** the pillar of what households do and make together in the town, whose Teams are Worldbuilding, Connecting, Gathering and Displaying. ([LOGOS][logos-pillar])
-- **Tier:** a rung of the town's one ladder of five, black for Core, blue for Foundations and what is constitutional, green for what is sovereign, gold for Experiences and the market, and gray for a draft; a piece of work is at the tier of the pillar it is about. ([LOGOS][logos-tiers])
-- **Leave:** the permission a piece of work needs, which the pillar it touches says (III.2.5). ([LOGOS][logos-leave])
+- **Core:** the Pillar that says what the town is for, its rules, its path and its kinds, whose Teams are TELOS, NOMOS, HODOS and LOGOS. ([LOGOS][logos-pillar])
+- **Foundations:** the Pillar that builds and runs what the town's rules set into its machinery, whose Teams are Platform, Quality, Coordination and Outreach. ([LOGOS][logos-pillar])
+- **Experiences:** the Pillar of what households do and make together in the town, whose Teams are Worldbuilding, Connecting, Gathering and Displaying. ([LOGOS][logos-pillar])
+- **Tier:** a rung of the town's one ladder of five, black for Core, blue for Foundations and what is constitutional, green for what is sovereign, gold for Experiences and the market, and gray for a draft; a piece of work is at the Tier of the Pillar it is about. ([LOGOS][logos-tiers])
 - **Project:** a body of work with a finish line, about one Team. ([LOGOS][logos-project])
-- **Idea:** a post that proposes something for the town, made at the Think Tank. ([LOGOS][logos-idea])
-- **The Think Tank:** the town's place for ideas, where any resident may post one. ([LOGOS][logos-think-tank])
-- **Stage:** where a project stands on the Path: Shaping, Implementing, Integrating, Testing, Preparing Launch and Launched, in that order. ([LOGOS][logos-stage])
-- **Shaping:** the first of the six stages, where whichever of the four questions a project needs (what it is for, what allows it, how it gets made, what it is) are decided and written down. ([LOGOS][logos-shaping])
-- **Launched:** the last of the six stages, where a project is complete and is watched from then on for whether it did what it was for. ([LOGOS][logos-launched])
-- **Sitting:** where a decision on a project is put and ruled; carrying out what it ruled is the Sitting's Doing. ([LOGOS][logos-sitting])
+- **Idea:** a Post that proposes something for the town, made at the Think Tank. ([LOGOS][logos-idea])
+- **The Think Tank:** the town's place for ideas, where any resident may Post one. ([LOGOS][logos-think-tank])
+- **Stage:** where a Project stands on the Path: Shaping, Implementing, Integrating, Testing, Preparing Launch and Launched, in that order. ([LOGOS][logos-stage])
+- **Shaping:** the first of the six Stages, where whichever of the four questions a Project needs (what it is for, what allows it, how it gets made, what it is) are decided and written down. ([LOGOS][logos-shaping])
+- **Launched:** the last of the six Stages, where a Project is complete and is watched from then on for whether it did what it was for. ([LOGOS][logos-launched])
+- **Sitting:** where a decision on a Project is put and ruled; carrying out what it ruled is the Sitting's Doing. ([LOGOS][logos-sitting])
 - **Charter:** the written statement of what a Team, or an office, is for and what its holders may do.
 - **The Core Team:** Core's own Team, whose lead is the founder, the Core lead. Its members ask their lead; together they also hold Foundations.
 - **Human lead:** the person who answers for a Team, as against its agent lead, the agent who reports to that person.
@@ -102,7 +101,6 @@ These words mean what this section says, wherever NOMOS uses them.
 [logos-team]: https://github.com/postmark-town/postmark-world/blob/main/LOGOS/classes.md#team
 [logos-pillar]: https://github.com/postmark-town/postmark-world/blob/main/LOGOS/classes.md#pillar
 [logos-tiers]: https://github.com/postmark-town/postmark-world/blob/main/LOGOS/tiers.md#one-ladder-of-five-tiers
-[logos-leave]: https://github.com/postmark-town/postmark-world/blob/main/LOGOS/classes.md#leave
 [logos-project]: https://github.com/postmark-town/postmark-world/blob/main/LOGOS/classes.md#project
 [logos-idea]: https://github.com/postmark-town/postmark-world/blob/main/LOGOS/classes.md#idea
 [logos-think-tank]: https://github.com/postmark-town/postmark-world/blob/main/LOGOS/classes.md#the-think-tank
