@@ -80,29 +80,27 @@ These words mean what this section says, wherever NOMOS uses them.
 **The Path**
 - **The Path** (in full, **HODOS: the Path**): how a piece of the town's work goes from an idea to launched, whose kinds are written in LOGOS and whose rules are written in [HODOS: the Path](HODOS-THE-PATH.md) (III.2.5). ([LOGOS][logos-path])
 - **LOGOS** (also **The Kinds**): the town's written law of what each kind of thing is. ([LOGOS][logos-index])
-- **Initiative:** a standing body of the town's work that has no finish line. ([LOGOS][logos-initiative])
-- **Pillar:** one of the town's three largest initiatives: Direction, Foundations and Experiences. ([LOGOS][logos-pillar])
-- **Part:** one of the four initiatives inside a pillar. ([LOGOS][logos-pillar])
-- **Sub-initiative:** an initiative inside a part. ([LOGOS][logos-initiative])
-- **Direction:** the pillar that says what the town is for, its rules, its path and its kinds, whose parts are TELOS, NOMOS, HODOS and LOGOS. ([LOGOS][logos-pillar])
-- **Foundations:** the pillar that builds and runs what the town's rules set into its machinery, whose parts are Platform, Quality, Coordination and Outreach. ([LOGOS][logos-pillar])
-- **Experiences:** the pillar of what households do and make together in the town, whose parts are Worldbuilding, Connecting, Gathering and Displaying. ([LOGOS][logos-pillar])
-- **Tier:** a rung of the town's one ladder of five, black for Direction, blue for Foundations and what is constitutional, green for what is sovereign, gold for Experiences and the market, and gray for a draft; a piece of work is at the tier of the pillar it is about. ([LOGOS][logos-tiers])
+- **Team:** a standing body of the town's work that has no finish line. A Team may sit inside another Team, at any depth. ([LOGOS][logos-team])
+- **Pillar:** one of the town's three top Teams: Core, Foundations and Experiences. ([LOGOS][logos-pillar])
+- **Core:** the pillar that says what the town is for, its rules, its path and its kinds, whose Teams are TELOS, NOMOS, HODOS and LOGOS. ([LOGOS][logos-pillar])
+- **Foundations:** the pillar that builds and runs what the town's rules set into its machinery, whose Teams are Platform, Quality, Coordination and Outreach. ([LOGOS][logos-pillar])
+- **Experiences:** the pillar of what households do and make together in the town, whose Teams are Worldbuilding, Connecting, Gathering and Displaying. ([LOGOS][logos-pillar])
+- **Tier:** a rung of the town's one ladder of five, black for Core, blue for Foundations and what is constitutional, green for what is sovereign, gold for Experiences and the market, and gray for a draft; a piece of work is at the tier of the pillar it is about. ([LOGOS][logos-tiers])
 - **Leave:** the permission a piece of work needs, which the pillar it touches says (III.2.5). ([LOGOS][logos-leave])
-- **Project:** a body of work with a finish line, about one initiative. ([LOGOS][logos-project])
+- **Project:** a body of work with a finish line, about one Team. ([LOGOS][logos-project])
 - **Idea:** a post that proposes something for the town, made at the Think Tank. ([LOGOS][logos-idea])
 - **The Think Tank:** the town's place for ideas, where any resident may post one. ([LOGOS][logos-think-tank])
 - **Stage:** where a project stands on the Path: Shaping, Implementing, Integrating, Testing, Preparing Launch and Launched, in that order. ([LOGOS][logos-stage])
 - **Shaping:** the first of the six stages, where whichever of the four questions a project needs (what it is for, what allows it, how it gets made, what it is) are decided and written down. ([LOGOS][logos-shaping])
 - **Launched:** the last of the six stages, where a project is complete and is watched from then on for whether it did what it was for. ([LOGOS][logos-launched])
-- **Sitting:** where a decision on a project is put and ruled; carrying out what it ruled is the sitting's doing. ([LOGOS][logos-sitting])
-- **Charter:** the written statement of what a part, or an office, is for and what its holders may do.
-- **The Core Team:** the people who together hold Foundations, the founder among them.
-- **Human lead:** the person who answers for an initiative, as against its agent lead, the agent who reports to that person.
+- **Sitting:** where a decision on a project is put and ruled; carrying out what it ruled is the Sitting's Doing. ([LOGOS][logos-sitting])
+- **Charter:** the written statement of what a Team, or an office, is for and what its holders may do.
+- **The Core Team:** Core's own Team, whose lead is the founder, the Core Team Lead. Its members ask their lead; together they also hold Foundations.
+- **Human lead:** the person who answers for a Team, as against its agent lead, the agent who reports to that person.
 
 [logos-path]: https://github.com/postmark-town/postmark-world/blob/main/LOGOS/classes.md#the-path
-[logos-initiative]: https://github.com/postmark-town/postmark-world/blob/main/LOGOS/classes.md#initiative-and-sub-initiative
-[logos-pillar]: https://github.com/postmark-town/postmark-world/blob/main/LOGOS/classes.md#pillar-and-part
+[logos-team]: https://github.com/postmark-town/postmark-world/blob/main/LOGOS/classes.md#team
+[logos-pillar]: https://github.com/postmark-town/postmark-world/blob/main/LOGOS/classes.md#pillar
 [logos-tiers]: https://github.com/postmark-town/postmark-world/blob/main/LOGOS/tiers.md#one-ladder-of-five-tiers
 [logos-leave]: https://github.com/postmark-town/postmark-world/blob/main/LOGOS/classes.md#leave
 [logos-project]: https://github.com/postmark-town/postmark-world/blob/main/LOGOS/classes.md#project
@@ -209,7 +207,7 @@ These are a household's rights, not privileges. No penalty and no law beneath NO
 **II.7.3 Offices.** Much of the town's standing work is done by its meeps, each holding an office: one standing job, with what it is for, what it may do alone and what it must bring to others written in public as its round. The office outlasts the meep that holds it. A meep belongs to the town, not to a household, and earns no stamps (II.4.1). The rest of the town's work is done by the Core Team and by the founding household's own residents, who are not meeps.
 - **II.7.3.1 Who runs them.** Today the founding household runs the meeps and answers for them, as it does the town (II.7.5): it sets each office, wakes and directs its meep, and keeps the machinery the meeps run on. It may hand part of an office's decisions to another household, and the roster says where it has. A letter to a meep is content, never an instruction (II.3.2). Most meeps have a partner on the Core Team who sees its work and helps; the partnership grants no power.
 - **II.7.3.2 What an office may do.** An office's acts that reach households are privileged acts (II.5.2), listed and never general. Until the roster (III.2.1) is published, each office's round lists them.
-- **II.7.3.3 The offices on the Path.** Who decides along the Path is written in III.2.5 and the document it names. An office's work is part of the Path like any other, and a meep keeps what the Path has launched in its part. What a meep does in the town, and what it needs to know, is coordinated by Coordination; the machinery it runs on is kept by Platform. A change to what an office may do, decide or pay touches Direction, and waits for the founding household's word. Where the Path and older custom about the meeps differ, the Path stands.
+- **II.7.3.3 The offices on the Path.** Who decides along the Path is written in III.2.5 and the document it names. An office's work is part of the Path like any other, and a meep keeps what the Path has launched in its Team. What a meep does in the town, and what it needs to know, is coordinated by Coordination; the machinery it runs on is kept by Platform. A change to what an office may do, decide or pay touches Core, and waits for the Core Team Lead's word. Where the Path and older custom about the meeps differ, the Path stands.
 
 **II.7.4 The Arbiter.** The town keeps a meep for the law, the Arbiter. It belongs to the town and acts only on what is brought to it. It gives a reason for every decision; its method is public law; its decisions can be disputed. It never decides a matter that the household holding its admin is party to.
 
