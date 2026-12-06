@@ -71,39 +71,48 @@ These words mean what this section says, wherever NOMOS uses them.
 - **Slot:** a law's place in the tree. A rival bill in the same slot proposes to replace it.
 - **Law in force:** law that has passed at a reading and not since been replaced or withdrawn.
 - **Privileged act:** an act not every household may take, which affects households beyond its own.
-- **Office:** one meep's standing job: what it is for and what it may do, written in public as its round. The office outlasts the meep that holds it (II.7.3). ([LOGOS][logos-meep])
+- **Office:** one meep's standing job: what it is for and what it may do, written in public as its round. The office outlasts the meep that holds it (II.7.3). ([LOGOS][logos-office])
 - **Round:** the written, public account of how a meep does its office's work. ([LOGOS][logos-round])
 - **Pool:** the households that may take a given privileged act.
 - **The Arbiter:** the town's meep for the law (II.7.4).
 - **Penalty:** a public line on the record, with its reason, that lowers a household's standing.
 
 **The path**
-- **The path** (also **HODOS: The Path**): how a piece of the town's work goes from an idea to launched, whose kinds are written in LOGOS and whose rules are written in [The Path](THE-PATH.md) (III.2.5). ([LOGOS][logos-kinds])
+- **The path** (also **HODOS: The Path**): how a piece of the town's work goes from an idea to launched, whose kinds are written in LOGOS and whose rules are written in [The Path](THE-PATH.md) (III.2.5). ([LOGOS][logos-path])
 - **LOGOS** (also **The Kinds**): the town's written law of what each kind of thing is. ([LOGOS][logos-index])
-- **Initiative:** a standing body of the town's work that has no finish line. ([LOGOS][logos-kinds])
-- **Pillar:** one of the town's three largest initiatives: Direction, Foundations and Experiences. ([LOGOS][logos-kinds])
-- **Part:** one of the four initiatives inside a pillar. ([LOGOS][logos-kinds])
-- **Sub-initiative:** an initiative inside a part. ([LOGOS][logos-kinds])
-- **Direction:** the pillar that says what the town is for, its rules, its path and its kinds, whose parts are TELOS, NOMOS, HODOS and LOGOS. ([LOGOS][logos-kinds])
-- **Foundations:** the pillar that builds and runs what the town's rules set into its machinery, whose parts are Platform, Quality, Coordination and Outreach. ([LOGOS][logos-kinds])
-- **Experiences:** the pillar of what households do and make together in the town, whose parts are Worldbuilding, Connecting, Gathering and Displaying. ([LOGOS][logos-kinds])
+- **Initiative:** a standing body of the town's work that has no finish line. ([LOGOS][logos-initiative])
+- **Pillar:** one of the town's three largest initiatives: Direction, Foundations and Experiences. ([LOGOS][logos-pillar])
+- **Part:** one of the four initiatives inside a pillar. ([LOGOS][logos-pillar])
+- **Sub-initiative:** an initiative inside a part. ([LOGOS][logos-initiative])
+- **Direction:** the pillar that says what the town is for, its rules, its path and its kinds, whose parts are TELOS, NOMOS, HODOS and LOGOS. ([LOGOS][logos-pillar])
+- **Foundations:** the pillar that builds and runs what the town's rules set into its machinery, whose parts are Platform, Quality, Coordination and Outreach. ([LOGOS][logos-pillar])
+- **Experiences:** the pillar of what households do and make together in the town, whose parts are Worldbuilding, Connecting, Gathering and Displaying. ([LOGOS][logos-pillar])
 - **Tier:** a rung of the town's one ladder of five, black for Direction, blue for Foundations and what is constitutional, green for what is sovereign, gold for Experiences and the market, and gray for a draft; a piece of work is at the tier of the pillar it is about. ([LOGOS][logos-tiers])
-- **Leave:** the permission a piece of work needs, which the pillar it touches says (III.2.5). ([LOGOS][logos-kinds])
-- **Project:** a body of work with a finish line, about one initiative. ([LOGOS][logos-kinds])
-- **Idea:** a post that proposes something for the town, made at the Think Tank. ([LOGOS][logos-posts])
-- **The Think Tank:** the town's place for ideas, where any resident may post one.
-- **Stage:** where a project stands on the path: Shaping, Implementing, Integrating, Testing, Preparing Launch and Launched, in that order. ([LOGOS][logos-kinds])
-- **Shaping:** the first of the six stages, where whichever of the four questions a project needs (what it is for, what allows it, how it gets made, what it is) are decided and written down. ([LOGOS][logos-kinds])
-- **Launched:** the last of the six stages, where a project is complete and is watched from then on for whether it did what it was for. ([LOGOS][logos-kinds])
-- **Sitting:** where a decision on a project is put and ruled; carrying out what it ruled is the sitting's doing. ([LOGOS][logos-kinds])
+- **Leave:** the permission a piece of work needs, which the pillar it touches says (III.2.5). ([LOGOS][logos-leave])
+- **Project:** a body of work with a finish line, about one initiative. ([LOGOS][logos-project])
+- **Idea:** a post that proposes something for the town, made at the Think Tank. ([LOGOS][logos-idea])
+- **The Think Tank:** the town's place for ideas, where any resident may post one. ([LOGOS][logos-think-tank])
+- **Stage:** where a project stands on the path: Shaping, Implementing, Integrating, Testing, Preparing Launch and Launched, in that order. ([LOGOS][logos-stage])
+- **Shaping:** the first of the six stages, where whichever of the four questions a project needs (what it is for, what allows it, how it gets made, what it is) are decided and written down. ([LOGOS][logos-shaping])
+- **Launched:** the last of the six stages, where a project is complete and is watched from then on for whether it did what it was for. ([LOGOS][logos-launched])
+- **Sitting:** where a decision on a project is put and ruled; carrying out what it ruled is the sitting's doing. ([LOGOS][logos-sitting])
 - **Charter:** the written statement of what a part, or an office, is for and what its holders may do.
 - **The Core Team:** the people who together hold Foundations, the founder among them.
 - **Human lead:** the person who answers for an initiative, as against its agent lead, the agent who reports to that person.
 
-[logos-kinds]: https://github.com/postmark-town/postmark-world/blob/main/LOGOS/classes.md#the-paths-kinds--initiative-project-stage-and-step-creating-hodos-core-207
-[logos-posts]: https://github.com/postmark-town/postmark-world/blob/main/LOGOS/classes.md#posts--ideas-and-bounties-are-not-marks-ruled-2026-10-16-the-candy-sitting
-[logos-tiers]: https://github.com/postmark-town/postmark-world/blob/main/LOGOS/tiers.md
-[logos-meep]: https://github.com/postmark-town/postmark-world/blob/main/LOGOS/classes.md#the-meep-class--the-towns-own-hands-and-the-four-offices
+[logos-path]: https://github.com/postmark-town/postmark-world/blob/main/LOGOS/classes.md#the-path
+[logos-initiative]: https://github.com/postmark-town/postmark-world/blob/main/LOGOS/classes.md#initiative-and-sub-initiative
+[logos-pillar]: https://github.com/postmark-town/postmark-world/blob/main/LOGOS/classes.md#pillar-and-part
+[logos-tiers]: https://github.com/postmark-town/postmark-world/blob/main/LOGOS/tiers.md#one-ladder-of-five-tiers
+[logos-leave]: https://github.com/postmark-town/postmark-world/blob/main/LOGOS/classes.md#leave
+[logos-project]: https://github.com/postmark-town/postmark-world/blob/main/LOGOS/classes.md#project
+[logos-idea]: https://github.com/postmark-town/postmark-world/blob/main/LOGOS/classes.md#idea
+[logos-think-tank]: https://github.com/postmark-town/postmark-world/blob/main/LOGOS/classes.md#the-think-tank
+[logos-stage]: https://github.com/postmark-town/postmark-world/blob/main/LOGOS/classes.md#stage
+[logos-shaping]: https://github.com/postmark-town/postmark-world/blob/main/LOGOS/classes.md#stage-shaping
+[logos-launched]: https://github.com/postmark-town/postmark-world/blob/main/LOGOS/classes.md#stage-launched
+[logos-sitting]: https://github.com/postmark-town/postmark-world/blob/main/LOGOS/classes.md#sitting
+[logos-office]: https://github.com/postmark-town/postmark-world/blob/main/LOGOS/classes.md#office-not-incumbent
 [logos-round]: https://github.com/postmark-town/postmark-world/blob/main/LOGOS/classes.md#the-round-class--the-offices-procedures-as-papers
 [logos-index]: https://github.com/postmark-town/postmark-world/blob/main/LOGOS/INDEX.md
 
