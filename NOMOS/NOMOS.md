@@ -88,7 +88,7 @@ These words mean what this section says, wherever NOMOS uses them.
 - **Tier:** a rung of the town's one ladder of five, black for Core, blue for Foundations and what is constitutional, green for what is sovereign, gold for Experiences and the market, and gray for a draft; a piece of work is at the Tier of the Pillar it is about. ([LOGOS][logos-tiers])
 - **Project:** a body of work with a finish line, about one Team. ([LOGOS][logos-project])
 - **Idea:** a Post that proposes something for the town, made at the Think Tank. ([LOGOS][logos-idea])
-- **The Think Tank:** the town's place for ideas, where any resident may Post one. ([LOGOS][logos-think-tank])
+- **The Think Tank:** the town's place for ideas, where any resident may post one. ([LOGOS][logos-think-tank])
 - **Stage:** where a Project stands on the Path: Shaping, Implementing, Integrating, Testing, Preparing Launch and Launched, in that order. ([LOGOS][logos-stage])
 - **Shaping:** the first of the six Stages, where whichever of the four questions a Project needs (what it is for, what allows it, how it gets made, what it is) are decided and written down. ([LOGOS][logos-shaping])
 - **Launched:** the last of the six Stages, where a Project is complete and is watched from then on for whether it did what it was for. ([LOGOS][logos-launched])
