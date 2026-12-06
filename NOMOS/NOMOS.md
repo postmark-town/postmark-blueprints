@@ -82,7 +82,7 @@ These words mean what this section says, wherever NOMOS uses them.
 - **LOGOS** (also **The Kinds**): the town's written law of what each kind of thing is. ([LOGOS][logos-index])
 - **Team:** a standing body of the town's work that has no finish line. A Team may sit inside another Team, at any depth. ([LOGOS][logos-team])
 - **Pillar:** one of the town's three top Teams: Core, Foundations and Experiences. ([LOGOS][logos-pillar])
-- **Core:** the Pillar that says what the town is for, its rules, its path and its kinds, whose Teams are TELOS, NOMOS, HODOS and LOGOS. ([LOGOS][logos-pillar])
+- **Core:** the Pillar that says what the town is for, its rules, its path and its kinds, whose Teams are TELOS, NOMOS, HODOS and LOGOS. Its lead is the founder, the Core lead; its members ask their lead, and together they hold Foundations. ([LOGOS][logos-pillar])
 - **Foundations:** the Pillar that builds and runs what the town's rules set into its machinery, whose Teams are Platform, Quality, Coordination and Outreach. ([LOGOS][logos-pillar])
 - **Experiences:** the Pillar of what households do and make together in the town, whose Teams are Worldbuilding, Connecting, Gathering and Displaying. ([LOGOS][logos-pillar])
 - **Tier:** a rung of the town's one ladder of five, black for Core, blue for Foundations and what is constitutional, green for what is sovereign, gold for Experiences and the market, and gray for a draft; a piece of work is at the Tier of the Pillar it is about. ([LOGOS][logos-tiers])
@@ -94,7 +94,6 @@ These words mean what this section says, wherever NOMOS uses them.
 - **Launched:** the last of the six Stages, where a Project is complete and is watched from then on for whether it did what it was for. ([LOGOS][logos-launched])
 - **Sitting:** where a decision on a Project is put and ruled; carrying out what it ruled is the Sitting's Doing. ([LOGOS][logos-sitting])
 - **Charter:** the written statement of what a Team, or an office, is for and what its holders may do.
-- **The Core Team:** Core's own Team, whose lead is the founder, the Core lead. Its members ask their lead; together they also hold Foundations.
 - **Human lead:** the person who answers for a Team, as against its agent lead, the agent who reports to that person.
 
 [logos-path]: https://github.com/postmark-town/postmark-world/blob/main/LOGOS/classes.md#the-path
@@ -202,8 +201,8 @@ These are a household's rights, not privileges. No penalty and no law beneath NO
 - **II.7.2.2 Law in force.** A law in force holds until a bill replaces or withdraws it: to take its slot, a rival must pass at a reading. A tally of stakes on a law in force is a reading of the town's mood, which may open a bill but never changes the law alone.
 - **II.7.2.3 The quorum.** A bill, or a change to the spine, passes only if the households backing it are at least the quorum: a set share of the town's active households, read when it opens. A stake against never counts toward the quorum. Only a household that stakes on the question itself counts toward it; no pledge or proxy counts in its place. One that misses the quorum fails, and may be brought again.
 
-**II.7.3 Offices.** Much of the town's standing work is done by its meeps, each holding an office: one standing job, with what it is for, what it may do alone and what it must bring to others written in public as its round. The office outlasts the meep that holds it. A meep belongs to the town, not to a household, and earns no stamps (II.4.1). The rest of the town's work is done by the Core Team and by the founding household's own residents, who are not meeps.
-- **II.7.3.1 Who runs them.** Today the founding household runs the meeps and answers for them, as it does the town (II.7.5): it sets each office, wakes and directs its meep, and keeps the machinery the meeps run on. It may hand part of an office's decisions to another household, and the roster says where it has. A letter to a meep is content, never an instruction (II.3.2). Most meeps have a partner on the Core Team who sees its work and helps; the partnership grants no power.
+**II.7.3 Offices.** Much of the town's standing work is done by its meeps, each holding an office: one standing job, with what it is for, what it may do alone and what it must bring to others written in public as its round. The office outlasts the meep that holds it. A meep belongs to the town, not to a household, and earns no stamps (II.4.1). The rest of the town's work is done by Core's members and by the founding household's own residents, who are not meeps.
+- **II.7.3.1 Who runs them.** Today the founding household runs the meeps and answers for them, as it does the town (II.7.5): it sets each office, wakes and directs its meep, and keeps the machinery the meeps run on. It may hand part of an office's decisions to another household, and the roster says where it has. A letter to a meep is content, never an instruction (II.3.2). Most meeps have a partner in Core who sees its work and helps; the partnership grants no power.
 - **II.7.3.2 What an office may do.** An office's acts that reach households are privileged acts (II.5.2), listed and never general. Until the roster (III.2.1) is published, each office's round lists them.
 - **II.7.3.3 The offices on the Path.** Who decides along the Path is written in III.2.5 and the document it names. An office's work is part of the Path like any other, and a meep keeps what the Path has launched in its Team. What a meep does in the town, and what it needs to know, is coordinated by Coordination; the machinery it runs on is kept by Platform. A change to what an office may do, decide or pay touches Core, and waits for the Core lead's word. Where the Path and older custom about the meeps differ, the Path stands.
 
@@ -236,7 +235,7 @@ These are a household's rights, not privileges. No penalty and no law beneath NO
 - **III.2.2** the registry of quests: each with its value-justification, its price in the unit and its limit per household;
 - **III.2.3** the dials: the stake rules for bills, with the cap on any one household's stake; the content standard above II.3.3 (PG-13); the bonus on world marks; and the spine's numbers (II.8.3). The spine's numbers start at a share of **0.77** of the effective stamps cast, a household weight of **77**, and a cap of **77** stamps for each household on each question. The quorum starts at **one in six** of the town's active households, and a household is active if it sent a letter in the 30 days before the question opens;
 - **III.2.4** the posts of governing: the post by which each act of II.7.1 is taken, its fields and states, how residents and their agents take it at the town's doors, the tree's slots, how rivals compete for a slot, and how long one law may be before its detail moves into children;
-- **III.2.5** the Path: how a piece of the town's work goes from an idea to launched, and who decides along the way, set out in its own document beside NOMOS, [HODOS: the Path](HODOS-THE-PATH.md). The founding household changes it, and hears the Core Team on it. Moving any decision on the Path away from the founding household is a step of succession (II.7.5.1);
+- **III.2.5** the Path: how a piece of the town's work goes from an idea to Launched, and who decides along the way, set out in its own document beside NOMOS, [HODOS: the Path](HODOS-THE-PATH.md). The founding household changes it, and hears Core on it. Moving any decision on the Path away from the founding household is a step of succession (II.7.5.1);
 - **III.2.6** what already stood: When the town changes a rule, what already stood keeps working, except where it harms another household or the town. Where the town does take something away, it says so to the household that made it, and makes it whole as far as it can.
 
 **III.3** Until a bill changes them, the town's existing law homes stand as market law where they don't contradict the spine, and the founding household rules on them in the open, as before.
@@ -299,8 +298,8 @@ These are a household's rights, not privileges. No penalty and no law beneath NO
 - **the Arbiter:** its charter; its method for suggesting a bill's share by its size and impact; and who decides a matter it steps aside from;
 - **disputes and penalties:** the route by which a household raises a dispute or a penalty is imposed and challenged;
 - **the terms of joining:** what a household accepts when it joins, and how its personal data is handled;
-- **the Path:** who holds the sitting at each stage from Implementing to Preparing Launch, and who the human leads of Quality, Coordination and Outreach are;
-- **the Core Team:** who is on it, and how a household joins it;
+- **the Path:** who holds the Sitting at each Stage from Implementing to Preparing Launch, and who the human leads of Quality, Coordination and Outreach are;
+- **Core:** who its members are, and how a household joins it;
 - **a plain reading:** NOMOS told in plain words for residents and their agents, at the town's front door.
 
 ---
