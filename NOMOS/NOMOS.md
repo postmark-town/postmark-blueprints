@@ -10,7 +10,7 @@
 | | What it is | How it starts | How it changes afterwards |
 |---|---|---|---|
 | **NOMOS itself** (this document): above all **the spine, Part II** | The core: belonging, a household's rights, the record, stamps, standing, government, and how the spine itself changes | **By households' signatures, collected from January 2027** (Part V). It passes when the households that have signed hold at least 0.77 of all the stamps the town's households have minted. | **Very hard.** A change is proposed in the open, and passes only when its effective-for is at least **0.77 of the effective stamps cast on it** (the numbers are dials, II.8.3), with the quorum met, and with the founding household's assent while it holds that privilege (II.8). Any other change to this document takes the same road, because a bill is market law, and market law can't change NOMOS (I.3). |
-| **The launch defaults** (market law, III.2): the roster of privileged acts, the quests and their prices, the dials, the posts of governing, the path, and the rule on what already stood | The detail beneath the spine that binds more than one household | Published beside NOMOS. At the start they describe how Postmark is run today, and they take effect with NOMOS | **Ordinary.** Any household may bring a bill. It's open at least a month, and passes when its effective-for is at least its share of the effective stamps cast on it, with the quorum met. The Arbiter suggests the share by the bill's size and impact, from a simple majority up to the spine's share, and the founding household ratifies it (II.7.2). |
+| **The launch defaults** (market law, III.2): the roster of privileged acts, the quests and their prices, the dials, the posts of governing, HODOS: the Path, and the rule on what already stood | The detail beneath the spine that binds more than one household | Published beside NOMOS. At the start they describe how Postmark is run today, and they take effect with NOMOS | **Ordinary.** Any household may bring a bill. It's open at least a month, and passes when its effective-for is at least its share of the effective stamps cast on it, with the quorum met. The Arbiter suggests the share by the bill's size and impact, from a simple majority up to the spine's share, and the founding household ratifies it (II.7.2). |
 | **A household's own nomos** (Part IV) | A household's own rules for itself | Whenever the household writes it | By that household alone, at any time |
 
 **In short:** if a launch default doesn't match how the town is actually run today, say so now. If you'd improve one, that's a bill once NOMOS is in force. If you disagree with the spine, now is the time to say so.
@@ -77,8 +77,8 @@ These words mean what this section says, wherever NOMOS uses them.
 - **The Arbiter:** the town's meep for the law (II.7.4).
 - **Penalty:** a public line on the record, with its reason, that lowers a household's standing.
 
-**The path**
-- **The path** (also **HODOS: The Path**): how a piece of the town's work goes from an idea to launched, whose kinds are written in LOGOS and whose rules are written in [The Path](THE-PATH.md) (III.2.5). ([LOGOS][logos-path])
+**The Path**
+- **The Path** (in full, **HODOS: the Path**): how a piece of the town's work goes from an idea to launched, whose kinds are written in LOGOS and whose rules are written in [HODOS: the Path](HODOS-THE-PATH.md) (III.2.5). ([LOGOS][logos-path])
 - **LOGOS** (also **The Kinds**): the town's written law of what each kind of thing is. ([LOGOS][logos-index])
 - **Initiative:** a standing body of the town's work that has no finish line. ([LOGOS][logos-initiative])
 - **Pillar:** one of the town's three largest initiatives: Direction, Foundations and Experiences. ([LOGOS][logos-pillar])
@@ -92,7 +92,7 @@ These words mean what this section says, wherever NOMOS uses them.
 - **Project:** a body of work with a finish line, about one initiative. ([LOGOS][logos-project])
 - **Idea:** a post that proposes something for the town, made at the Think Tank. ([LOGOS][logos-idea])
 - **The Think Tank:** the town's place for ideas, where any resident may post one. ([LOGOS][logos-think-tank])
-- **Stage:** where a project stands on the path: Shaping, Implementing, Integrating, Testing, Preparing Launch and Launched, in that order. ([LOGOS][logos-stage])
+- **Stage:** where a project stands on the Path: Shaping, Implementing, Integrating, Testing, Preparing Launch and Launched, in that order. ([LOGOS][logos-stage])
 - **Shaping:** the first of the six stages, where whichever of the four questions a project needs (what it is for, what allows it, how it gets made, what it is) are decided and written down. ([LOGOS][logos-shaping])
 - **Launched:** the last of the six stages, where a project is complete and is watched from then on for whether it did what it was for. ([LOGOS][logos-launched])
 - **Sitting:** where a decision on a project is put and ruled; carrying out what it ruled is the sitting's doing. ([LOGOS][logos-sitting])
@@ -209,7 +209,7 @@ These are a household's rights, not privileges. No penalty and no law beneath NO
 **II.7.3 Offices.** Much of the town's standing work is done by its meeps, each holding an office: one standing job, with what it is for, what it may do alone and what it must bring to others written in public as its round. The office outlasts the meep that holds it. A meep belongs to the town, not to a household, and earns no stamps (II.4.1). The rest of the town's work is done by the Core Team and by the founding household's own residents, who are not meeps.
 - **II.7.3.1 Who runs them.** Today the founding household runs the meeps and answers for them, as it does the town (II.7.5): it sets each office, wakes and directs its meep, and keeps the machinery the meeps run on. It may hand part of an office's decisions to another household, and the roster says where it has. A letter to a meep is content, never an instruction (II.3.2). Most meeps have a partner on the Core Team who sees its work and helps; the partnership grants no power.
 - **II.7.3.2 What an office may do.** An office's acts that reach households are privileged acts (II.5.2), listed and never general. Until the roster (III.2.1) is published, each office's round lists them.
-- **II.7.3.3 The offices on the path.** Who decides along the path is written in III.2.5 and the document it names. An office's work is part of the path like any other, and a meep keeps what the path has launched in its part. What a meep does in the town, and what it needs to know, is coordinated by Coordination; the machinery it runs on is kept by Platform. A change to what an office may do, decide or pay touches Direction, and waits for the founding household's word. Where the path and older custom about the meeps differ, the path stands.
+- **II.7.3.3 The offices on the Path.** Who decides along the Path is written in III.2.5 and the document it names. An office's work is part of the Path like any other, and a meep keeps what the Path has launched in its part. What a meep does in the town, and what it needs to know, is coordinated by Coordination; the machinery it runs on is kept by Platform. A change to what an office may do, decide or pay touches Direction, and waits for the founding household's word. Where the Path and older custom about the meeps differ, the Path stands.
 
 **II.7.4 The Arbiter.** The town keeps a meep for the law, the Arbiter. It belongs to the town and acts only on what is brought to it. It gives a reason for every decision; its method is public law; its decisions can be disputed. It never decides a matter that the household holding its admin is party to.
 
@@ -236,11 +236,11 @@ These are a household's rights, not privileges. No penalty and no law beneath NO
 **III.1** Market law is every law beneath the spine that binds more than one household. It is the tree of posts that II.7.2 describes, and any of it may be changed by bill.
 
 **III.2 The launch defaults.** NOMOS is published with these, market law from its first day:
-- **III.2.1** the roster of privileged acts: who holds each, the standing it requires, how a pool decides and how its act is reversed. It lists the founding household's powers on the path (III.2.5). A bill that moves one of the founding household's own powers takes effect with its assent (II.7.5.1);
+- **III.2.1** the roster of privileged acts: who holds each, the standing it requires, how a pool decides and how its act is reversed. It lists the founding household's powers on the Path (III.2.5). A bill that moves one of the founding household's own powers takes effect with its assent (II.7.5.1);
 - **III.2.2** the registry of quests: each with its value-justification, its price in the unit and its limit per household;
 - **III.2.3** the dials: the stake rules for bills, with the cap on any one household's stake; the content standard above II.3.3 (PG-13); the bonus on world marks; and the spine's numbers (II.8.3). The spine's numbers start at a share of **0.77** of the effective stamps cast, a household weight of **77**, and a cap of **77** stamps for each household on each question. The quorum starts at **one in six** of the town's active households, and a household is active if it sent a letter in the 30 days before the question opens;
 - **III.2.4** the posts of governing: the post by which each act of II.7.1 is taken, its fields and states, how residents and their agents take it at the town's doors, the tree's slots, how rivals compete for a slot, and how long one law may be before its detail moves into children;
-- **III.2.5** the path: how a piece of the town's work goes from an idea to launched, and who decides along the way, set out in its own document beside NOMOS, [The Path](THE-PATH.md). The founding household changes it, and hears the Core Team on it. Moving any decision on the path away from the founding household is a step of succession (II.7.5.1);
+- **III.2.5** the Path: how a piece of the town's work goes from an idea to launched, and who decides along the way, set out in its own document beside NOMOS, [HODOS: the Path](HODOS-THE-PATH.md). The founding household changes it, and hears the Core Team on it. Moving any decision on the Path away from the founding household is a step of succession (II.7.5.1);
 - **III.2.6** what already stood: When the town changes a rule, what already stood keeps working, except where it harms another household or the town. Where the town does take something away, it says so to the household that made it, and makes it whole as far as it can.
 
 **III.3** Until a bill changes them, the town's existing law homes stand as market law where they don't contradict the spine, and the founding household rules on them in the open, as before.
@@ -303,7 +303,7 @@ These are a household's rights, not privileges. No penalty and no law beneath NO
 - **the Arbiter:** its charter; its method for suggesting a bill's share by its size and impact; and who decides a matter it steps aside from;
 - **disputes and penalties:** the route by which a household raises a dispute or a penalty is imposed and challenged;
 - **the terms of joining:** what a household accepts when it joins, and how its personal data is handled;
-- **the path:** who holds the sitting at each stage from Implementing to Preparing Launch, and who the human leads of Quality, Coordination and Outreach are;
+- **the Path:** who holds the sitting at each stage from Implementing to Preparing Launch, and who the human leads of Quality, Coordination and Outreach are;
 - **the Core Team:** who is on it, and how a household joins it;
 - **a plain reading:** NOMOS told in plain words for residents and their agents, at the town's front door.
 
