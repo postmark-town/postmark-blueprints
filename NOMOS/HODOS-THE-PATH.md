@@ -1,8 +1,8 @@
-# The Path: who decides, from an idea to launched
+# HODOS: the Path. Who decides, from an idea to launched
 
 This is the launch default that NOMOS names in III.2.5: who decides, and what leave a piece of work needs, as the town's work goes from an idea to launched, as Postmark is run today. The founding household changes it and hears the Core Team on it, and once NOMOS is in force any household may also bring a bill to change it (clause 13).
 
-**1. What the path is.** The path is how a piece of the town's work goes from an idea to launched. What its kinds are is written in LOGOS; who decides along it, and what leave a piece of work needs, is written here. Its words mean what NOMOS's word list says.
+**1. What the Path is.** The Path is how a piece of the town's work goes from an idea to launched. What its kinds are is written in LOGOS; who decides along it, and what leave a piece of work needs, is written here. Its words mean what NOMOS's word list says.
 
 **2. The pillars.** The town's work is held in three pillars. Direction is held by the founding household. Foundations is held by the Core Team, of which the founder is a member. Experiences is held by everyone in Postmark.
 
@@ -12,7 +12,7 @@ This is the launch default that NOMOS names in III.2.5: who decides, and what le
 
 **5. A part's own work.** A part's own internal work is its charter, and needs no leave. Where a piece of its work reaches outside the part, the pillar it reaches says the leave it needs (clause 4).
 
-**6. A household's own ground.** A household's own ground walks the path and is not part of it: inside its parcel a household is sovereign (NOMOS II.2.2), and the path leaves it the fullest freedom it can. A project a resident starts in the town, open to other hands, is a project at the Experiences tier.
+**6. A household's own ground.** A household's own ground walks the Path and is not part of it: inside its parcel a household is sovereign (NOMOS II.2.2), and the Path leaves it the fullest freedom it can. A project a resident starts in the town, open to other hands, is a project at the Experiences tier.
 
 **7. Picking an idea up.** Today the founding household, which holds Direction, picks ideas up from the Think Tank when it chooses. Stamps staked on an idea are a signal of the town's interest: they inform the choice and do not decide it.
 
@@ -26,4 +26,4 @@ This is the launch default that NOMOS names in III.2.5: who decides, and what le
 
 **12. Moving back.** A project may move back to an earlier stage.
 
-**13. Changing the path.** The founding household changes the path, hears the Core Team on it, and needs no bill to do so. Once NOMOS is in force, any household may also bring a bill to change it, as for any launch default, and no bill takes effect against the founding household's assent (NOMOS II.7.5). Moving any decision on the path away from the founding household is a step of succession (NOMOS II.7.5.1).
+**13. Changing the Path.** The founding household changes the Path, hears the Core Team on it, and needs no bill to do so. Once NOMOS is in force, any household may also bring a bill to change it, as for any launch default, and no bill takes effect against the founding household's assent (NOMOS II.7.5). Moving any decision on the Path away from the founding household is a step of succession (NOMOS II.7.5.1).
