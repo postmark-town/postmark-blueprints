@@ -90,7 +90,7 @@ These words mean what this section says, wherever NOMOS uses them.
 - **Idea:** a Post that proposes something for the town, made at the Think Tank. ([LOGOS][logos-idea])
 - **The Think Tank:** the town's place for ideas, where any resident may post one. ([LOGOS][logos-think-tank])
 - **Stage:** where a Project stands on the Path: Shaping, Implementing, Integrating, Testing, Preparing Launch and Launched, in that order. ([LOGOS][logos-stage])
-- **Shaping:** the first of the six Stages, where whichever of the four questions a Project needs (what it is for, what allows it, how it gets made, what it is) are decided and written down. ([LOGOS][logos-shaping])
+- **Shaping:** the first of the six Stages, where whichever of the four questions a Project needs (how it furthers Postmark's vision, what allows it and who decides, how it becomes real, and how it fits into the rest of Postmark) are decided and written down. ([LOGOS][logos-shaping])
 - **Launched:** the last of the six Stages, where a Project is complete and is watched from then on for whether it did what it was for. ([LOGOS][logos-launched])
 - **Sitting:** where a decision on a Project is put and ruled; carrying out what it ruled is the Sitting's Doing. ([LOGOS][logos-sitting])
 - **Charter:** the written statement of what a Team, or an office, is for and what its holders may do.
