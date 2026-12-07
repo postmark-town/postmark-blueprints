@@ -24,7 +24,7 @@ This is the launch default that NOMOS names in III.2.5: who decides, and whether
 
 **10. The discussion.** Every idea picked up has a public discussion beside the work on it, on the repository that holds NOMOS, and any household may take part. The person who came up with the idea is considered special in that discussion and, even if they are not on the Core Team, gets to help shape the idea.
 
-**11. Shaping.** A Project at Shaping is shaped before it is built: its Sitting decides, and the Sitting's Doing writes what was decided into each text of law it changes. Where the Shaping finds that a law must change, that law is changed the way it changes (NOMOS II.7.2, II.8 and III.3). That writing is kept apart from the text in force until the Project is Launched. A Project leaves Shaping only when all of its Doing is done, and its next Stage begins with a Sitting of its own, held separately.
+**11. Shaping.** A Project at Shaping is shaped before it is built: its Sitting decides, and the Sitting's Doing writes what was decided into each text of law it changes. Where the Shaping finds that a law must change, that law is changed the way it changes (NOMOS II.7.2, II.8 and III.3). That writing is kept apart from the text in force until the Project is Launched. A Project leaves Shaping only when all of its Doing is done, and that Doing includes filing a Sitting for each Stage the Project still has to pass through, saying how it becomes real there. Its next Stage begins by holding that Sitting, separately.
 
 **12. Entering, and moving back.** A Project enters the Path at the Stage it needs first, and from there passes through every Stage after it. A Project may move back to an earlier Stage.
 
