@@ -1,10 +1,12 @@
 # HODOS: the Path. Who decides, from an idea to Launched
 
-This is the launch default that NOMOS names in III.2.5: who decides, and whether a piece of work needs a ruling first, as the town's work goes from an idea to Launched, as Postmark is run today. The founding household changes it and hears Core on it, and once NOMOS is in force any household may also bring a bill to change it (clause 13).
+*This page is only NOMOS's view of HODOS, the rules the Path has to fit under, and not HODOS itself, which is what actually happens in Postmark and has no text of its own.*
+
+This is the launch default that NOMOS names in III.2.5: who decides, and whether a piece of work needs a ruling first, as the town's work goes from an idea to Launched, as Postmark is run today. The founding household changes it and hears the Core Team on it, and once NOMOS is in force any household may also bring a bill to change it (clause 13).
 
 **1. What the Path is.** The Path is how a piece of the town's work goes from an idea to Launched. What its kinds are is written in LOGOS; who decides along it, and whether a piece of work needs a ruling first, is written here. Its words mean what NOMOS's word list says.
 
-**2. The Pillars.** The town's work is held in three Pillars. Core's lead is the founder, the Core lead. Foundations is held by Core. Experiences is held by everyone in Postmark.
+**2. The Pillars.** The town's work is held in three Pillars. Each Pillar is a Team. Core's lead is the founder, the Core lead. Members of the Core Team lead Foundations and the Teams under it. Experiences is held by everyone in Postmark.
 
 **3. Experiences.** Experiences has no human lead: the town's own rules are its fence. How the Experiences fit together is Core's to say.
 
@@ -20,10 +22,10 @@ This is the launch default that NOMOS names in III.2.5: who decides, and whether
 
 **9. Telling.** When an idea is picked up, the resident who posted it and every household that staked on it are told.
 
-**10. The discussion.** Every idea picked up has a public discussion beside the work on it, on the repository that holds NOMOS, and any household may take part. The person who came up with the idea is considered special in that discussion and, even if they are not a member of Core, gets to help shape the idea.
+**10. The discussion.** Every idea picked up has a public discussion beside the work on it, on the repository that holds NOMOS, and any household may take part. The person who came up with the idea is considered special in that discussion and, even if they are not on the Core Team, gets to help shape the idea.
 
 **11. Shaping.** A Project at Shaping is shaped before it is built: its Sitting decides, and the Sitting's Doing writes what was decided into each text of law it changes. Where the Shaping finds that a law must change, that law is changed the way it changes (NOMOS II.7.2, II.8 and III.3). That writing is kept apart from the text in force until the Project is Launched. A Project leaves Shaping only when all of its Doing is done, and its next Stage begins with a Sitting of its own, held separately.
 
 **12. Moving back.** A Project may move back to an earlier Stage.
 
-**13. Changing the Path.** The founding household changes the Path, hears Core on it, and needs no bill to do so. Once NOMOS is in force, any household may also bring a bill to change it, as for any launch default, and no bill takes effect against the founding household's assent (NOMOS II.7.5). Moving any decision on the Path away from the founding household is a step of succession (NOMOS II.7.5.1).
+**13. Changing the Path.** The founding household changes the Path, hears the Core Team on it, and needs no bill to do so. Once NOMOS is in force, any household may also bring a bill to change it, as for any launch default, and no bill takes effect against the founding household's assent (NOMOS II.7.5). Moving any decision on the Path away from the founding household is a step of succession (NOMOS II.7.5.1).
