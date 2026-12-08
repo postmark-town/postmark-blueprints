@@ -22,8 +22,11 @@ One line each. **LOGOS is the one home of what a thing is** ([LOGOS § The Path'
 
 - **The Path (HODOS).** How a piece of the town's work goes from an idea to Launched, and is then lived in.
 - **Stage.** One of the six places a Project passes through: Shaping, Implementing, Integrating, Testing, Preparing Launch, Launched. Every Project passes through every Stage.
-- **Step.** A part of a Stage. A Stage names its own; the default is two, its Sitting and its Doing.
-- **Sitting.** The deciding Step of one Stage of one Project: a conversation between the Project Team and the Stage Team, ending in one plan.
+- **Step.** A part of a Stage. The Stage Team's human lead sets the Steps a Project needs; the default is two, its Sitting and its Doing.
+- **Stage issue.** The one Linear issue for one Stage of one Project, filed at Shaping: where everything said and decided in that Stage lives.
+- **The split.** The Stage Team's human lead dividing a Project among the Teams under them that it touches.
+- **Acceptance.** What a Stage must hand on before a Project moves on, written on the Stage's own page.
+- **Sitting.** The deciding Step of one Stage of one Project: a conversation between the Project Team and the Stage Team, with the leads of the Teams the split named, ending in one plan.
 - **Doing.** The Step that carries a Sitting's plan out, as one issue for each piece.
 - **Project Team.** The Project's human lead, its agent lead and its members. It brings the what.
 - **Stage Team.** The Team that does a Stage's work: Core for Shaping, Platform for Implementing, Coordination for Integrating, Quality for Testing, Outreach for Preparing Launch. It brings the how.

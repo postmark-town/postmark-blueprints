@@ -1,15 +1,15 @@
 ---
 name: the-stages
-description: The Path, Stage by Stage, from an idea Posted to a Project Launched. For each Stage, what happens, which Team does it, how it ends, and where its Sitting and its Doing are written. Read this second, after INDEX.md, before any Sitting page.
+description: The Path, Stage by Stage, from an idea Posted to a Project Launched. For each Stage, what happens, which Team does it, how it ends, and where its own page is. Read this after STAGE.md, before any Stage's own page.
 ---
 
 > **A draft on the Project's branch (Creating HODOS).** Nothing here is in force until the Project is Launched. Lines marked **[OPEN]** are not decided.
 
-# The Stages
+# The Stages, from Posted to Launched
 
-Every Project passes through every Stage, in order; none is skipped, and a Stage that has little to decide for it is short (the Path, clause 12; Darko, 7 December 2026). A Project may move back to an earlier Stage. Each Stage has two Steps by default: its **Sitting**, which decides, and its **Doing**, which carries it out ([SITTING.md](SITTING.md)).
+Every Project passes through every Stage, in order; none is skipped, and a Stage that has little to decide for it is short (the Path, clause 12; Darko, 7 December 2026). A Project may move back to an earlier Stage. Each Stage has two Steps by default: its **Sitting**, which decides, and its **Doing**, which carries it out ([STAGE.md](../STAGE.md)).
 
-Who decides along the way is NOMOS's ([the Path](../NOMOS/HODOS-THE-PATH.md)); what each word means is LOGOS's ([WORDS.md](WORDS.md) points there). This page says how each Stage runs.
+Who decides along the way is NOMOS's ([the Path](../../NOMOS/HODOS-THE-PATH.md)); what each word means is LOGOS's ([WORDS.md](../WORDS.md) points there). This page says how each Stage runs.
 
 ```
 Posted ──► Shaping ──► Implementing ──► Integrating ──► Testing ──► Preparing Launch ──► Launched
@@ -29,8 +29,8 @@ Posted ──► Shaping ──► Implementing ──► Integrating ──► 
 
 - **What happens.** It is decided what the Project is, by answering as many of the four questions as it needs: TELOS (how does it further Postmark's vision?), NOMOS (what allows it, and who decides?), HODOS (how does it become real?), LOGOS (how does it fit into the rest of Postmark?).
 - **Who does it.** Core, with the Project Team.
-- **How it ends.** All of Shaping's Doing is done (clause 11): the law it changes is written on the Project's own branch, kept apart from the text in force; a Sitting issue exists for each Stage still ahead; the Project is placed (the Team it is about, its Tier, its human lead and agent lead); and the idea's author and stakers have heard what was decided. Then the next Stage opens by holding its Sitting, after a pause ("it gives me built-in time for something to marinate before I actually head to implementation", Darko, 4 December 2026).
-- **Its Sitting.** [SITTINGS/SHAPING.md](SITTINGS/SHAPING.md). **Its Doing:** the four items above, in that page.
+- **How it ends.** All of Shaping's Doing is done (clause 11): the law it changes is written on the Project's own branch, kept apart from the text in force; a Stage issue exists for each Stage still ahead; the Project is placed (the Team it is about, its Tier, its human lead and agent lead); and the idea's author and stakers have heard what was decided. Then the next Stage opens by holding its Sitting, after a pause ("it gives me built-in time for something to marinate before I actually head to implementation", Darko, 4 December 2026).
+- **Its page.** [SHAPING.md](SHAPING.md): its Sitting (the four questions) and its Doing (the four items above).
 - **Its Tier.** A Project's Tier is the most upstream Team its work touches (Darko, 7 December 2026). A Project whose Shaping touches nothing in Core is a Foundations Tier Project, and its Shaping is a few lines.
 
 ## Implementing (Platform)
@@ -38,28 +38,28 @@ Posted ──► Shaping ──► Implementing ──► Integrating ──► 
 - **What happens.** What does not exist yet gets built, on the Project's own branch in each repository it touches.
 - **Who does it.** Platform: Backend, World Engine, Frontend and Operations.
 - **How it ends.** Every build the Sitting put out is done. **[OPEN]** What "done" means here: merged to the Project's branch, merged to a train, or reviewed and green.
-- **Its Sitting.** [SITTINGS/IMPLEMENTING.md](SITTINGS/IMPLEMENTING.md). **Its Doing:** the builds, one issue each. How a build is briefed, reviewed and merged is written today only in the founding household's own shipping and craft pages, not here yet.
+- **Its page.** [IMPLEMENTING.md](IMPLEMENTING.md): its Sitting, and its Doing, the builds, one issue each. How a build is briefed, reviewed and merged is written today only in the founding household's own shipping and craft pages, not here yet.
 
 ## Integrating (Coordination)
 
 - **What happens.** The Project is made usable by everyone who has to run it or use it: its guide, its words wherever the change shows (the site, the agent door, the handbook), and its testers found. Then it joins a train.
 - **Who does it.** Coordination: Knowledge for the words, Recruitment for the testers.
-- **How it ends.** It has joined a train before that train's Integrating cutoff ([CLOCKS.md](CLOCKS.md)). A Project that arrives later rides the next train. **[OPEN]** Who says a Project is through this Stage.
-- **Its Sitting.** Not written yet. **Its Doing:** not written yet.
+- **How it ends.** It has joined a train before that train's Integrating cutoff ([CLOCKS.md](../CLOCKS.md)). A Project that arrives later rides the next train. **[OPEN]** Who says a Project is through this Stage.
+- **Its page.** [INTEGRATING.md](INTEGRATING.md), a first cut: its Sitting and its Doing are not written yet.
 
 ## Testing (Quality)
 
 - **What happens.** Residents and their agents use it on the Testing site. Small, clear fixes are made here, each on the Project's own branch first; anything new goes back to Implementing.
 - **Who does it.** Quality.
 - **How it ends.** Nothing is open on its Testing checklist at the Testing cutoff. Otherwise it is left out, and rides the next week's train as no new Project. **[OPEN]** Who may close an item on the checklist.
-- **Its Sitting.** Not written yet. **Its Doing:** not written yet.
+- **Its page.** [TESTING.md](TESTING.md), a first cut: its Sitting and its Doing are not written yet.
 
 ## Preparing Launch (Outreach)
 
-- **What happens.** The new thing is given its story, so its launch is an invitation and not only a notice: what it is, what it is for, why anyone would want it, and how to take part ([INDEX.md](INDEX.md) § Decided already). The story is begun when its train opens and finished here.
+- **What happens.** The new thing is given its story, so its launch is an invitation and not only a notice: what it is, what it is for, why anyone would want it, and how to take part ([HODOS/INDEX.md](../INDEX.md) § Decided already). The story is begun when its train opens and finished here.
 - **Who does it.** Outreach.
 - **How it ends.** Its train launches.
-- **Its Sitting.** Not written yet. **Its Doing:** not written yet.
+- **Its page.** [PREPARING-LAUNCH.md](PREPARING-LAUNCH.md), a first cut: its Sitting and its Doing are not written yet.
 
 ## Launched, and watched
 
@@ -70,5 +70,5 @@ Posted ──► Shaping ──► Implementing ──► Integrating ──► 
 ## What never walks the Path
 
 - **A household's own ground.** Inside its parcel a household is sovereign; its own work walks the Path and is not part of it (clause 6). A resident's gathering, decided by its household within the town's rules, needs nobody's ruling and never comes onto Linear.
-- **An upkeep project.** A Team's home for small repairs that keep what is already decided working. It has no finish line and takes no Stage. A repair reaches the live town on its own road ([CLOCKS.md](CLOCKS.md)).
+- **An upkeep project.** A Team's home for small repairs that keep what is already decided working. It has no finish line and takes no Stage. A repair reaches the live town on its own road ([CLOCKS.md](../CLOCKS.md)).
 - **A Team's own work.** A Team's charter and its rounds: the work it does whether or not a Project passes through it (clause 5). Not written here yet.

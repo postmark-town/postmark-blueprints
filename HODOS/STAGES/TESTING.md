@@ -1,0 +1,17 @@
+---
+name: testing
+description: The Testing Stage, whatever the Project. Quality has residents and their agents use the Project on the Testing site, fixes what is small and clear, and sends anything new back to Implementing. A first cut; its Sitting and Doing are not written yet. Read STAGE.md first.
+---
+
+> **A draft on the Project's branch (Creating HODOS).** Nothing here is in force until the Project is Launched. A first cut, from what is ruled so far. Lines marked **[OPEN]** are not decided.
+
+# Testing
+
+Everything in [STAGE.md](../STAGE.md) holds here. This page adds only what is Testing's own.
+
+- **What it is for.** Residents and their agents use the Project on the Testing site, as part of its train, before it reaches the town.
+- **The Stage Team is Quality, and the split is by its Teams:** Bug Catching, Feedback, Security, and the testers themselves. A Project touches only the Teams it needs: one whose change is small, with the Office's and the agent door's existing checks enough, may skip Feedback and Security (Darko, 8 December 2026, on the Moon).
+- **How a finding is handled.** A small, clear fix is made here, on the Project's own branch first, and the tester who found it walks that journey again. Anything new goes back to Implementing.
+- **Acceptance** (what Testing hands on): nothing open on the Project's Testing checklist at the Testing cutoff ([CLOCKS.md](../CLOCKS.md)). Otherwise it is left out, and rides the next week's train as no new Project.
+
+**[OPEN]** Who may close an item on the checklist, and who says a Project passed. **[OPEN]** Its Sitting's questions and its Doing.

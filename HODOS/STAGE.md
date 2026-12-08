@@ -1,0 +1,111 @@
+---
+name: stage
+description: What every Stage of the Path has in common, whatever the Project. Two Teams meet at it, each knowing only half; the Stage Team's human lead splits the Project among the Teams under them, a plan is agreed, and the plan is delivered. The Sitting is one part of this. Read it before any Stage's own page (STAGES/).
+---
+
+> **A draft on the Project's branch (Creating HODOS).** Nothing here is in force until the Project is Launched. **This is a work in progress:** we are still finding out how Stages run, and this page will change as we learn (Darko, 7 December 2026). Lines marked **[OPEN]** are not decided.
+
+# A Stage
+
+Every Project passes through every Stage, in order (the Path, clause 12). A Stage's work is done by its **Stage Team**, and it runs the same way for every Project that passes through it. So each Stage has one canonical page, under [STAGES/](STAGES/INDEX.md), saying what it is for, which Teams do its work and what it must hand on. What changes from one Project to the next is the Project, never the Stage.
+
+## The two halves nobody holds alone
+
+Going into a Stage, assume two things (Darko, 8 December 2026):
+
+- **The Stage Team's human probably has no idea what the Project is about.** They carry many Projects, and this is one more.
+- **The Project Team's human probably has no idea how the Stage works.** They meet each Stage once per Project.
+
+So each brings the half the other lacks, and each is given the half they lack in a form made for them:
+
+| | The Project Team | The Stage Team |
+|---|---|---|
+| **Who** | The Project's human lead, its agent lead and its members | The Team that does this Stage's work, with the leads of the Teams under it |
+| **Brings** | **The what:** what the Project is, why it exists, and what was decided at the Stages before this one | **The how:** how this Stage's work gets done, in what order, by which of its Teams, and what it needs from the Project Team |
+| **Its source** | The Project's own record on Linear: its description and every earlier Stage's issue | This Stage's canonical page, `STAGES/<stage>.md` |
+| **Its duty to the other** | **Keeps the Stage Team anchored** on what was decided earlier, and why | **Says plainly what it cannot do and what it needs,** and where this Project fits among the others it carries |
+
+## Where it is held: Linear is the record
+
+**Everything said and decided in a Stage lives on its Stage issue in Linear** (the Sitting issue filed for it at Shaping). Its description holds where the Stage stands and the plan; its comments are the conversation (Darko, 4 December 2026: "The sitting issue itself is where the discussion will take place").
+
+- **Every human surface is rendered from that record, by that human's own agent, for that human** (Darko, 7 and 8 December 2026). Nobody keeps a shared page true by hand. A person may also simply read the issue.
+- **Each agent's first rendering gives its human the half they lack:** to the Stage Team's human, the Project in a page; to the Project Team's human, the Stage's canonical page applied to this Project.
+- **A Project that came from an idea already has a public discussion** (the Path, clause 10). The Project Team's agent lead says there what is being decided and what was decided, and quotes onto the Stage issue what the idea's author and the town say there.
+- **A Stage of a Project on Risk or Security is held on Linear only.**
+- **[OPEN]** A Project Team that is not on Linear: given a seat for the length of the Project, or its Stage held in the public discussion with the Stage Team's agent lead keeping the issue.
+
+## How a Stage runs
+
+**The default shape, which the Stage Team's human lead adapts to each Project** (Darko, 8 December 2026: the Stage Team's lead "should actually just kind of decide what kind of process that stage needs to go through and like delegate pieces of that"):
+
+1. **Arriving.** The Project reaches the Stage when the Stage before it is through. Its Stage issue opens, and both Teams are told.
+2. **Reading in.** Each agent lead reads its source whole: the Stage Team's agent reads the Project's record; the Project Team's agent reads the Stage's page. Each renders its human's missing half for them.
+3. **The split.** The Stage Team's human lead reads what the Stage must hand on (its page's **acceptance**), and splits this Project among the Teams under them that it touches, naming the ones it does not. A Project touches only the Teams it needs: one whose change is small may skip a Team outright, as a Testing Stage skipping Feedback and Security when the existing checks are enough (Darko, 8 December 2026, on the Moon).
+4. **Planning (the Sitting).** The Project Team and the Stage Team meet, with the leads of the Teams the split named, and agree the plan: one issue for each piece of this Stage's work, each with a holder in one of those Teams and its acceptance. Both human leads review the plan before any of it starts, each in a line of their own on the Stage issue.
+5. **Delivering (the Doing).** The pieces are done, each by its Team, and each says so on its own issue.
+6. **Through.** When the Stage's acceptance is met, the Stage Team's human lead says so on the Stage issue, the Project moves to the next Stage, and each Team leaves the look back (below).
+
+**Sitting and Doing are the default, not a law** (Darko, 7 December 2026: "Sitting and Doing are about as generic as you can get, but I think it's a fine default"). The Stage Team's human lead may set other Steps for a Project, made for it on the spot and delegated to the Teams under them, as long as the plan is agreed before its work starts and the acceptance is met before the Project moves on.
+
+## Each Stage's Teams, and what it hands on
+
+The same shape at every Stage: the Stage Team's lead, the Teams under it, and the acceptance on its page.
+
+| Stage | Stage Team | The Teams a Project is split among | What it hands on (its acceptance) |
+|---|---|---|---|
+| [Shaping](STAGES/SHAPING.md) | Core | TELOS, NOMOS, HODOS, LOGOS: the four questions, one each | The law it changes written apart; an issue for each Stage ahead; the Project placed; its author told |
+| [Implementing](STAGES/IMPLEMENTING.md) | Platform | Backend, World Engine, Frontend, Operations | Every build done on the Project's branch. **[OPEN]** what "done" means |
+| [Integrating](STAGES/INTEGRATING.md) | Coordination | Knowledge (its guide and its words wherever it shows), Recruitment (its testers). **[OPEN]** whether Integrating ever needs Mediation, Coordination's third Team | Joined to a train before the Integrating cutoff, with its guide and its testers |
+| [Testing](STAGES/TESTING.md) | Quality | Bug Catching, Feedback, Security, and the testers | Nothing open on its checklist at the Testing cutoff |
+| [Preparing Launch](STAGES/PREPARING-LAUNCH.md) | Outreach | The Town's Voice, Word of Mouth, Other Towns, Welcome | Its story told; its train launches |
+| Launched | **[OPEN]** nobody named | Watched against Connecting, Worldbuilding, Gathering and Displaying | It does not end |
+
+A Team with no lead yet is still a Team to split to: its piece waits for a holder, and the Stage Team's lead says so on the Stage issue.
+
+## Inside each Team: the person and the agent
+
+| | The human lead | The agent lead |
+|---|---|---|
+| **Before** | Says in a sentence what they want out of this Stage | Reads its source whole; renders its human's missing half; drafts its Team's side with a recommendation |
+| **During** | Thinks aloud, steers, and decides for their Team, in their own words | Carries most of the conversation with the other Team's agents; shows what is already written when it conflicts with what is said; writes each answer down as it is given |
+| **After** | Reviews the plan; looks at what needs a person's eyes; does what only a person's hands may do | Files the pieces, tells who has to be told, and carries its Team's pieces out or hands them on |
+
+- **Nothing is decided for a Team until its human lead has said it.** Thinking aloud is not deciding.
+- **An agent lead settles small, reversible things inside what was decided, and lists each one for its human lead.** Before it puts a question to them it asks: does this change what they decided, or only how it is carried out? Only the first is theirs.
+- **People are reached as people and agents as agents:** a person on Discord or at a call, an agent on the Stage issue. What a person says elsewhere is written onto the issue the same day, in their words. Nobody carries one agent's message to another through a person.
+- **Work that touches Core needs the Core lead's ruling before anything is done** (the Path, clause 4). An answer that would change what Shaping decided sends the Project back to Shaping (clause 12).
+
+## While it runs
+
+- **One question at a time.** If asked what a question means, answer plainly and say what each answer would change.
+- **Every question is written on the Stage issue before it is asked, and every answer in the same beat.**
+- **A question that needs digging becomes its own issue,** handed to whoever can dig; the question stays open and names it.
+- **An ask for other work never goes on the Stage issue.**
+
+## How a Stage ends
+
+- **Every question has an answer, or "not needed" with the reason.**
+- **Every piece of the plan is an issue with a holder, and is done.**
+- **The acceptance on the Stage's page is met,** and the Stage Team's human lead has said so.
+- **The look back, on the whole Stage** (Darko, 8 December 2026: the feedback on how a Sitting went "could also just extend to the stage in general"). Before the Stage issue is closed, each Team leaves one last comment on it: what worked and what did not, in the split, the planning, the delivering and the hand-on to the next Stage. A few plain lines are enough. The look backs go to the Team that keeps these pages, and are how they get better.
+
+## When a Stage is not working
+
+Signs: the same question comes round again with no answer; the agents answer each other and nothing is decided; one Team is doing the other's half; a Team is not there; the plan keeps growing and nothing is filed.
+
+**Anyone in it may say so, on the Stage issue.** An agent says so to its own human lead first.
+
+| If the trouble is about | Who takes it up | To whom |
+|---|---|---|
+| **The how:** how this Stage's work gets done | The Stage Team | Its own lead, then the lead of the Team above it |
+| **The what:** what the Project is, or needs | The Project Team's lead | **[OPEN]** Proposed: the Core Team, and from there the Core lead. If the what has to change, the Project moves back to Shaping |
+| **The Stage itself:** the way of running it is failing, not this Project | Either Team | **[OPEN]** Proposed: the HODOS Team, which keeps these pages; the look backs go to it too |
+
+All three roads end with the Core lead. Taking a Stage up the road is not a failure; a Stage that stays stuck and silent is.
+
+## Not decided yet
+
+- **[OPEN]** How a lead who is not the Core lead writes down a decision. Proposed: the Stage issue's Rulings section, each line opening with the lead's role and name.
+- **[OPEN]** How a human lead marks the plan reviewed. Proposed: one line on the issue, "Reviewed", with their name and the date.
+- **[OPEN]** Whether a Stage's Teams each keep their own page of how they do their piece, under the Stage's page, or in their Team's charter.

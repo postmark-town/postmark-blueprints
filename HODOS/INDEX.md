@@ -15,27 +15,20 @@ What its kinds are is LOGOS's to say. Who decides along it is NOMOS's ([HODOS: t
 ```
 The Path: every Project passes through every Stage, in order
 │
-├─ WORDS.md ................ the words, one line each, pointing to LOGOS
-├─ STAGES.md ............... read second: each Stage, what happens, who, how it ends
+├─ STAGE.md ................ read first: what every Stage shares, whatever the Project
+│    (the two halves nobody holds alone; Linear as the record; the split among the
+│     Stage Team's Teams; the Sitting and the Doing as the default; the look back)
+├─ STAGES/INDEX.md ......... the Path, Stage by Stage, from Posted to Launched
 ├─ CLOCKS.md ............... the weekly train, the settlement, and the three roads to the live town
+├─ WORDS.md ................ the words, one line each, pointing to LOGOS
 │
 ├─ Posted (the Think Tank) ......... before the Path: an idea, picked up or not
-│
-├─ Every Stage has two Steps by default: its Sitting, then its Doing
-│    └─ SITTING.md ............ what every Sitting shares: the two Teams, who does what, where it is held, how it ends
-│
-├─ Shaping (Core does its work)
-│    ├─ SITTINGS/SHAPING.md ... the four questions; ends with Shaping's Doing
-│    └─ its Doing ............. the law written apart; a Sitting filed for each Stage ahead
-│
-├─ Implementing (Platform does its work)
-│    ├─ SITTINGS/IMPLEMENTING.md ... what gets built, what it touches, who builds it
-│    └─ its Doing ............. the builds
-│
-├─ Integrating (Coordination) ..... its Sitting and its Doing are not written yet
-├─ Testing (Quality) .............. its Sitting and its Doing are not written yet
-├─ Preparing Launch (Outreach) .... its Sitting and its Doing are not written yet
-└─ Launched ....................... watched against the Experiences Teams; nobody named yet
+├─ STAGES/SHAPING.md ............... Core, split by the four questions
+├─ STAGES/IMPLEMENTING.md .......... Platform, split by Backend, World Engine, Frontend, Operations
+├─ STAGES/INTEGRATING.md ........... Coordination, split by Knowledge and Recruitment (a first cut)
+├─ STAGES/TESTING.md ............... Quality, split by Bug Catching, Feedback, Security, the testers (a first cut)
+├─ STAGES/PREPARING-LAUNCH.md ...... Outreach, split by its four Teams (a first cut)
+└─ Launched ........................ watched against the Experiences Teams; nobody named yet
 ```
 ## The same tree, seen from a household's door
 
@@ -63,16 +56,16 @@ What this shows: most of the Foundations Tier's skills already exist as the meep
 
 | Page | What it is for |
 |---|---|
-| [WORDS.md](WORDS.md) | The words, one line each. Read it when a word is new. |
-| [STAGES.md](STAGES.md) | Read first after this page. The Path, Stage by Stage: what happens, who does it, how it ends, and where its Sitting and Doing are. |
-| [CLOCKS.md](CLOCKS.md) | When work reaches the live town: the weekly train, the settlement, and the three roads (a train, a repair, a hotfix). |
-| [SITTING.md](SITTING.md) | What every Sitting has in common, and where each Stage's own Sitting is. |
-| [SITTINGS/SHAPING.md](SITTINGS/SHAPING.md) | The Sitting that opens Shaping. |
-| [SITTINGS/IMPLEMENTING.md](SITTINGS/IMPLEMENTING.md) | The Sitting that opens Implementing. |
+| [STAGE.md](STAGE.md) | Read first. What every Stage has in common, whatever the Project: the two Teams, the split, the plan, the delivery, where it is held, how it ends. |
+| [STAGES/INDEX.md](STAGES/INDEX.md) | The Path, Stage by Stage: what happens, who does it, how it ends. |
+| [STAGES/SHAPING.md](STAGES/SHAPING.md), [IMPLEMENTING.md](STAGES/IMPLEMENTING.md) | Each of those Stages: its acceptance, its split, its Sitting and its Doing. |
+| [STAGES/INTEGRATING.md](STAGES/INTEGRATING.md), [TESTING.md](STAGES/TESTING.md), [PREPARING-LAUNCH.md](STAGES/PREPARING-LAUNCH.md) | Each of those Stages, a first cut: its acceptance and its split, from what is ruled so far. |
+| [CLOCKS.md](CLOCKS.md) | When work reaches the live town: the weekly train, the settlement, and the three roads. |
+| [WORDS.md](WORDS.md) | The words, one line each. |
 
 ## What belongs here next
 
-- The Sittings for Integrating, Testing and Preparing Launch. What they would decide lives today in places only the founding household reads.
+- The Sittings and Doings for Integrating, Testing and Preparing Launch, on their pages. What they would decide lives today in places only the founding household reads.
 - Each Stage's Doing: how a build is briefed, reviewed and merged; how a guide and its words are written and testers found; how a train is tested; how a launch's story is told. Written today in the founding household's own shipping and craft pages and in the meeps' rounds.
 - How a Project is picked up from the Think Tank, and how a Launched one is watched.
 - Each Team's rounds: the regular work a Team does whether or not a Project is passing through it.
