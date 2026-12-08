@@ -27,10 +27,10 @@ Posted ──► Shaping ──► Implementing ──► Integrating ──► 
 
 ## Shaping (Core)
 
-- **What happens.** It is decided what the Project is, by answering as many of the four questions as it needs: TELOS (how does it further Postmark's vision?), NOMOS (what allows it, and who decides?), HODOS (how does it become real?), LOGOS (how does it fit into the rest of Postmark?).
+- **What happens.** It is decided what the Project is, by looking at it through Core's four Lenses in turn, a Step each: TELOS (how does it further Postmark's vision?), NOMOS (what allows it, and who decides?), HODOS (how does it become real?), LOGOS (how does it fit into the rest of Postmark?). Each Step hands on a written piece that a later Stage is held to. A Lens the Project does not touch gets a short answer that shows why.
 - **Who does it.** Core, with the Project Team.
 - **How it ends.** All of Shaping's Doing is done (clause 11): the law it changes is written on the Project's own branch, kept apart from the text in force; a Stage issue exists for each Stage still ahead; the Project is placed (the Team it is about, its Tier, its human lead and agent lead); and the idea's author and stakers have heard what was decided. Then the next Stage opens by holding its Sitting, after a pause ("it gives me built-in time for something to marinate before I actually head to implementation", Darko, 4 December 2026).
-- **Its page.** [SHAPING.md](SHAPING.md): its Sitting (the four questions) and its Doing (the four items above).
+- **Its page.** [SHAPING.md](SHAPING.md): its five Steps (one for each Lens, with its questions and what it hands on, then the Doing, the four items above).
 - **Its Tier.** A Project's Tier is the most upstream Team its work touches (Darko, 7 December 2026). A Project whose Shaping touches nothing in Core is a Foundations Tier Project, and its Shaping is a few lines.
 
 ## Implementing (Platform)

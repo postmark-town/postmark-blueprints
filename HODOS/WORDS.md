@@ -22,7 +22,10 @@ One line each. **LOGOS is the one home of what a thing is** ([LOGOS § The Path'
 
 - **The Path (HODOS).** How a piece of the town's work goes from an idea to Launched, and is then lived in.
 - **Stage.** One of the six places a Project passes through: Shaping, Implementing, Integrating, Testing, Preparing Launch, Launched. Every Project passes through every Stage.
-- **Step.** A part of a Stage. The Stage Team's human lead sets the Steps a Project needs; the default is two, its Sitting and its Doing.
+- **Step.** A part of a Stage. The Stage Team's human lead sets the Steps a Project needs; the default is two, its Sitting and its Doing. Shaping's draft names five: a Step for each Lens, then its Doing.
+- **Lens.** One of the four ways Core looks at a Project: TELOS, NOMOS, HODOS, LOGOS. The same four are Core's Teams; "Lens" names them when they are a way of looking, as in "the NOMOS Lens". None contains another. A new word, adopted on 8 December 2026 (Darko: "we can say lens").
+- **Brief.** What Shaping hands on about a Project: the four Lenses' written pieces together. Every later Stage starts by reading it. A working word, not yet adopted.
+- **Explainer.** One of the two pictures a human is shown before a Stage's questions: one of the Stage, one of the Project ([STAGE.md](STAGE.md)).
 - **Stage issue.** The one Linear issue for one Stage of one Project, filed at Shaping: where everything said and decided in that Stage lives.
 - **The split.** The Stage Team's human lead dividing a Project among the Teams under them that it touches.
 - **Acceptance.** What a Stage must hand on before a Project moves on, written on the Stage's own page.

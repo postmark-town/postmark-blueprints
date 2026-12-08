@@ -23,7 +23,7 @@ The Path: every Project passes through every Stage, in order
 ├─ WORDS.md ................ the words, one line each, pointing to LOGOS
 │
 ├─ Posted (the Think Tank) ......... before the Path: an idea, picked up or not
-├─ STAGES/SHAPING.md ............... Core, split by the four questions
+├─ STAGES/SHAPING.md ............... Core, a Step for each of its four Lenses
 ├─ STAGES/IMPLEMENTING.md .......... Platform, split by Backend, World Engine, Frontend, Operations
 ├─ STAGES/INTEGRATING.md ........... Coordination, split by Knowledge and Recruitment (a first cut)
 ├─ STAGES/TESTING.md ............... Quality, split by Bug Catching, Feedback, Security, the testers (a first cut)

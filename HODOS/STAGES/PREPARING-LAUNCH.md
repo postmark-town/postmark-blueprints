@@ -15,6 +15,7 @@ Everything in [STAGE.md](../STAGE.md) holds here. This page adds only what is Pr
   - **Word of Mouth:** households telling it in their own words, which needs no one's yes.
   - **Other Towns:** telling it beyond the town.
   - **Welcome:** greeting whoever it brings.
+- **What it is held to:** the purpose and the proof from Shaping's TELOS Step ([SHAPING.md](SHAPING.md)): what the town must be seen to do for the Project to have worked, and where it sits in Postmark's story. Outreach "is what helps ensure that those acceptance criteria get met" (Darko, 8 December 2026).
 - **Acceptance** (what Preparing Launch hands on): the story is told, and the train launches ([CLOCKS.md](../CLOCKS.md)).
 
 **[OPEN]** Its Sitting's questions and its Doing. **[OPEN]** Who watches a Launched Project, and how ([INDEX.md](INDEX.md) § Launched).
