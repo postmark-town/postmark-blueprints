@@ -47,6 +47,11 @@ The Path: every Project passes through every Stage, in order
 
 What this shows: most of the Foundations Tier's skills already exist as the meeps' rounds, in public. What is missing is what the people and agents of Foundations do: the Sittings, the release cycle, and the rounds now kept in one agent's private skills.
 
+## Decided already, for pages not yet written
+
+- **Preparing Launch gives the new thing its story.** It is more than the moment of launch. The launch is an invitation and not only a notice: everyone knows what the thing is, what it is for and why they would want to take part (Darko, 6 December 2026: "not only does everyone know that it exists, but like everyone knows what it's for and like why it's cool and why you would want to like … participate"). The story is written from the day the Project's train opens, and finished at Preparing Launch.
+- **The world settlement is the default cadence for Experiences Tier changes** (Darko, 5 December 2026: "to make things elegant, let's say the world settlement is the default cadence for Experiences or gold-tier changes to take place in Postmark").
+
 ## What is here
 
 | Page | What it is for |
