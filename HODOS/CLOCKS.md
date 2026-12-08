@@ -1,0 +1,44 @@
+---
+name: the-clocks
+description: The two clocks that move work into the live town (the weekly train for Projects, and the world settlement for what households make) and the three roads a change can take (a train, a repair, a hotfix). What is ruled today, and what the Project that settles it still has to decide. Use when asking when a Project, a repair or a household's change reaches the town.
+---
+
+> **A draft on the Project's branch (Creating HODOS).** Nothing here is in force until the Project is Launched. Most of the train's shape belongs to ⚫ Solidifying the Weekly Release Cycle (Linear POS-1368), which has not finished Shaping: this page holds only what is ruled, and points there for the rest. Lines marked **[OPEN]** are not decided.
+
+# The clocks
+
+## Two clocks
+
+- **The weekly train** moves Projects through the Foundations Stages. A train is a weekly bundle of Projects that launch together; it is named for the week it launches in. What flows through it is a Project, not a change (Darko, 5 December 2026: "What flows through a cycle is a project").
+- **The world settlement,** twice a day, moves what households make. It is the default cadence for Experiences Tier changes (Darko, 5 December 2026: "to make things elegant, let's say the world settlement is the default cadence for Experiences or gold-tier changes to take place in Postmark").
+
+## One train's life
+
+The names are ruled: the Testing site, the Integrating cutoff, the Testing cutoff and Testing Last Call (5 December 2026). The days below are those of the train that launches on 20 December 2026, as drawn on the page Postmark, Done Together.
+
+1. **The train opens** (a Saturday). Projects join it as each finishes Integrating.
+2. **The Integrating cutoff:** the next Saturday, 06:00 UTC. It closes to new Projects; a later one rides the next train.
+3. **Testing opens** on the Testing site the next day, once the train before it has launched and freed the site.
+4. **Testing Last Call** (the Friday): a finding after it may not be fixed in time. It "gives the Quality lead time to escalate any incomplete project test checklists for projects that need to be launched that week" (Darko, 5 December 2026).
+5. **The Testing cutoff:** Saturday, 06:00 UTC. A Project with anything open on its checklist is left out, and rides the next week's train as no new Project (ruled 5 December 2026).
+6. **The launch,** on the Sunday, before that day's first settlement.
+
+So anything new reaches the live town no sooner than about eight days after it is ready (Darko, 5 December 2026: "get merged to the train before Saturday 6 UTC, and potentially ship after just 8 days").
+
+**[OPEN], for Solidifying the Weekly Release Cycle:** who says a Project is ready to join a train; who says it passed Testing; who says the train launches, or whether it launches by rule with a stop; the launch's exact hour; how a train is rebuilt when a Project is left out; whether the train is for every Project in the Foundations Stages or only for Foundations Tier Projects.
+
+## Three roads to the live town
+
+| Road | What it carries | How soon |
+|---|---|---|
+| **A train** | A Project: anything new for the town to judge | About eight days at the soonest |
+| **A repair** | A change that makes the town do what was already decided; a bug fix is one kind | On the next twelve-hour release |
+| **A hotfix** | What cannot wait for either | At once, on the Core lead's go |
+
+- Whether a change goes by train or as a hotfix is asked, never assumed.
+- **[OPEN]** Whether repairs and bug fixes are one lane in the record, and whether there is one upkeep project per Team or one in all.
+
+## Where the work sits while it waits
+
+- **A Project's own branch,** `project/<slug>`, in every repository it touches, holds its changes through Implementing and Integrating. A fix found in Testing lands on that branch first.
+- **The Testing site** runs the train under test. Branch and host names may keep their old `uat` names.

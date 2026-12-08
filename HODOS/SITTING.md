@@ -1,6 +1,6 @@
 ---
 name: sitting
-description: What every Sitting on the Path has in common. A Sitting is the deciding Step of one Stage of one Project, held as a conversation between the Project Team and the Stage Team, ending in one plan that both Teams' human leads review. Read this first, then the page for the Stage's own Sitting.
+description: What every Sitting on the Path has in common. A Sitting is the deciding Step of one Stage of one Project, held as a conversation between the Project Team and the Stage Team, ending in one plan that both Teams' human leads review. Read STAGES.md first, then this, then the page for the Stage's own Sitting.
 ---
 
 > **A draft on the Project's branch (Creating HODOS).** Nothing here is in force until the Project is Launched. Lines marked **[OPEN]** are not decided.
