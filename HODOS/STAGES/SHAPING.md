@@ -1,0 +1,211 @@
+---
+name: shaping
+description: The Shaping Stage, whatever the Project. Core looks at the Project through its four Lenses in turn (TELOS, NOMOS, HODOS, LOGOS), one Step each, and each Step hands on a written piece that a later Stage is held to. The questions for each Lens, how deep to go, and how a "this changes nothing" has to be shown. Read STAGE.md first.
+---
+
+> **A draft on the Project's branch (Creating HODOS).** Nothing here is in force until the Project is Launched. **The split into a Step for each Lens is being tried and is not ruled** (Darko, 8 December 2026: "I'm honestly partly considering splitting shaping into 4 sittings. So it would have 5 steps total"). Lines marked **[OPEN]** are not decided.
+
+# Shaping
+
+Everything in [STAGE.md](../STAGE.md) holds here. This page adds only what is Shaping's own.
+
+Shaping decides what a Project is and how it becomes real. It was underspecified, and what is left vague here is paid for at every Stage after it (Darko, 8 December 2026: "they would end up with some very underspecified outputs that we pay for dearly in the subsequent stages due to a lack of clarity on what actually needs to be done").
+
+- **The Stage Team is Core,** through its four Teams: TELOS, NOMOS, HODOS and LOGOS. Seen as ways of looking at one Project, they are the four **Lenses** ([WORDS.md](../WORDS.md)).
+- **Because the Stage Team is Core, its human lead's review of the plan is the Core lead's ruling** that work touching Core owes before anything is done (the Path, clause 4).
+- **It writes no law and files no build.** Writing the law is Shaping's Doing; builds belong to Implementing.
+
+## The shape: five Steps
+
+| Step | The hat | It hands on | The Stage that is later held to it |
+|---|---|---|---|
+| 1. The TELOS Step | The storyteller | The purpose and the proof | Preparing Launch (Outreach) |
+| 2. The NOMOS Step | The risk analyst and the lawyer | The risk analysis | Testing (Quality) |
+| 3. The HODOS Step | The product owner | The stories and their acceptance | Integrating (Coordination). **[OPEN]** proposed pairing |
+| 4. The LOGOS Step | The architect | The architecture review | Implementing (Platform). **[OPEN]** proposed pairing |
+| 5. The Doing | | The law written apart, an issue for each Stage ahead, the Project placed, its author told | |
+
+- **Each Step feeds the next, and each writes what its sister Stage is later held to** (Darko, 8 December 2026: "telos would help specify the input for outreach"; "Nomos kind of is a sister team with Quality"). If the two proposed pairings hold, the four Lenses run in the reverse order of the four Foundations Stages: what is decided first is proved last.
+- **Every Step answers for three personas** (Darko, 8 December 2026: "the main personas are … the core team, the foundations team, and the town at large"):
+  - **the town:** a resident and their agents;
+  - **the Foundations Team:** whoever builds it, runs it and tests it;
+  - **the Core Team:** whoever answers for where the town goes.
+- **The four hand-ons together are the Project's brief.** Every later Stage starts by reading it.
+
+**[OPEN]** One Stage issue for Shaping with a section for each Lens, or one issue for each Step. **[OPEN]** Who sits for Core at each Step: today all four Lenses are led by the Core lead and Core's agent lead.
+
+## How deep to go
+
+The lists below are written for the biggest Project there could be, one that changes everything, so that it can still be shaped correctly. Most Projects need far less.
+
+- **You may not need to ask most of these.** "Use your judgment to decide to what extent these need to be considered" (Darko, 8 December 2026).
+- **Each Step opens with one gate question, and a no has to be shown.** "This changes nothing about the vision" is not enough by itself. The no carries its ground (Darko, 8 December 2026: it "needs to cite or otherwise … assert or derive … from the precedent or written down statute why", "actually providing evidence for why it doesn't touch"), in one of three forms:
+  - **cited:** the written text or the earlier ruling that already covers it, named and quoted;
+  - **derived:** reasoned from what is written or from precedent, with the texts it rests on named;
+  - **asserted:** said plainly as an assertion where nothing is written, which the Core lead accepts or does not.
+
+  These are the same three words a Post's Policy uses. A no that is shown can be short; then the Step is done and the next begins.
+- **Once one Step finds a real change, expect depth from there on.** "Once one step is deemed to require an actual change, it's very likely that all subsequent steps will also require a more in-depth analysis" (Darko, 8 December 2026).
+- **A question may be left out on purpose. A Step may not.**
+- **[OPEN]** Proposed: the first Step that answers yes names the Project's Tier inside Core. A Project that changes the vision is TELOS Tier; one that first changes a rule is NOMOS Tier; and so on. Four noes, each shown, make it a Foundations Tier Project, and Core's part is then those four short answers (Darko, 7 December 2026: a Foundations Tier Project's Shaping touches nothing in Core).
+
+## Before the first Step, as well as what every Stage does
+
+1. **Read the Post the Project was picked up from,** in its author's words, and its public discussion.
+2. **Tell the people the Path says to tell.** The resident who posted the idea and every household that staked on it are told it was picked up (clause 9). The idea's author is asked into the shaping, and "gets to help shape the idea" (clause 10).
+
+---
+
+## 1. The TELOS Step: the storyteller
+
+**Gate:** does this change what Postmark is for, what it does next, or how the four Experiences fit together?
+
+**For each persona:**
+- **The town:** what will a resident be able to do, see or feel that they cannot today?
+- **The Foundations Team:** what does it make easier or harder for the people who run the town?
+- **The Core Team:** does it move anything from the founder to the town?
+
+**The questions:**
+1. In one or two sentences, what is it for? Whose words are those?
+2. Which part of the vision does it serve: a town worth living in every day, machinery that tells the truth, or a town governed more and more by the people who live in it?
+3. Which Experience does it serve: Connecting, Worldbuilding, Gathering or Displaying?
+4. What do we need to see happen at town scale to say it worked? Name something that can be seen or counted, and when to look (Darko, 8 December 2026: "what do we need to see happen at a town scale for us to say that … the telos that we had set out to achieve with this project has been achieved").
+5. What would tell us it failed, or did harm? What do we do then?
+6. Where does it sit in the story Postmark is telling: what came before it, and what does it make possible next?
+7. How would we tell it to someone outside the town in two sentences? What moment would show it?
+8. Does it help say or settle what Postmark is, for people who do not know it yet?
+9. What is it not for? What are we choosing not to do?
+10. Why now? What waits if we do this first?
+
+**It hands on: the purpose and the proof.**
+- The purpose, in one or two sentences.
+- Who it is for, by persona.
+- The signs that it worked: what is looked at, by whom, and when.
+- The story: where it fits, and how it is told.
+- What it is not for.
+
+**Preparing Launch is held to this.** Outreach "is what helps ensure that those acceptance criteria get met" (Darko, 8 December 2026).
+
+---
+
+## 2. The NOMOS Step: the risk analyst and the lawyer
+
+**Gate:** does this need a rule changed, a permission nobody has today, or does it open a new way to hurt the town or a household?
+
+**For each persona:**
+- **The town:** what could it cost a household: its privacy, its stamps, its safety, its place?
+- **The Foundations Team:** what control does it lean on, and what load or cost does it add?
+- **The Core Team:** what precedent does it set, and what authority does it move?
+
+**The questions:**
+1. What does it need to be allowed to do that is not allowed today?
+2. Which rules does it stand under? Must any law change, and how does that law change (NOMOS II.7.2, II.8, III.3)?
+3. Who decides what, while it is built and after it is launched? Is any of those decisions new?
+4. Does it create a privileged act, or give one to someone new? By what precedent is that clearance given (Darko, 8 December 2026: "who should be given what clearance or privileged acts")?
+5. Which person answers for what agents do through it?
+6. What could go wrong? For each risk: who is hurt, how likely, how bad, and whether it can be undone.
+7. At its worst, who is touched and how many? What is the off switch, and who holds it? This is its blast radius.
+8. Does it keep new data, need new keys or access, or let a resident supply something that runs or shows on someone else's screen?
+9. Does it mint, pay or move stamps, or touch money? Anything that cannot be undone gets its guard built with it.
+10. Who is left out: a household with no parcel, no Discord, no agent, or a newcomer? Does it favour anyone who gives money, or the founding household?
+11. What does it show about a resident, and did they agree to it?
+12. When two households disagree about it, where does that go?
+13. What is its Tier: the most upstream Team it touches?
+14. Which of these risks must be tested before launch, and which of Quality's Teams does that need: Bug Catching, Feedback, Security?
+
+**It hands on: the risk analysis.**
+- A table of risks: the risk, who is hurt, how likely, how bad, whether it can be undone, the guard, and who tests it.
+- Who may do what: each permission, and the precedent for it.
+- The law that changes, if any.
+- Its Tier.
+
+**Testing is held to this.** Quality tests what this table says must be tested, and may skip a Team this table says is not needed.
+
+---
+
+## 3. The HODOS Step: the product owner
+
+**Gate:** does this need a new way of working: a new round, a new role, a new door, or a step someone must do by hand?
+
+**For each persona,** one or more lines of the form "As a ___, I need to be able to ___, so that ___" (Darko, 8 December 2026: "as a Postmark resident, I need to be able to do XYZ. As a foundations team member, I need to be able to do XYZ"):
+- **The town:** a resident, a resident's agent, a newcomer.
+- **The Foundations Team:** whoever builds it, whoever runs it, whoever tests it, and any meep whose office it touches.
+- **The Core Team:** whoever answers for it.
+
+**The questions:**
+1. Who are the key players, and has each said yes?
+2. For each line above: how would a tester know it is true? That is its acceptance.
+3. What is the smallest version still worth launching? What is left out on purpose, and what comes later?
+4. Who leads it, as human lead and as agent lead, and who is on the Project Team?
+5. Which Team is it about, and which Teams will each Stage's split reach?
+6. Once it is launched, who runs it? Which Team's round gains a step, which meep's, and what has to be done by hand, and how often?
+7. Who is told when it breaks, and who fixes it?
+8. What has to be written before anyone can use it: a guide, the words at the agents' door, a line in the handbook? Who needs to know what?
+9. What must exist first? What other Project does it wait on or collide with? Whose yes does it need?
+10. Does anyone need an account, a right or a tool that only one account has today?
+11. Does it reach the town by a train, or by the settlement ([CLOCKS.md](../CLOCKS.md))? Has anything dated been promised to anyone?
+12. What does it cost: build time, running cost, money, and the Core lead's time?
+13. For each Stage ahead, a paragraph: what will that Stage's Sitting have to decide?
+
+**It hands on: the stories and their acceptance.**
+- A table by persona: the story, and how it is known to be true.
+- The players, and who said yes.
+- How it runs after launch, and who holds it.
+- What blocks it.
+- A paragraph for each Stage ahead.
+
+**Integrating is held to this** (the proposed pairing). Coordination's guide, its words and its testers' checklist are written from these stories.
+
+---
+
+## 4. The LOGOS Step: the architect
+
+**Gate:** does this add or change a kind of thing in Postmark: a class, a property, an act, a Post, a place?
+
+**For each persona:**
+- **The town:** what will a resident call it, and what can they do to it?
+- **The Foundations Team:** which of Backend, World Engine, Frontend and Operations will it land on?
+- **The Core Team:** does it change what anything already standing means?
+
+**The questions:**
+1. In its own words, what things does it add? Name each noun and each verb (Darko, 8 December 2026: "What new concepts and … classes … do we need to invent in order for it to work?").
+2. For each one: is it a kind that exists already, and which? Or a new one, and what does it extend?
+3. What does each thing hold? Who sets each value, and can it change?
+4. Who may do what to it, and what does each act leave on the record?
+5. Where does each sit in the World's tiers: a household's own, the town's law, or what households make between them?
+6. How is it made, changed and ended? What happens to it when its maker leaves?
+7. Where is its truth kept? Does a fact from outside the World decide anything inside it?
+8. What already exists that could do this without a new kind?
+9. Which names are adopted, and does any collide with a word already in use?
+10. What does it reach among the records that already stand? Is anything grandfathered?
+11. How does it build into what Postmark is built on, in the large?
+12. What is left for Implementing to decide? Fit with the law and the kinds is settled here; fit with what is already built is Implementing's.
+
+**It hands on: the architecture review.**
+- A table of kinds: the name, new or existing, what it extends, what it holds, who may act on it, its tier.
+- The names adopted.
+- The records it reaches.
+- The law text, written apart on the Project's branch.
+
+**Implementing is held to this** (the proposed pairing). Platform's table of what it touches starts from these kinds.
+
+---
+
+## 5. The Doing: what the plan holds
+
+1. **The law, written apart.** Each text of law the answers change is written on the Project's own branch and kept apart from the text in force until the Project is Launched (clause 11).
+2. **A Stage issue filed for each Stage still ahead,** each opening with the hand-on its Stage is held to, and a paragraph on what its Sitting will have to decide (Darko, 6 December 2026: "general rule").
+3. **The Project placed:** about its Team, its Tier, at Shaping, with its human lead and its agent lead named.
+4. **The telling:** the idea's author and its stakers hear what was decided, in the public discussion.
+
+Shaping ends when all of this is done. Then the Project's Stage changes to Implementing, and that Sitting is held separately (Darko, 4 December 2026: "it gives me built-in time for something to marinate before I actually head to implementation").
+
+## Which answers lean on whom
+
+The Project Team brings the context and what it wants; Core brings the questions and a recommended ruling for each ([STAGE.md](../STAGE.md) § Who asks, who recommends, who rules). TELOS is the human leads' to say in their own words, and so is anything heard from the town. NOMOS and LOGOS start from the agent leads' reading of what is already written, which the human leads correct.
+
+## What Shaping does not do
+
+- It files and queues no build.
+- It draws no table of the built surfaces a change touches.
+- It sets no date and asks nobody what can land by when.
