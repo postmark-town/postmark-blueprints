@@ -1,0 +1,58 @@
+---
+name: implementing-sitting
+description: The Sitting that opens a Project's Implementing Stage. The Project Team and Platform decide what gets built, what it touches in what is already built, and who builds each piece, and end with the builds as the Stage's Doing. Use when a Project's Shaping Doing is done, or when a Foundations Tier Project is ready to be built. Read SITTING.md first.
+---
+
+> **A draft on the Project's branch (Creating HODOS).** Nothing here is in force until the Project is Launched. Lines marked **[OPEN]** are not decided.
+
+# The Implementing Sitting
+
+Everything in [SITTING.md](../SITTING.md) holds here. This page adds only what is Implementing's own. Implementing is the Stage "in which something that does not exist yet gets built".
+
+- **It decides what is built and how that fits what already stands.** It does not reopen what the Project is: that was Shaping's.
+- **The Stage Team is Platform,** through Backend, World Engine, Frontend and Operations.
+- **Work that touches Foundations is done, then said** (the Path, clause 4), so nothing here waits for a ruling unless it touches Core.
+- **An answer that would change what Shaping decided is not settled here.** The Project moves back to Shaping (clause 12).
+
+## Before this Sitting, as well as what every Sitting does
+
+1. **Read Shaping's record, not a summary of it:** the Shaping Sitting issue's answers, and the law it wrote on the Project's branch. For a Project that enters the Path here, read why it exists at its source.
+2. **Each Platform lead whose ground it touches writes a note, asked the day this Sitting issue is filed.** The ask goes on the Sitting issue with Shaping's answers pasted in.
+   - A note is one row per surface: what it does today, which answer touches it, and keep, change, replace or retire.
+   - **A note is about how the new thing fits the product that exists, never about time.** Nobody is asked what can land by a date.
+3. **The one page this Sitting opens on is the table "What it touches".** Every surface, one row each.
+
+## The questions
+
+| Question | The Project Team brings (the what) | Platform brings (the how) |
+|---|---|---|
+| **What gets built?** | What Shaping decided, and what the Project cannot do without | The smallest thing that does it, and what is left out on purpose, said plainly |
+| **What does it touch?** | What must not change for the people who use it today | The table, and a proposal for every row marked change, replace or retire |
+| **Who builds each piece?** | Who on the Project Team can answer the builders' questions, and how fast | The lead for each piece, and where this Project sits among the others Platform is carrying |
+| **What does it owe on the way to the live town?** | Anything promised to a resident or to the town about it | Which changes the Core lead looks at before they go in: the site, the agent door and its docs, money, sign-in, the server. Whether it rides a train or goes as a hotfix is asked, never assumed |
+| **What will the next Stages need from the build?** | What a newcomer will have to be told, and what would count as it working | The words a guide will need and the things a tester will have to walk, handed forward to the Integrating and Testing Sittings |
+
+**Which answers lean on whom.** Most of this Sitting is the agent leads' work: the notes, the table, who builds what. The human leads decide the rows that change what a person sees or does, look at the pictures, and may answer "your recommendation is fine" to the rest.
+
+**[OPEN]** Where a Project's changes are built. One branch per Project across every repository, joined to a train when Integrating is done, was said on 5 December 2026 and not ruled.
+
+## Implementing's Doing: what the plan holds
+
+1. **Each build is its own issue,** carrying the decided lines that govern it and the surfaces it owns from the table, so its brief and its report account for each one.
+2. **Anything decided that carries a date is its own issue too,** with the date on it.
+3. **The builds are queued** in the order Platform's leads can take them. Every issue the Sitting puts out takes the Sitting issue's priority unless said otherwise.
+
+The check before the plan is reviewed is the table itself: no row without a decision or a named owner.
+
+**[OPEN]** What "all of its Doing is done" means for Implementing: merged to the Project's branch, merged to a train, or reviewed and green. The Project's Stage changes to Integrating only then.
+
+## After the Sitting, while the builds run
+
+- **Before settling a builder's question, read the Sitting issue's record again.** A summary is not the decision.
+- **Inside what was decided:** the lead of that ground settles it and says so on the build's issue.
+- **Outside it:** a design question the Sitting did not settle, money, law, or a resident's words goes back to both Teams' leads; if it touches Core, to the Core lead.
+
+## What this Sitting does not do
+
+- It does not change what the Project is, its Tier or its law.
+- It writes no guide, names no tester and writes no launch story. Those are the next three Stages' Sittings.
