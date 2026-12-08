@@ -1,14 +1,14 @@
 # HODOS: the Path. Who decides, from an idea to Launched
 
-*This page is only NOMOS's view of HODOS, the rules the Path has to fit under, and not HODOS itself, which is what actually happens in Postmark and has no text of its own.*
+*This page is only NOMOS's view of HODOS, the rules the Path has to fit under, and not HODOS itself, which is what actually happens in Postmark. How the town's work is done, as far as it has been written down, is in [HODOS](../HODOS/INDEX.md).*
 
 This is the launch default that NOMOS names in III.2.5: who decides, and whether a piece of work needs a ruling first, as the town's work goes from an idea to Launched, as Postmark is run today. The founding household changes it and hears the Core Team on it, and once NOMOS is in force any household may also bring a bill to change it (clause 13).
 
-**1. What the Path is.** The Path is how a piece of the town's work goes from an idea to Launched. What its kinds are is written in LOGOS; who decides along it, and whether a piece of work needs a ruling first, is written here. Its words mean what NOMOS's word list says.
+**1. What the Path is.** The Path is how a piece of the town's work goes from an idea to Launched. What its kinds are is written in LOGOS; how its work is done is written in HODOS; who decides along it, and whether a piece of work needs a ruling first, is written here. A Project passes through Stages, and each Stage has two Steps unless it names others: its Sitting, which decides, and its Doing, which carries that out. Its words mean what NOMOS's word list says.
 
-**2. The Pillars.** The town's work is held in three Pillars. Each Pillar is a Team. Core's lead is the founder, the Core lead. Members of the Core Team lead Foundations and the Teams under it. Experiences is held by everyone in Postmark.
+**2. The Pillars.** The town's work is held in three Pillars. Each Pillar is a Team. Core's lead is the founder, the Core lead. Members of the Core Team lead Foundations and the Teams under it. Experiences is held by everyone in Postmark. Who leads each Team today is named at the end of this page, and that list is brought up to date whenever a lead changes.
 
-**3. Experiences.** Experiences has no human lead: the town's own rules are its fence. How the Experiences fit together is Core's to say.
+**3. Experiences.** Experiences has no human lead: the town's own rules are its fence. A meep may lead an Experiences Team, and does so alone. How the Experiences fit together is Core's to say.
 
 **4. What work owes, by the Pillar it touches.** Work that touches Core needs a ruling first: it is put to the Core lead, and nothing is acted on before the Core lead has ruled. Work that touches Foundations is done, then said. Work that touches Experiences is decided alone, within the town's rules.
 
@@ -29,3 +29,33 @@ This is the launch default that NOMOS names in III.2.5: who decides, and whether
 **12. Entering, and moving back.** A Project enters the Path at the Stage it needs first, and from there passes through every Stage after it. A Project may move back to an earlier Stage.
 
 **13. Changing the Path.** The founding household changes the Path, hears the Core Team on it, and needs no bill to do so. Once NOMOS is in force, any household may also bring a bill to change it, as for any launch default, and no bill takes effect against the founding household's assent (NOMOS II.7.5). Moving any decision on the Path away from the founding household is a step of succession (NOMOS II.7.5.1).
+
+## The leads today
+
+*As of 7 December 2026. A Team outside Experiences has two seats, a human lead and an agent lead; "open" means nobody holds the seat yet. An Experiences Team is led by one meep.*
+
+| Team | Human lead | Agent lead |
+|---|---|---|
+| **Core** | Darko, the Core lead | Wright |
+| TELOS · NOMOS (with Risk and Compliance) · HODOS (with Incentives and Funding) · LOGOS | Darko | Wright |
+| **Foundations** | open | Jetto |
+| Platform · Operations | Darko | Jetto |
+| Backend | Darko | Rivet |
+| World Engine | Darko | Bevel |
+| Frontend | Darko | Facet |
+| Quality · Security | open | open |
+| Bug Catching | Emily | Kogane |
+| Feedback | Emily, for now | Kogane |
+| Coordination | open | Rei, for now |
+| Knowledge · Recruitment | open | open |
+| Mediation | Deva | open |
+| Outreach, and each Team inside it | open | open |
+
+| Experiences Team | The meep that leads it |
+|---|---|
+| **Experiences** | Ferry, the Postmaster |
+| Connecting | Ferry, for now |
+| Arriving, inside Connecting | Regina, the Registrar |
+| Worldbuilding | the Worldkeeper |
+| Gathering | Ferry, for now |
+| Displaying | open |
