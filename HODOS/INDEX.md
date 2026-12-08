@@ -11,7 +11,7 @@ What its kinds are is LOGOS's to say. Who decides along it is NOMOS's ([HODOS: t
 ## The tree
 
 ```
-The Path: a Project passes through its Stages in order
+The Path: every Project passes through every Stage, in order
 │
 ├─ Every Stage has two Steps by default: its Sitting, then its Doing
 │    └─ SITTING.md ............ what every Sitting shares: the two Teams, who does what, where it is held, how it ends

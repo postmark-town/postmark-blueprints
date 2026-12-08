@@ -1,9 +1,9 @@
 ---
 name: shaping-sitting
-description: The Sitting that opens a Project's Shaping Stage. The Project Team and Core answer the four questions (TELOS, NOMOS, HODOS, LOGOS) and end with Shaping's Doing, which includes a Sitting filed for each Stage still ahead. Use when a Project is picked up and enters the Path at Shaping. Read SITTING.md first.
+description: The Sitting that opens a Project's Shaping Stage. The Project Team and Core answer the four questions (TELOS, NOMOS, HODOS, LOGOS) and end with Shaping's Doing, which includes a Sitting filed for each Stage still ahead. Use when a Project is picked up: every Project passes through Shaping, and a Foundations Tier Project's is short. Read SITTING.md first.
 ---
 
-> **A draft on the Project's branch (Creating HODOS).** Nothing here is in force until the Project is Launched. Lines marked **[SAID, NOT RULED]** are the founder's words from a conversation, not a ruling.
+> **A draft on the Project's branch (Creating HODOS).** Nothing here is in force until the Project is Launched.
 
 # The Shaping Sitting
 
@@ -32,7 +32,7 @@ Everything in [SITTING.md](../SITTING.md) holds here. This page adds only what i
 
 **Which answers lean on whom.** TELOS is the human leads' to say in their own words, and so is anything heard from the town. NOMOS and LOGOS start from the agent leads' reading of what is already written, which the human leads correct.
 
-A Foundations Tier Project answers each in a few lines. **[SAID, NOT RULED]** Darko, 7 December 2026: picking the Project up is its TELOS answer; giving it a Tier is its NOMOS answer; its lead and its discussion are its HODOS answer; which kinds, classes and code it concerns is its LOGOS answer.
+Every Project passes through Shaping, and a Foundations Tier Project answers each question in a few lines (Darko, 7 December 2026): picking the Project up is its TELOS answer; giving it a Tier is its NOMOS answer; its lead and its discussion are its HODOS answer; which kinds, classes and code it concerns is its LOGOS answer.
 
 ## Shaping's Doing: what the plan holds
 

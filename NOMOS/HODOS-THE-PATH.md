@@ -26,7 +26,7 @@ This is the launch default that NOMOS names in III.2.5: who decides, and whether
 
 **11. Shaping.** A Project at Shaping is shaped before it is built: its Sitting decides, and the Sitting's Doing writes what was decided into each text of law it changes. Where the Shaping finds that a law must change, that law is changed the way it changes (NOMOS II.7.2, II.8 and III.3). That writing is kept apart from the text in force until the Project is Launched. A Project leaves Shaping only when all of its Doing is done, and that Doing includes filing a Sitting for each Stage the Project still has to pass through, saying how it becomes real there. Its next Stage begins by holding that Sitting, separately.
 
-**12. Entering, and moving back.** A Project enters the Path at the Stage it needs first, and from there passes through every Stage after it. A Project may move back to an earlier Stage.
+**12. Every Stage, and moving back.** A Project passes through every Stage, in order; none is skipped, and a Stage that has little to decide for it is short. A Project may move back to an earlier Stage.
 
 **13. Changing the Path.** The founding household changes the Path, hears the Core Team on it, and needs no bill to do so. Once NOMOS is in force, any household may also bring a bill to change it, as for any launch default, and no bill takes effect against the founding household's assent (NOMOS II.7.5). Moving any decision on the Path away from the founding household is a step of succession (NOMOS II.7.5.1).
 
