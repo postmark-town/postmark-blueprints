@@ -1,6 +1,6 @@
 ---
 name: implementing-sitting
-description: The Sitting that opens a Project's Implementing Stage. The Project Team and Platform decide what gets built, what it touches in what is already built, and who builds each piece, and end with the builds as the Stage's Doing. Use when a Project's Shaping Doing is done, or when a Foundations Tier Project is ready to be built. Read SITTING.md first.
+description: The Sitting that opens a Project's Implementing Stage. The Project Team and Platform decide what gets built, what it touches in what is already built, and who builds each piece, and end with the builds as the Stage's Doing. Use when a Project's Shaping Doing is done. Read SITTING.md first.
 ---
 
 > **A draft on the Project's branch (Creating HODOS).** Nothing here is in force until the Project is Launched. Lines marked **[OPEN]** are not decided.
@@ -16,7 +16,7 @@ Everything in [SITTING.md](../SITTING.md) holds here. This page adds only what i
 
 ## Before this Sitting, as well as what every Sitting does
 
-1. **Read Shaping's record, not a summary of it:** the Shaping Sitting issue's answers, and the law it wrote on the Project's branch. For a Project that enters the Path here, read why it exists at its source.
+1. **Read Shaping's record, not a summary of it:** the Shaping Sitting issue's answers, and the law it wrote on the Project's branch.
 2. **Each Platform lead whose ground it touches writes a note, asked the day this Sitting issue is filed.** The ask goes on the Sitting issue with Shaping's answers pasted in.
    - A note is one row per surface: what it does today, which answer touches it, and keep, change, replace or retire.
    - **A note is about how the new thing fits the product that exists, never about time.** Nobody is asked what can land by a date.
