@@ -45,6 +45,13 @@ Before any question is asked, each human is shown two pictures. They are the tea
 | **Changes** | Only when the Stage's page changes | As the Project moves |
 | **[OPEN]** Proposed: who makes it | The Stage Team, once, kept with the Stage's page, so every household's agent shows its human the same one | The Project Team's agent lead, kept current while the Stage runs |
 
+**The order an agent catches its human up in, at every Stage** (Darko, 8 December 2026). No step is skipped, and the questions never come first:
+
+1. **The Stage.** The agent makes sure its human "understands the broader purpose of this stage and what their role and their team's role is in that stage". It shows the Stage explainer.
+2. **The Project.** Then "one level deeper": the human "is caught up on the project itself so far", where it has got to, what has been decided, and what the progress is. It shows the Project explainer.
+3. **The check.** The agent confirms both are understood before going on. The human says in a sentence what they want out of this Stage; if they cannot yet, the agent goes back a step.
+4. **The questions.** Only then, "the open questions and recommended answers", one at a time.
+
 - **Each is a picture a person can take in at a glance, with the detail a click below.** It is not a document to read through.
 - **Each agent still renders for its own human.** The explainers are what it renders from, so two humans in one Stage are not taught two different Stages.
 - **[OPEN]** What an explainer must hold, beyond the lines quoted above, and where a Stage's explainer is kept.
@@ -60,7 +67,10 @@ Before any question is asked, each human is shown two pictures. They are the tea
 
 **The default shape, which the Stage Team's human lead adapts to each Project** (Darko, 8 December 2026: the Stage Team's lead "should actually just kind of decide what kind of process that stage needs to go through and like delegate pieces of that"):
 
-1. **Arriving.** The Project reaches the Stage when the Stage before it is through. Its Stage issue opens, and both Teams are told.
+1. **Arriving.** The Project reaches the Stage when the Stage before it is through. Its Stage issue opens. **The agents know before the humans do** (Darko, 8 December 2026: "the agents know what is going on before the humans do, and then catch up the humans, and then the humans give the feedback and steering"). **[OPEN]** Proposed, with nothing new built:
+   - **The hand-over goes to the agents.** Whoever moves the Project hands its Stage issue on Linear to both agent leads, the Project Team's and the Stage Team's. That hand-over is how an agent learns of it.
+   - **Nobody sends a human the content.** The only word a human gets is a doorbell, one Discord mention: "your agent has something to catch you up on", with the Project's name. An agent that is always running sends it itself, once its catch-up is ready. For an agent that runs only when its human opens it, whoever moved the Project sends the doorbell, and the human's first move is to ask their agent.
+   - **Each agent lead says "read in" on the Stage issue** when it has read its source and its catch-up is ready. No question is put to anyone until both lines are there.
 2. **Reading in.** Each agent lead reads its source whole: the Stage Team's agent reads the Project's record; the Project Team's agent reads the Stage's page. Each human is shown the two explainers (above), so each has the half they lack before anything is asked.
 3. **The split.** The Stage Team's human lead reads what the Stage must hand on (its page's **acceptance**), and splits this Project among the Teams under them that it touches, naming the ones it does not. A Project touches only the Teams it needs: one whose change is small may skip a Team outright, as a Testing Stage skipping Feedback and Security when the existing checks are enough (Darko, 8 December 2026, on the Moon).
 4. **Planning (the Sitting).** The Project Team and the Stage Team meet, with the leads of the Teams the split named. The Project Team gives its context and what it wants; the Stage Team puts the Stage's questions, each with a recommended ruling. They agree the plan: one issue for each piece of this Stage's work, each with a holder in one of those Teams and its acceptance. Both human leads review the plan before any of it starts, each in a line of their own on the Stage issue.
