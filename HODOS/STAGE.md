@@ -50,7 +50,7 @@ Before any question is asked, each human is shown two pictures. They are the tea
 1. **The Stage.** The agent makes sure its human "understands the broader purpose of this stage and what their role and their team's role is in that stage". It shows the Stage explainer.
 2. **The Project.** Then "one level deeper": the human "is caught up on the project itself so far", where it has got to, what has been decided, and what the progress is. It shows the Project explainer.
 3. **The check.** The agent confirms both are understood before going on. The human says in a sentence what they want out of this Stage; if they cannot yet, the agent goes back a step.
-4. **The questions.** Only then, "the open questions and recommended answers", one at a time.
+4. **The questions.** Only then, "the open questions and recommended answers", as one set to review.
 
 - **Each is a picture a person can take in at a glance, with the detail a click below.** It is not a document to read through.
 - **Each agent still renders for its own human.** The explainers are what it renders from, so two humans in one Stage are not taught two different Stages.
@@ -58,7 +58,8 @@ Before any question is asked, each human is shown two pictures. They are the tea
 
 ## Who asks, who recommends, who rules
 
-- **The Project Team provides the context and what it wants. The Stage Team provides the questions and a recommended ruling for each** (Darko, 8 December 2026, asked as a question: "the project team provides the context and … what they want, and then the stage team provides the questions and recommended rulings?").
+- **The Project's agent lead drafts the whole set first:** the shape it recommends for the Project at this Stage, the questions, and a recommended answer to each, written for its human lead to review in one piece (Darko, 9 December 2026: "I think the one question at a time might he a bit annoying. We should prefer a system where the project lead agent creates the full set of recommended shape, questions, and recommended answers for the human to review"). The questions come from the Stage's own page; the agent may drop one that does not apply, saying why, and add one that is missing.
+- **The Stage Team reviews what comes back.** It adds the questions the draft missed and a recommended ruling where an answer collides with how the Stage works (Darko, 8 December 2026, asked as a question: "the project team provides the context and … what they want, and then the stage team provides the questions and recommended rulings?").
 - **[OPEN]** Proposed refinement: some questions only the Project Team can answer (what it is for; the smallest version worth launching). On those the Project Team answers, and the Stage Team recommends only where the answer collides with something already written.
 - **[OPEN]** Proposed: who rules follows the same line. The Project's human lead rules on the what; the Stage Team's human lead rules on the how. At Shaping the Stage Team's human lead is the Core lead, and that review is the ruling work touching Core owes.
 - **A recommendation says where each of its premises was read,** or says "not checked".
@@ -110,7 +111,7 @@ A Team with no lead yet is still a Team to split to: its piece waits for a holde
 
 ## While it runs
 
-- **One question at a time.** If asked what a question means, answer plainly and say what each answer would change.
+- **The whole set at once, never one question at a time.** The human reads the recommended shape and each recommended answer, and changes what they disagree with. If asked what a question means, answer plainly and say what each answer would change.
 - **Every question is written on the Stage issue before it is asked, and every answer in the same beat.**
 - **A question that needs digging becomes its own issue,** handed to whoever can dig; the question stays open and names it.
 - **An ask for other work never goes on the Stage issue.**
