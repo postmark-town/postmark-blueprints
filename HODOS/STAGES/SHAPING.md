@@ -3,7 +3,7 @@ name: shaping
 description: The Shaping Stage, whatever the Project. Core looks at the Project through its four Lenses in turn (TELOS, NOMOS, HODOS, LOGOS), one Step each, and each Step hands on a written piece that a later Stage is held to. The questions for each Lens, how deep to go, and how a "this changes nothing" has to be shown. Read STAGE.md first.
 ---
 
-> **A draft on the Project's branch (Creating HODOS).** Nothing here is in force until the Project is Launched. **The split into a Step for each Lens is being tried and is not ruled** (Darko, 8 December 2026: "I'm honestly partly considering splitting shaping into 4 sittings. So it would have 5 steps total"). Lines marked **[OPEN]** are not decided.
+> **A draft on the Project's branch (Launching HODOS, called Creating HODOS until 9 December 2026).** Nothing here is in force until the Project is Launched. **The split into a Step for each Lens is being tried and is not ruled** (Darko, 8 December 2026: "I'm honestly partly considering splitting shaping into 4 sittings. So it would have 5 steps total"). Lines marked **[OPEN]** are not decided.
 
 # Shaping
 

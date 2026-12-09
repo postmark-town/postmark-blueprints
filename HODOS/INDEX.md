@@ -1,6 +1,6 @@
 # HODOS: how Postmark's work is actually done
 
-> **A draft on the Project's branch (Creating HODOS).** Nothing here is in force until the Project is Launched.
+> **A draft on the Project's branch (Launching HODOS, called Creating HODOS until 9 December 2026).** Nothing here is in force until the Project is Launched.
 
 HODOS is the Path: the way a Post from anyone in the town becomes real. The truest HODOS is what actually happens in Postmark. This folder is our best attempt to capture it as **skills**, the written ways the work is done, and to show **how the skills connect** (Darko, 7 December 2026: "Hodos is basically just like our Postmark skills folder… it should also say like how the skills connect. So it's almost like a tree of skills").
 

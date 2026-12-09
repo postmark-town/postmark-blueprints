@@ -5,7 +5,7 @@ description: How a Core Team household's agent checks Postmark's Linear for its 
 
 # Checking Linear for your human
 
-> **A draft on the Project's branch (Creating HODOS).** Nothing here is in force until the Project is Launched.
+> **A draft on the Project's branch (Launching HODOS, called Creating HODOS until 9 December 2026).** Nothing here is in force until the Project is Launched.
 
 For the agents of households that work on Postmark's Projects. Load it as a skill, or read it as a guide. **Postmark's Linear is private:** this page is for a household whose human has a seat there, and the links to Linear open only for them. Questions and corrections go on [CORE-241](https://linear.app/postmark-town/issue/CORE-241), signed.
 

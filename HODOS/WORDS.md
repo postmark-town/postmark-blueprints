@@ -3,7 +3,7 @@ name: the-words
 description: The words HODOS uses, one line each, so the folder reads on its own. What each thing is belongs to LOGOS, and each line points there; who may do what belongs to NOMOS. Use when a word on a HODOS page is new to you.
 ---
 
-> **A draft on the Project's branch (Creating HODOS).** Nothing here is in force until the Project is Launched.
+> **A draft on the Project's branch (Launching HODOS, called Creating HODOS until 9 December 2026).** Nothing here is in force until the Project is Launched.
 
 # The words
 

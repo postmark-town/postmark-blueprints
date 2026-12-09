@@ -3,7 +3,7 @@ name: stage
 description: What every Stage of the Path has in common, whatever the Project. Two Teams meet at it, each knowing only half; the Stage Team's human lead splits the Project among the Teams under them, a plan is agreed, and the plan is delivered. The Sitting is one part of this. Read it before any Stage's own page (STAGES/).
 ---
 
-> **A draft on the Project's branch (Creating HODOS).** Nothing here is in force until the Project is Launched. **This is a work in progress:** we are still finding out how Stages run, and this page will change as we learn (Darko, 7 December 2026). Lines marked **[OPEN]** are not decided.
+> **A draft on the Project's branch (Launching HODOS, called Creating HODOS until 9 December 2026).** Nothing here is in force until the Project is Launched. **This is a work in progress:** we are still finding out how Stages run, and this page will change as we learn (Darko, 7 December 2026). Lines marked **[OPEN]** are not decided.
 
 # A Stage
 

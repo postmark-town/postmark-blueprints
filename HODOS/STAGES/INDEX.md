@@ -3,7 +3,7 @@ name: the-stages
 description: The Path, Stage by Stage, from an idea Posted to a Project Launched. For each Stage, what happens, which Team does it, how it ends, and where its own page is. Read this after STAGE.md, before any Stage's own page.
 ---
 
-> **A draft on the Project's branch (Creating HODOS).** Nothing here is in force until the Project is Launched. Lines marked **[OPEN]** are not decided.
+> **A draft on the Project's branch (Launching HODOS, called Creating HODOS until 9 December 2026).** Nothing here is in force until the Project is Launched. Lines marked **[OPEN]** are not decided.
 
 # The Stages, from Posted to Launched
 
