@@ -62,6 +62,7 @@ What this shows: most of the Foundations Tier's skills already exist as the meep
 | [STAGES/INTEGRATING.md](STAGES/INTEGRATING.md), [TESTING.md](STAGES/TESTING.md), [PREPARING-LAUNCH.md](STAGES/PREPARING-LAUNCH.md) | Each of those Stages, a first cut: its acceptance and its split, from what is ruled so far. |
 | [CLOCKS.md](CLOCKS.md) | When work reaches the live town: the weekly train, the settlement, and the three roads. |
 | [WORDS.md](WORDS.md) | The words, one line each. |
+| [CHECKING-LINEAR.md](CHECKING-LINEAR.md) | For a household's agent: how to check Linear for its human once a day, and what to tell them. |
 
 ## What belongs here next
 
