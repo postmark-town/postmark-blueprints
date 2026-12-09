@@ -3,7 +3,7 @@ name: the-clocks
 description: The two clocks that move work into the live town (the weekly train for Projects, and the world settlement for what households make) and the three roads a change can take (a train, a repair, a hotfix). What is ruled today, and what the Project that settles it still has to decide. Use when asking when a Project, a repair or a household's change reaches the town.
 ---
 
-> **A draft on the Project's branch (Creating HODOS).** Nothing here is in force until the Project is Launched. Most of the train's shape belongs to ⚫ Solidifying the Weekly Release Cycle (Linear POS-1368), which has not finished Shaping: this page holds only what is ruled, and points there for the rest. Lines marked **[OPEN]** are not decided.
+> **A draft on the Project's branch (Launching HODOS, called Creating HODOS until 9 December 2026).** Nothing here is in force until the Project is Launched. Most of the train's shape is still being shaped on Linear POS-1368, the release cycle's Sitting, which is part of Launching HODOS since 9 December 2026: this page holds only what is ruled, and points there for the rest. What counts as a hotfix is NOMOS's to say (Linear CORE-255). Lines marked **[OPEN]** are not decided.
 
 # The clocks
 
@@ -25,7 +25,7 @@ The names are ruled: the Testing site, the Integrating cutoff, the Testing cutof
 
 So anything new reaches the live town no sooner than about eight days after it is ready (Darko, 5 December 2026: "get merged to the train before Saturday 6 UTC, and potentially ship after just 8 days").
 
-**[OPEN], for Solidifying the Weekly Release Cycle:** who says a Project is ready to join a train; who says it passed Testing; who says the train launches, or whether it launches by rule with a stop; the launch's exact hour; how a train is rebuilt when a Project is left out; whether the train is for every Project in the Foundations Stages or only for Foundations Tier Projects.
+**[OPEN], for the release cycle's Sitting (POS-1368):** who says a Project is ready to join a train; who says it passed Testing; who says the train launches, or whether it launches by rule with a stop; the launch's exact hour; how a train is rebuilt when a Project is left out; whether the train is for every Project in the Foundations Stages or only for Foundations Tier Projects.
 
 ## Three roads to the live town
 

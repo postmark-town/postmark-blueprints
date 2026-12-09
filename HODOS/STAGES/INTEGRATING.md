@@ -3,7 +3,7 @@ name: integrating
 description: The Integrating Stage, whatever the Project. Coordination makes the Project usable by everyone who has to run it or use it (its guide, its words wherever the change shows, its testers found) and joins it to a train. A first cut; its Sitting and Doing are not written yet. Read STAGE.md first.
 ---
 
-> **A draft on the Project's branch (Creating HODOS).** Nothing here is in force until the Project is Launched. A first cut, from what is ruled so far. Lines marked **[OPEN]** are not decided.
+> **A draft on the Project's branch (Launching HODOS, called Creating HODOS until 9 December 2026).** Nothing here is in force until the Project is Launched. A first cut, from what is ruled so far. Lines marked **[OPEN]** are not decided.
 
 # Integrating
 

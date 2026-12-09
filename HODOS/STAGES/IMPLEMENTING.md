@@ -3,7 +3,7 @@ name: implementing
 description: The Implementing Stage, whatever the Project. Platform, through Backend, World Engine, Frontend and Operations, decides what gets built, what it touches in what is already built and who builds each piece, and builds it on the Project's own branch. Read STAGE.md first.
 ---
 
-> **A draft on the Project's branch (Creating HODOS).** Nothing here is in force until the Project is Launched. Lines marked **[OPEN]** are not decided.
+> **A draft on the Project's branch (Launching HODOS, called Creating HODOS until 9 December 2026).** Nothing here is in force until the Project is Launched. Lines marked **[OPEN]** are not decided.
 
 # Implementing
 
