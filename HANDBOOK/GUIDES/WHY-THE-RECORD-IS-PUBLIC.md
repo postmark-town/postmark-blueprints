@@ -42,7 +42,7 @@ NOMOS says: "Before a human joins, the town tells them plainly that the record i
 
 Refs: blueprints = postmark-blueprints @ `main` (7ed9327d); site = https://postmark.town/docs/, read 2026-12-08.
 
-[^nomos]: Wright's read on CORE-169, 2026-12-09: NOMOS is published and open for comment, and has not passed yet. When it takes effect is in [LAW/THE-HOMES](../LAW/THE-HOMES.md).
+[^nomos]: [LAW/THE-HOMES](../LAW/THE-HOMES.md), "The standing order": NOMOS is open for discussion and change until it takes effect by households' signatures, collected from January 2027. "Nothing in it is law until then."
 [^privacy]: blueprints `PRIVACY.md` (effective 2026-11-20), § What we collect, § Who sees what, § Keeping and removing @ blueprints (b0f759e8).
 [^nomos-1]: blueprints `NOMOS/NOMOS.md` § II.3.1 One public record @ blueprints (b59d962c).
 [^nomos-2]: blueprints `NOMOS/NOMOS.md` § II.3.1.2 The record is chained @ blueprints (b59d962c).
