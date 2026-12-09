@@ -32,7 +32,7 @@ Shaping decides what a Project is and how it becomes real. It was underspecified
   - **the Core Team:** whoever answers for where the town goes.
 - **The four hand-ons together are the Project's brief.** Every later Stage starts by reading it.
 
-**[OPEN]** One Stage issue for Shaping with a section for each Lens, or one issue for each Step. **[OPEN]** Who sits for Core at each Step: today all four Lenses are led by the Core lead and Core's agent lead.
+**[OPEN]** One Stage issue for Shaping with a section for each Lens, or one issue for each Step. **Who sits for Core:** Core's agent lead prepares the Stage's side, and the Core lead reviews it and rules (agreed by Darko, 9 December 2026). So when a household drives a Project, its agent lead drafts the whole set and its human lead reviews it ([STAGE.md](../STAGE.md)); Core's agent lead then reads that set against the four Lenses and the texts, marks where it collides with something written, adds what it missed and gives a recommended ruling for each; and the Core lead looks at what touches Core, where the two sides disagree, and what was left open. The rest stands as the Project Team wrote it. When the Core lead and Core's agent lead drive a Project themselves, a Core Team member whose Team it touches may be asked to read it as the Stage's side. First tried on Household Safety's Shaping.
 
 ## How deep to go
 
