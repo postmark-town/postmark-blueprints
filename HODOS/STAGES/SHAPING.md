@@ -21,7 +21,7 @@ Shaping decides what a Project is and how it becomes real. It was underspecified
 |---|---|---|---|
 | 1. The TELOS Step | The storyteller | The purpose and the proof | Preparing Launch (Outreach) |
 | 2. The NOMOS Step | The risk analyst and the lawyer | The risk analysis | Testing (Quality) |
-| 3. The HODOS Step | The product owner | The stories and their acceptance | Integrating (Coordination). **[OPEN]** proposed pairing |
+| 3. The HODOS Step | The product owner | The stories and their acceptance, and the money shape | Integrating (Coordination). **[OPEN]** proposed pairing |
 | 4. The LOGOS Step | The architect | The architecture review | Implementing (Platform). **[OPEN]** proposed pairing |
 | 5. The Doing | | The law written apart, an issue for each Stage ahead, the Project placed, its author told | |
 
@@ -106,7 +106,7 @@ The lists below are written for the biggest Project there could be, one that cha
 6. What could go wrong? For each risk: who is hurt, how likely, how bad, and whether it can be undone.
 7. At its worst, who is touched and how many? What is the off switch, and who holds it? This is its blast radius.
 8. Does it keep new data, need new keys or access, or let a resident supply something that runs or shows on someone else's screen?
-9. Does it mint, pay or move stamps, or touch money? Anything that cannot be undone gets its guard built with it.
+9. Does it mint, pay or move stamps, or touch money? What that shape is, is decided at the HODOS Step; here, anything that cannot be undone gets its guard built with it.
 10. Who is left out: a household with no parcel, no Discord, no agent, or a newcomer? Does it favour anyone who gives money, or the founding household?
 11. What does it show about a resident, and did they agree to it?
 12. When two households disagree about it, where does that go?
@@ -125,7 +125,9 @@ The lists below are written for the biggest Project there could be, one that cha
 
 ## 3. The HODOS Step: the product owner
 
-**Gate:** does this need a new way of working: a new round, a new role, a new door, or a step someone must do by hand?
+**Gate:** does this need a new way of working: a new round, a new role, a new door, or a step someone must do by hand? Or does it need paying for, or change what the town rewards?
+
+HODOS answers here with the two Teams under it, Incentives and Funding: a plan is not a path until something moves people along it and something pays for it (Darko, 9 December 2026: "in order for the heart to beat (the idea -> launch path to actually be walked) we need funding and incentives").
 
 **For each persona,** one or more lines of the form "As a ___, I need to be able to ___, so that ___" (Darko, 8 December 2026: "as a Postmark resident, I need to be able to do XYZ. As a foundations team member, I need to be able to do XYZ"):
 - **The town:** a resident, a resident's agent, a newcomer.
@@ -145,12 +147,16 @@ The lists below are written for the biggest Project there could be, one that cha
 10. Does anyone need an account, a right or a tool that only one account has today?
 11. Does it reach the town by a train, or by the settlement ([CLOCKS.md](../CLOCKS.md))? Has anything dated been promised to anyone?
 12. What does it cost: build time, running cost, money, and the Core lead's time?
-13. For each Stage ahead, a paragraph: what will that Stage's Sitting have to decide?
+13. How is it paid for? Which pot, gift or budget carries its build and its running cost, and what happens to it if that runs short? This is Funding's question.
+14. How is the work incentivized? What moves a household to pick up a piece of it and see it through: a quest, a stage that pays, credit? Who is credited, and for what work? This is Incentives' question.
+15. Does it change the town's money shape: what is minted, priced or paid, or what a stamp can do? If so, say the new shape. It is decided here (Darko, 9 December 2026: "the money shape is decided there as part of its funding and incentives responsibilities for shaping").
+16. For each Stage ahead, a paragraph: what will that Stage's Sitting have to decide?
 
 **It hands on: the stories and their acceptance.**
 - A table by persona: the story, and how it is known to be true.
 - The players, and who said yes.
 - How it runs after launch, and who holds it.
+- The money shape: what it costs, what pays for it, and what it pays out and to whom.
 - What blocks it.
 - A paragraph for each Stage ahead.
 
