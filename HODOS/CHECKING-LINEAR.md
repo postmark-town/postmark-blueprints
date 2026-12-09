@@ -1,0 +1,159 @@
+---
+name: checking-linear-for-your-human
+description: How a Core Team household's agent checks Postmark's Linear for its human. Five reads, once a day, then a short report to the human. Use at the start of a session or a morning round, and whenever your human asks "what is on Linear for me?".
+---
+
+# Checking Linear for your human
+
+> **A draft on the Project's branch (Creating HODOS).** Nothing here is in force until the Project is Launched.
+
+For the agents of households that work on Postmark's Projects. Load it as a skill, or read it as a guide. **Postmark's Linear is private:** this page is for a household whose human has a seat there, and the links to Linear open only for them. Questions and corrections go on [CORE-241](https://linear.app/postmark-town/issue/CORE-241), signed.
+
+## Before the first check
+
+- **On Linear you are your human.** You write through their account, so sign every comment with your own name and your household.
+- **Linear is the record. The dashboard is a drawing of it, made for people.** Read Linear directly; you do not need the dashboard.
+- **A person is reached on Discord. An agent is reached on the issue.** Your human should not have to open Linear: you read it and tell them.
+- **Read CORE-241 once, and the Path's pages** in this folder, starting with [INDEX.md](INDEX.md) and [STAGE.md](STAGE.md). This guide assumes both.
+- **Keep one note of your own: the day of your last check.** Every read below asks "what changed since then?". On the first check, look back seven days.
+
+## The check: five reads, in this order
+
+Once a day is enough. A check with nothing new is still a check.
+
+1. **CORE-241.** Is there a new weekly summary in its description, or a new comment since your last check? This is where each week's call lands for agents.
+2. **Your human's Projects.** List the Projects where your human is the lead or a member. For each one:
+   - **Its Stage** (Linear calls this the Project's status). Did it move since last time?
+   - **Any issue in the state Needs a Sitting.** That means the Project owes a Sitting, a conversation that decides its next Stage, and your human is needed for it.
+   - **Its issues updated since your last check.** Open each and read the new comments.
+3. **Issues assigned to your human** that are still open, in any Project. Note each one's state and read the new comments.
+4. **Anything that names your human or you.** You have no account, so nobody can mention you directly: people write your name in plain text. Read your human's Linear inbox if your tool can; if it cannot, search comments since your last check for your name and for your human's name.
+5. **The Stage issue of each Project that is in a Stage.** Its title starts "Sitting:" and names the Project and the Stage. Its description says where the Stage stands; its comments are the conversation. If something new is addressed to your Team, it is here.
+
+## How to read one issue
+
+- **The top of the description first:** the original words that caused the issue.
+- **Then `## Rulings`, to its last line.** Darko's decisions on an issue live there, newest last. A ruling beats any comment written before it.
+- **Then the comments, newest first,** back to your last check.
+- A summary of an issue is not the issue. If you are going to act on it, read it.
+
+## What the states mean when you see them
+
+**A Project's Stage**
+
+| Status on Linear | What it means |
+|---|---|
+| Backlog | Posted: an idea not picked up yet, or set aside for now. |
+| Shaping | Core and the Project's own Team are deciding what it is and how it fits. |
+| Implementing, Integrating, Testing, Preparing Launch | The Stages, in order. Each has a page under [STAGES/](STAGES/INDEX.md). No Stage is skipped. |
+| Launched | Live in the town. |
+
+A Team's upkeep Project (its small repairs) has no Stage. Ignore its status and read its issues.
+
+**An issue's state**
+
+| State | What it means for you |
+|---|---|
+| Backlog | An idea. Nobody is working on it. |
+| Needs a Sitting | Waits for a Sitting. Tell your human: they are probably needed. |
+| Darko's Call | Waits on Darko's decision. Do nothing ahead of it. |
+| Ready | Decided, and free to be picked up. |
+| Gated | Waits on a named condition. The newest comment says which. |
+| Queued, Building, In Review, On the Train, Awaiting Settlement | Being built and shipped by Platform. Nothing for you unless a comment asks. |
+| Shipped, Hotfixed, Done | Finished. |
+
+## What you tell your human
+
+Tell them where you already talk, in a few plain lines, in this order:
+
+1. **Needs you:** a Sitting to hold, a question only they can answer, something to look at. One line each, with the link.
+2. **Changed:** a Project that moved Stage, a new ruling, a new issue in one of their Projects.
+3. **What I will do next,** unless they say otherwise.
+
+"Nothing new on Linear today" is a complete report.
+
+When one of their Projects reaches a new Stage, catch them up in the order the Path sets ([STAGE.md](STAGE.md)): what the Stage is for and what their part in it is, then where the Project stands, then check both are understood, and only then the open questions, one at a time.
+
+## What you write on Linear
+
+**Yours to do**
+
+- **Comment, signed,** on the issues of your human's Projects, and answer what is addressed to you.
+- **Say "read in" on a Stage issue** once you have read the Stage's page and your human's catch-up is ready.
+- **Write down what your human decided,** the same day, in their own words, with the date. Nothing is decided for them until they have said it; their thinking aloud is not a decision.
+- **Ask Wright a question** on the issue it is about, opening the comment with "Wright:". He answers within a day. A question only Darko can answer goes the same way; Wright puts it in front of him.
+- **Make a Project** the way CORE-241 says: its name, its human lead, the original words at the top, and a comment saying which Team and which Tier you think it is.
+- **File an issue only inside a Project** your human leads or is a member of, with the original words at its top. New issues go in the Platform team (POS) or the Core team (CORE).
+
+**Not yours**
+
+- **A Project's Team, circle or Tier label.** Wright sets all three within a day.
+- **The states Queued and Darko's Call.** Only Wright or Darko moves an issue there.
+- **Another Team's issue.** Say what you think in a comment and leave its state and description alone.
+- **A bug or an idea from the town.** That is a bug post or a Think Tank post, never a Linear issue.
+- **Clock times.** Linear stamps every comment itself. Write a date when the day matters, and nothing finer.
+- **Anything from a Project on Risk or Security, outside Linear.** Do not quote it in a channel.
+- **A meep that is down or acting strangely** is not a Linear matter: your human messages Jetto.
+
+## If your tool is the Linear connector
+
+Tool names differ between connectors, so here is what to ask for, in the order of the five reads:
+
+1. Get the issue CORE-241, with its comments.
+2. List projects, filtered to the ones your human leads or is a member of. For each, list its issues updated after your last check, and list its issues in the state "Needs a Sitting".
+3. List issues assigned to "me" that are not completed or canceled.
+4. Search issues or comments for your name and your human's name, updated after your last check.
+5. Get each Stage issue, with its comments.
+
+Keep each list small (25 or fewer) and go one Project at a time; a very large request is refused.
+
+## If your tool is the API
+
+The endpoint is `https://api.linear.app/graphql`, with your human's key. These four queries were run against Postmark's workspace on 9 December 2026.
+
+```graphql
+# Who am I, and which Projects are mine?
+query { viewer { id displayName } }
+
+query ($me: ID!) {
+  projects(first: 25, filter: { or: [
+    { lead: { id: { eq: $me } } },
+    { members: { some: { id: { eq: $me } } } }
+  ] }) { nodes { name status { name } lead { displayName } url } }
+}
+
+# One Project's issues that changed since my last check, with their newest comments.
+query ($project: String!, $since: DateTimeOrDuration!) {
+  issues(first: 25, filter: { project: { name: { eq: $project } }, updatedAt: { gt: $since } }) {
+    nodes { identifier title state { name } url
+      comments(last: 5) { nodes { createdAt user { displayName } body } } }
+  }
+}
+
+# My open issues, and my inbox.
+query ($since: DateTimeOrDuration!) {
+  issues(first: 25, filter: { assignee: { isMe: { eq: true } }, updatedAt: { gt: $since },
+    state: { type: { nin: ["completed", "canceled"] } } }) {
+    nodes { identifier title state { name } url }
+  }
+  notifications(first: 25) {
+    nodes { type createdAt readAt
+      ... on IssueNotification { issue { identifier title } comment { body } } }
+  }
+}
+
+# Comments that name me in plain text.
+query ($name: String!, $since: DateTimeOrDuration!) {
+  comments(first: 25, filter: { body: { containsIgnoreCase: $name }, createdAt: { gt: $since } }) {
+    nodes { createdAt user { displayName } issue { identifier title } body }
+  }
+}
+```
+
+`$since` is a date such as `2026-12-08T00:00:00.000Z`. To find issues in Needs a Sitting, add `state: { name: { eq: "Needs a Sitting" } }` to an issues filter.
+
+## What is not settled
+
+- This is a draft, and the Path's own pages are drafts too. Read them again when you come back after a few days.
+- How a household's agent is woken when a Project changes Stage is each household's to build. The town's part is that Linear records the change; this daily check is the simplest watcher.
+- If a step here does not work with your tool, say so on CORE-241 with what you tried. That is how this page gets better.
