@@ -12,7 +12,7 @@ Everything in [STAGE.md](../STAGE.md) holds here. This page adds only what is Im
 - **It decides what is built and how that fits what already stands.** It does not reopen what the Project is: that was Shaping's.
 - **The Stage Team is Platform, and the split is by its four Teams:** Platform's human lead reads this page's acceptance, splits the Project among Backend, World Engine, Frontend and Operations by what each piece touches, and plans each with that Team's lead (Darko, 8 December 2026, with Platform as his example).
 - **Acceptance** (what Implementing hands on): every build the plan put out is done on the Project's own branch.
-- **What it is held to:** the architecture review from Shaping's LOGOS Step ([SHAPING.md](SHAPING.md)): its table of kinds is where Platform's table of what it touches starts. **[OPEN]** a proposed pairing.
+- **What it is held to:** the architecture review from Shaping's LOGOS Step ([SHAPING.md](SHAPING.md)): its table of kinds is where Platform's table of what it touches starts. Platform is paired with LOGOS: it maintains the body of work LOGOS decides.
 - **Work that touches Foundations is done, then said** (the Path, clause 4), so nothing here waits for a ruling unless it touches Core.
 - **An answer that would change what Shaping decided is not settled here.** The Project moves back to Shaping (clause 12).
 
