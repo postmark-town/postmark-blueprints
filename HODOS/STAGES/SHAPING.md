@@ -21,11 +21,11 @@ Shaping decides what a Project is and how it becomes real. It was underspecified
 |---|---|---|---|
 | 1. The TELOS Step | The storyteller | The purpose and the proof | Preparing Launch (Outreach) |
 | 2. The NOMOS Step | The risk analyst and the lawyer | The risk analysis | Testing (Quality) |
-| 3. The HODOS Step | The product owner | The stories and their acceptance, and the money shape | Integrating (Coordination). **[OPEN]** proposed pairing |
-| 4. The LOGOS Step | The architect | The architecture review | Implementing (Platform). **[OPEN]** proposed pairing |
+| 3. The HODOS Step | The product owner | The stories and their acceptance, and the money shape | Integrating (Coordination) |
+| 4. The LOGOS Step | The architect | The architecture review | Implementing (Platform) |
 | 5. The Doing | | The law written apart, an issue for each Stage ahead, the Project placed, its author told | |
 
-- **Each Step feeds the next, and each writes what its sister Stage is later held to** (Darko, 8 December 2026: "telos would help specify the input for outreach"; "Nomos kind of is a sister team with Quality"). If the two proposed pairings hold, the four Lenses run in the reverse order of the four Foundations Stages: what is decided first is proved last.
+- **Each Step feeds the next, and each writes what its sister Stage is later held to** (Darko, 8 December 2026: "telos would help specify the input for outreach"; "Nomos kind of is a sister team with Quality"). The four pairings are Darko's (9 December 2026: "There are pairings: Platform-LOGOS, Coordination-HODOS, Quality-NOMOS, Outreach-TELOS. The shape of each Foundations Team is highly dependent on their Core counterpart. In essence, each Foundations Team's job is to be the maintainer of the body of work that the respective Core Team decides"). So the four Lenses run in the reverse order of the four Foundations Stages: what is decided first is proved last.
 - **Every Step answers for three personas** (Darko, 8 December 2026: "the main personas are … the core team, the foundations team, and the town at large"):
   - **the town:** a resident and their agents;
   - **the Foundations Team:** whoever builds it, runs it and tests it;
@@ -160,7 +160,7 @@ HODOS answers here with the two Teams under it, Incentives and Funding: a plan i
 - What blocks it.
 - A paragraph for each Stage ahead.
 
-**Integrating is held to this** (the proposed pairing). Coordination's guide, its words and its testers' checklist are written from these stories.
+**Integrating is held to this.** Coordination's guide, its words and its testers' checklist are written from these stories.
 
 ---
 
@@ -193,7 +193,7 @@ HODOS answers here with the two Teams under it, Incentives and Funding: a plan i
 - The records it reaches.
 - The law text, written apart on the Project's branch.
 
-**Implementing is held to this** (the proposed pairing). Platform's table of what it touches starts from these kinds.
+**Implementing is held to this.** Platform's table of what it touches starts from these kinds.
 
 ---
 
