@@ -15,6 +15,20 @@ Shaping decides what a Project is and how it becomes real. It was underspecified
 - **Because the Stage Team is Core, its human lead's review of the plan is the Core lead's ruling** that work touching Core owes before anything is done (the Path, clause 4).
 - **It writes no law and files no build.** Writing the law is Shaping's Doing; builds belong to Implementing.
 
+## How Shaping is held
+
+In Darko's words of 10 December 2026.
+
+- **The four pieces are a tangle, not a line.** "all four pieces of the shaping stage all kind of have to happen in a messy interdependent tangle, so any update to one should be made with potential updates to the others in mind." The Steps below are an order to think in. A change to one piece is checked against the other three before it is written down.
+- **The Project Team holds the whole Project as it stands now.** "the Project Team needs to have the full current state for the project (not including change history - otherwise context window bloat becomes insane) across telos, nomos, hodos, and logos in context when engaged in Shaping". So a Project in Shaping keeps one current statement of its four pieces, rewritten as it changes. What was said along the way stays in the Stage issue's Rulings, and is not carried in that statement.
+- **The Stage Team holds the Step in depth.** The "Shaping Stage Team needs to have deep context of the particular step in question": the texts, the precedents and the earlier rulings that Step leans on.
+- **At Shaping an agent's recommendation carries less than it does downstream.** "Due to the intense memory burden of Shaping, agents' recommendations can't really be relied on to the same extent as it is in downstream Stages; the agents' primary role is facilitating conversation, durably and elegantly incorporating human shaping, and vigilantly spotting internal inconsistencies across Shaping's surfaces". So here an agent's first work is three things:
+  - keep the conversation moving;
+  - write what the humans shape into the current statement, at once and cleanly;
+  - say every place where two of the Project's surfaces now disagree.
+
+  A recommended ruling is still given with each open question. The human is expected to shape it, not only to accept it.
+
 ## The shape: five Steps
 
 | Step | The hat | It hands on | The Stage that is later held to it |
