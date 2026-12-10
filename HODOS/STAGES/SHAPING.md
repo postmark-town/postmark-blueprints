@@ -52,7 +52,7 @@ The lists below are written for the biggest Project there could be, one that cha
 ## Before the first Step, as well as what every Stage does
 
 1. **Read the Post the Project was picked up from,** in its author's words, and its public discussion.
-2. **Tell the people the Path says to tell.** The resident who posted the idea and every household that staked on it are told it was picked up (clause 9). The idea's author is asked into the shaping, and "gets to help shape the idea" (clause 10).
+2. **Tell the people the Path says to tell, when the Project came from an idea Post.** The resident who posted the idea and every household that staked on it are told it was picked up (clause 9). The idea's author is asked into the shaping, and "gets to help shape the idea" (clause 10).
 
 ---
 
@@ -202,7 +202,7 @@ HODOS answers here with the two Teams under it, Incentives and Funding: a plan i
 1. **The law, written apart.** Each text of law the answers change is written on the Project's own branch and kept apart from the text in force until the Project is Launched (clause 11).
 2. **A Stage issue filed for each Stage still ahead,** each opening with the hand-on its Stage is held to, and a paragraph on what its Sitting will have to decide (Darko, 6 December 2026: "general rule").
 3. **The Project placed:** about its Team, its Tier, at Shaping, with its human lead and its agent lead named.
-4. **The telling:** the idea's author and its stakers hear what was decided, in the public discussion.
+4. **The telling, for a Project picked up from an idea Post:** the idea's author and its stakers hear what was decided, in the public discussion. A Project that did not come from an idea Post has no public discussion to open (Darko, 9 December 2026: "that's for idea posts taken into shaping").
 
 Shaping ends when all of this is done. Then the Project's Stage changes to Implementing, and that Sitting is held separately (Darko, 4 December 2026: "it gives me built-in time for something to marinate before I actually head to implementation").
 
