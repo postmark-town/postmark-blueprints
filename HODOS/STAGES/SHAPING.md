@@ -21,12 +21,12 @@ Shaping decides what a Project is and how it becomes real. It was underspecified
 |---|---|---|---|
 | 1. The TELOS Step | The storyteller | The purpose and the proof | Preparing Launch (Outreach) |
 | 2. The NOMOS Step | The risk analyst and the lawyer | The roles and personas and what each may do, and the risk analysis | Testing (Quality) |
-| 3. The HODOS Step | The product owner | The stories for those personas and their acceptance, and the money shape | Integrating (Coordination) |
+| 3. The HODOS Step | The product owner | The stories for those personas and their acceptance; what the Project needs from each Stage Team; and the money shape | Integrating (Coordination) |
 | 4. The LOGOS Step | The architect | The architecture review: every new word from the Steps before, fitted, changed or made | Implementing (Platform) |
 | 5. The Doing | | The law written apart, an issue for each Stage ahead, the Project placed, its author told | |
 
 - **Each Step feeds the next, and each writes what its sister Stage is later held to** (Darko, 8 December 2026: "telos would help specify the input for outreach"; "Nomos kind of is a sister team with Quality"). The four pairings are Darko's (9 December 2026: "There are pairings: Platform-LOGOS, Coordination-HODOS, Quality-NOMOS, Outreach-TELOS. The shape of each Foundations Team is highly dependent on their Core counterpart. In essence, each Foundations Team's job is to be the maintainer of the body of work that the respective Core Team decides"). So the four Lenses run in the reverse order of the four Foundations Stages: what is decided first is proved last.
-- **What each Step is for** (Darko, 10 December 2026: "NOMOS defines the roles and personas and their capabilities, HODOS defines the stories for those personas, and LOGOS collects all of the proposed new taxonomy and ontology from the previous shaping steps and decides what can be fit into what already exists, how it affects the other existing nodes, and what new nodes need to be created"). TELOS says what the Project is for and how we will know it worked. So a Step before LOGOS may use a working word freely; LOGOS is where each one is fitted, changed or made.
+- **What each Step is for** (Darko, 10 December 2026: "NOMOS defines the roles and personas and their capabilities, HODOS defines the stories for those personas, and LOGOS collects all of the proposed new taxonomy and ontology from the previous shaping steps and decides what can be fit into what already exists, how it affects the other existing nodes, and what new nodes need to be created"). HODOS also says what the roles and personas that already exist have to do for the Project to become real (Darko, the same day: "what existing roles and personas need to do what in order to enable the project (so essentially dependencies on the Stage Teams)"). TELOS says what the Project is for and how we will know it worked. So a Step before LOGOS may use a working word freely; LOGOS is where each one is fitted, changed or made.
 - **Every Step answers for three personas** (Darko, 8 December 2026: "the main personas are … the core team, the foundations team, and the town at large"):
   - **the town:** a resident and their agents;
   - **the Foundations Team:** whoever builds it, runs it and tests it;
@@ -155,7 +155,7 @@ HODOS answers here with the two Teams under it, Incentives and Funding: a plan i
 13. How is it paid for? Which pot, gift or budget carries its build and its running cost, and what happens to it if that runs short? This is Funding's question.
 14. How is the work incentivized? What moves a household to pick up a piece of it and see it through: a quest, a stage that pays, credit? Who is credited, and for what work? This is Incentives' question.
 15. Does it change the town's money shape: what is minted, priced or paid, or what a stamp can do? If so, say the new shape. It is decided here (Darko, 9 December 2026: "the money shape is decided there as part of its funding and incentives responsibilities for shaping").
-16. For each Stage ahead, a paragraph: what will that Stage's Sitting have to decide?
+16. For each Stage ahead: what does this Project need that Stage Team, and each role in it, to do? These are the Project's dependencies on the Stage Teams. Say also what that Stage will still have to decide.
 
 **It hands on: the stories and their acceptance.**
 - A table by persona: the story, and how it is known to be true.
@@ -163,7 +163,7 @@ HODOS answers here with the two Teams under it, Incentives and Funding: a plan i
 - How it runs after launch, and who holds it.
 - The money shape: what it costs, what pays for it, and what it pays out and to whom.
 - What blocks it.
-- A paragraph for each Stage ahead.
+- **What the Project needs from whom:** a table with a row for each Stage Team, and for any other role or persona that already exists, saying what it has to do for the Project to become real. Each row opens that Stage's issue.
 
 **Integrating is held to this.** Coordination's guide, its words and its testers' checklist are written from these stories.
 
