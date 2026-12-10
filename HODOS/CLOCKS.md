@@ -3,7 +3,7 @@ name: the-clocks
 description: The two clocks that move work into the live town (the weekly train for Projects, and the world settlement for what households make) and the three roads a change can take (a train, a repair, a hotfix). What is ruled today, and what the Project that settles it still has to decide. Use when asking when a Project, a repair or a household's change reaches the town.
 ---
 
-> **A draft on the Project's branch (Launching HODOS, called Creating HODOS until 9 December 2026).** Nothing here is in force until the Project is Launched. Most of the train's shape is still being shaped on Linear POS-1368, the release cycle's Sitting, which is part of Launching HODOS since 9 December 2026: this page holds only what is ruled, and points there for the rest. What counts as a hotfix is NOMOS's to say (Linear CORE-255). Lines marked **[OPEN]** are not decided.
+> **A draft on the Project's branch (Launching HODOS, called Creating HODOS until 9 December 2026).** Nothing here is in force until the Project is Launched. The train is part of Launching HODOS since 9 December 2026, and its shape is settled in that Project's Shaping (Linear POS-1368): this page holds what is ruled there, and who decides on a train is in the Path, clause 15. What counts as a hotfix is NOMOS's to say (Linear CORE-255). Lines marked **[OPEN]** are not decided.
 
 # The clocks
 
