@@ -15,7 +15,7 @@ Everything in [STAGE.md](../STAGE.md) holds here. This page adds only what is In
   - **Recruitment:** the testers it will need, found before the Integrating cutoff.
   - **[OPEN]** Whether Integrating ever needs Mediation, Coordination's third Team.
 - **Acceptance** (what Integrating hands on): the Project has joined a train before that train's Integrating cutoff ([CLOCKS.md](../CLOCKS.md)), with its guide written and its testers named. A Project that arrives later rides the next train.
-- **What it is held to:** the stories and their acceptance from Shaping's HODOS Step ([SHAPING.md](SHAPING.md)): the guide, the words and the testers' checklist are written from them. **[OPEN]** a proposed pairing. **[OPEN]** Proposed: the Testing checklist is written here, from those stories and from the risk analysis, so that Testing starts with a list and does not invent one.
+- **What it is held to:** the stories and their acceptance from Shaping's HODOS Step ([SHAPING.md](SHAPING.md)): the guide, the words and the testers' checklist are written from them. Coordination is paired with HODOS: it maintains the body of work HODOS decides (Darko, 9 December 2026). **[OPEN]** Proposed: the Testing checklist is written here, from those stories and from the risk analysis, so that Testing starts with a list and does not invent one.
 - **Where its changes live.** On the Project's own branch, the same one Implementing used, in every repository it touches, the blueprints included (Darko, 5 December 2026).
 
-**Who says a Project is through this Stage:** Coordination's human lead (the Path, clause 15). **[OPEN]** Its Sitting's questions and its Doing.
+**Who says a Project is through this Stage:** Coordination's human lead (the Path, clause 15). **Its Sitting's questions and its Doing** are Coordination's to propose when its own launch Project is shaped (Darko, 10 December 2026); until then this Stage runs as [STAGE.md](../STAGE.md)'s default, a Sitting and a Doing.

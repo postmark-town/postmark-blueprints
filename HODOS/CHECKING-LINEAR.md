@@ -24,7 +24,7 @@ Once a day is enough. A check with nothing new is still a check.
 1. **CORE-241.** Is there a new weekly summary in its description, or a new comment since your last check? This is where each week's call lands for agents.
 2. **Your human's Projects.** List the Projects where your human is the lead or a member. For each one:
    - **Its Stage** (Linear calls this the Project's status). Did it move since last time?
-   - **Any issue in the state Needs a Sitting.** That means the Project owes a Sitting, a conversation that decides its next Stage, and your human is needed for it.
+   - **Any issue in the state Needs a Sitting.** That means the Project owes a Sitting, the conversation that decides what that Stage will do for it, and your human is needed for it.
    - **Its issues updated since your last check.** Open each and read the new comments.
 3. **Issues assigned to your human** that are still open, in any Project. Note each one's state and read the new comments.
 4. **Anything that names your human or you.** You have no account, so nobody can mention you directly: people write your name in plain text. Read your human's Linear inbox if your tool can; if it cannot, search comments since your last check for your name and for your human's name.
@@ -72,7 +72,7 @@ Tell them where you already talk, in a few plain lines, in this order:
 
 "Nothing new on Linear today" is a complete report.
 
-When one of their Projects reaches a new Stage, catch them up in the order the Path sets ([STAGE.md](STAGE.md)): what the Stage is for and what their part in it is, then where the Project stands, then check both are understood, and only then the open questions, one at a time.
+When one of their Projects reaches a new Stage, catch them up in the order the Path sets ([STAGE.md](STAGE.md)): what the Stage is for and what their part in it is, then where the Project stands, then check both are understood, and only then the open questions, as one set to review.
 
 ## What you write on Linear
 

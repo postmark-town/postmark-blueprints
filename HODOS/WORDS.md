@@ -12,7 +12,7 @@ One line each. **LOGOS is the one home of what a thing is** ([LOGOS § The Path'
 ## The shape of the work
 
 - **Pillar.** One of the three top Teams: Core, Foundations, Experiences.
-- **Team.** A standing body of work, with a human lead and an agent lead, and sometimes a meep. Teams sit inside Teams.
+- **Team.** A standing body of work. Outside Experiences it has a human lead and an agent lead; an Experiences Team is led by one meep. Teams sit inside Teams.
 - **Project.** A body of work with a finish line, about exactly one Team. It moves along the Path; the Team it is about never changes.
 - **Tier.** The most upstream Team a Project's work touches (Darko, 7 December 2026). Written with its Pillar's circle: ⚫ Core, 🔵 Foundations, 🟡 Experiences.
 - **Upkeep.** A Team's home for small repairs. It has no finish line and takes no Stage.
@@ -22,7 +22,7 @@ One line each. **LOGOS is the one home of what a thing is** ([LOGOS § The Path'
 
 - **The Path (HODOS).** How a piece of the town's work goes from an idea to Launched, and is then lived in.
 - **Stage.** One of the six places a Project passes through: Shaping, Implementing, Integrating, Testing, Preparing Launch, Launched. Every Project passes through every Stage.
-- **Step.** A part of a Stage. The Stage Team's human lead sets the Steps a Project needs; the default is two, its Sitting and its Doing. Shaping's draft names five: a Step for each Lens, then its Doing.
+- **Step.** A part of a Stage. Every Stage has two by default, its Sitting and its Doing; a Stage Team may name others for its Stage when it is launched. Shaping's draft names five: a Step for each Lens, then its Doing.
 - **Lens.** One of the four ways Core looks at a Project: TELOS, NOMOS, HODOS, LOGOS. The same four are Core's Teams; "Lens" names them when they are a way of looking, as in "the NOMOS Lens". None contains another. A new word, adopted on 8 December 2026 (Darko: "we can say lens").
 - **Brief.** What Shaping hands on about a Project: the four Lenses' written pieces together. Every later Stage starts by reading it. A working word, not yet adopted.
 - **Explainer.** One of the two pictures a human is shown before a Stage's questions: one of the Stage, one of the Project ([STAGE.md](STAGE.md)).

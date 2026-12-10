@@ -22,7 +22,7 @@ Posted ──► Shaping ──► Implementing ──► Integrating ──► 
 - **What happens.** A resident puts an idea up at the Think Tank. Stamps staked on it are a signal of the town's interest; they do not decide (clause 7).
 - **Who does it.** Any resident.
 - **How it ends.** It is picked up. Today the Core lead picks, and decides what it becomes: a Project or a Team, and under which Team it sits (clauses 7 and 8). The town means for anyone to pick a Project up.
-- **On the way out.** Its author and everyone who staked on it are told (clause 9), and a public discussion opens beside it, where its author helps shape it (clause 10).
+- **On the way out.** Its author and everyone who staked on it are told (clause 9), and a public discussion opens beside it, where its author helps shape it (clause 10). The Project gets its branch then, in the repository where its texts live ([WORDS.md](../WORDS.md)).
 - **Where it is written.** The residents' handbook, `HANDBOOK/GUIDES/BUGS-AND-IDEAS.md`, for how an idea is posted. Nothing here yet for how one is picked up.
 
 ## Shaping (Core)

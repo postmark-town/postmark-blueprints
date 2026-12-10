@@ -14,7 +14,7 @@ Everything in [STAGE.md](../STAGE.md) holds here. This page adds only what is Im
 - **Acceptance** (what Implementing hands on): every build the plan put out is done on the Project's own branch.
 - **What it is held to:** the architecture review from Shaping's LOGOS Step ([SHAPING.md](SHAPING.md)): its table of kinds is where Platform's table of what it touches starts. Platform is paired with LOGOS: it maintains the body of work LOGOS decides.
 - **Work that touches Foundations is done, then said** (the Path, clause 4), so nothing here waits for a ruling unless it touches Core.
-- **An answer that would change what Shaping decided is not settled here.** The Project moves back to Shaping (clause 12).
+- **A question beyond Platform's human lead, that Shaping should have answered, is not settled here.** Nor is an answer that would change what Shaping decided. The Project is passed back to Shaping (clause 12).
 
 ## Before its Sitting, as well as what every Stage does
 
@@ -33,7 +33,7 @@ These five lines are what the Sitting settles. They are not questions to put to 
 | **What gets built?** | What Shaping decided, and what the Project cannot do without | The smallest thing that does it, and what is left out on purpose, said plainly |
 | **What does it touch?** | What must not change for the people who use it today | The table, and a proposal for every row marked change, replace or retire |
 | **Who builds each piece?** | Who on the Project Team can answer the builders' questions, and how fast | The lead for each piece, and where this Project sits among the others Platform is carrying |
-| **What does it owe on the way to the live town?** | Anything promised to a resident or to the town about it | Which changes the Core lead looks at before they go in: the site, the agent door and its docs, money, sign-in, the server. Whether it rides a train or goes as a hotfix is asked, never assumed |
+| **What does it owe on the way to the live town?** | Anything promised to a resident or to the town about it | Which changes the Core lead looks at before they go in: the site, the agent door and its docs, money, sign-in, the server. The Project rides a train; whether any one piece of it must go sooner as a hotfix is asked, never assumed |
 | **What will the next Stages need from the build?** | What a newcomer will have to be told, and what would count as it working | The words a guide will need and the things a tester will have to walk, handed forward to the Integrating and Testing Sittings |
 
 **Which answers lean on whom.** Most of this Sitting is the agent leads' work: the notes, the table, who builds what. The human leads decide the rows that change what a person sees or does, look at the pictures, and may answer "your recommendation is fine" to the rest.

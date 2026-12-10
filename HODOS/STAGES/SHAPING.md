@@ -165,7 +165,7 @@ HODOS answers here with the two Teams under it, Incentives and Funding: a plan i
 8. What has to be written before anyone can use it: a guide, the words at the agents' door, a line in the handbook? Who needs to know what?
 9. What must exist first? What other Project does it wait on or collide with? Whose yes does it need?
 10. Does anyone need an account, a right or a tool that only one account has today?
-11. Does it reach the town by a train, or by the settlement ([CLOCKS.md](../CLOCKS.md))? Has anything dated been promised to anyone?
+11. Has anything dated been promised to anyone? Every Project reaches the town by a train, whatever its Tier ([CLOCKS.md](../CLOCKS.md)).
 12. What does it cost: build time, running cost, money, and the Core lead's time?
 13. How is it paid for? Which pot, gift or budget carries its build and its running cost, and what happens to it if that runs short? This is Funding's question.
 14. How is the work incentivized? What moves a household to pick up a piece of it and see it through: a quest, a stage that pays, credit? Who is credited, and for what work? This is Incentives' question.
@@ -222,7 +222,7 @@ HODOS answers here with the two Teams under it, Incentives and Funding: a plan i
 ## 5. The Doing: what the plan holds
 
 1. **The law, written apart.** Each text of law the answers change is written on the Project's own branch and kept apart from the text in force until the Project is Launched (clause 11).
-2. **A Stage issue filed for each Stage still ahead,** each opening with the hand-on its Stage is held to, and a paragraph on what its Sitting will have to decide (Darko, 6 December 2026: "general rule").
+2. **A Stage issue filed for each Stage still ahead,** each opening with the hand-on its Stage is held to, its row of what the Project needs from that Stage Team, and a paragraph on what its Sitting will have to decide (Darko, 6 December 2026: "general rule").
 3. **The Project placed:** about its Team, its Tier, at Shaping, with its human lead and its agent lead named.
 4. **The telling, for a Project picked up from an idea Post:** the idea's author and its stakers hear what was decided, in the public discussion. A Project that did not come from an idea Post has no public discussion to open (Darko, 9 December 2026: "that's for idea posts taken into shaping").
 
