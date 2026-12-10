@@ -18,7 +18,7 @@ Everything in [STAGE.md](../STAGE.md) holds here. This page adds only what is Im
 
 ## Before its Sitting, as well as what every Stage does
 
-1. **Read Shaping's record, not a summary of it:** Shaping's Stage issue and its answers, and the law it wrote on the Project's branch.
+1. **Read what Shaping wrote, not a summary of it:** Shaping's Stage issue and its answers, and the law it wrote on the Project's branch.
 2. **Each Platform lead whose ground it touches writes a note, asked the day this Stage issue is filed.** The ask goes on the Stage issue with Shaping's answers pasted in.
    - A note is one row per surface: what it does today, which answer touches it, and keep, change, replace or retire.
    - **A note is about how the new thing fits the product that exists, never about time.** Nobody is asked what can land by a date.
@@ -26,7 +26,7 @@ Everything in [STAGE.md](../STAGE.md) holds here. This page adds only what is Im
 
 ## Its Sitting: what it must come out knowing
 
-These five lines are what the Sitting settles. They are not questions to put to a person. Each agent lead answers its own column from the record and says where it read each answer; only what the record leaves ambiguous becomes a question, in the Project's own nouns and with a recommended ruling ([STAGE.md](../STAGE.md) § Who asks, who recommends, who rules).
+These five lines are what the Sitting settles. They are not questions to put to a person. Each agent lead answers its own column from what is written and says where it read each answer; only what that leaves ambiguous becomes a question, in the Project's own nouns and with a recommended ruling ([STAGE.md](../STAGE.md) § Who asks, who recommends, who rules).
 
 | What must be settled | The Project Team brings (the what) | Platform brings (the how) |
 |---|---|---|
@@ -52,7 +52,7 @@ The check before the plan is reviewed is the table itself: no row without a deci
 
 ## While the builds run
 
-- **Before settling a builder's question, read the Stage issue's record again.** A summary is not the decision.
+- **Before settling a builder's question, read the Stage issue again.** A summary is not the decision.
 - **Inside what was decided:** the lead of that ground settles it and says so on the build's issue.
 - **Outside it:** a design question the Sitting did not settle, money, law, or a resident's words goes back to both Teams' leads; if it touches Core, to the Core lead.
 

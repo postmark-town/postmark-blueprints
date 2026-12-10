@@ -29,7 +29,7 @@ What its kinds are is LOGOS's to say. Who decides along it is NOMOS's ([HODOS: t
 The Path: every Project passes through every Stage, in order
 │
 ├─ STAGE.md ................ read first: what every Stage shares, whatever the Project
-│    (the two halves nobody holds alone; Linear as the record; the split among the
+│    (the two halves nobody holds alone; held on Linear; the split among the
 │     Stage Team's Teams; the Sitting and the Doing as the default; the look back)
 ├─ STAGES/INDEX.md ......... the Path, Stage by Stage, from Posted to Launched
 ├─ CLOCKS.md ............... the weekly train, the settlement, and the three roads to the live town

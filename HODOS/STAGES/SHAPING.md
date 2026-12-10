@@ -3,7 +3,7 @@ name: shaping
 description: The Shaping Stage, whatever the Project. Core looks at the Project through its four Lenses in turn (TELOS, NOMOS, HODOS, LOGOS), one Step each, and each Step hands on a written piece that a later Stage is held to. The questions for each Lens, how deep to go, and how a "this changes nothing" has to be shown. Read STAGE.md first.
 ---
 
-> **A draft on the Project's branch (Launching HODOS, called Creating HODOS until 9 December 2026).** Nothing here is in force until the Project is Launched. **The split into a Step for each Lens is being tried and is not ruled** (Darko, 8 December 2026: "I'm honestly partly considering splitting shaping into 4 sittings. So it would have 5 steps total"). Lines marked **[OPEN]** are not decided.
+> **A draft on the Project's branch (Launching HODOS, called Creating HODOS until 9 December 2026).** Nothing here is in force until the Project is Launched. **Shaping is held as a Step for each Lens and then its Doing** (Darko, 8 December 2026: "I'm honestly partly considering splitting shaping into 4 sittings. So it would have 5 steps total"; ruled 10 December 2026). Lines marked **[OPEN]** are not decided.
 
 # Shaping
 
@@ -39,22 +39,24 @@ In Darko's words of 10 December 2026.
 | 4. The LOGOS Step | The architect | The architecture review: every new word from the Steps before, fitted, changed or made | Implementing (Platform) |
 | 5. The Doing | | The law written apart, an issue for each Stage ahead, the Project placed, its author told | |
 
+The four Lens Steps together are Shaping's Sitting, and the fifth is its Doing.
+
 - **Each Step feeds the next, and each writes what its sister Stage is later held to** (Darko, 8 December 2026: "telos would help specify the input for outreach"; "Nomos kind of is a sister team with Quality"). The four pairings are Darko's (9 December 2026: "There are pairings: Platform-LOGOS, Coordination-HODOS, Quality-NOMOS, Outreach-TELOS. The shape of each Foundations Team is highly dependent on their Core counterpart. In essence, each Foundations Team's job is to be the maintainer of the body of work that the respective Core Team decides"). So the four Lenses run in the reverse order of the four Foundations Stages: what is decided first is proved last.
 - **What each Step is for** (Darko, 10 December 2026: "NOMOS defines the roles and personas and their capabilities, HODOS defines the stories for those personas, and LOGOS collects all of the proposed new taxonomy and ontology from the previous shaping steps and decides what can be fit into what already exists, how it affects the other existing nodes, and what new nodes need to be created"). HODOS also says what the roles and personas that already exist have to do for the Project to become real (Darko, the same day: "what existing roles and personas need to do what in order to enable the project (so essentially dependencies on the Stage Teams)"). TELOS says what the Project is for and how we will know it worked. So a Step before LOGOS may use a working word freely; LOGOS is where each one is fitted, changed or made.
 - **A later Step may send an earlier one back** (Darko, 10 December 2026: "IF one step finds something that would be helpful (i.e. at HODOS step, we discover NOMOS step needs tweaking), we can send it back. So we shouldnt just conform to the previous step just because it's upstream. It is a signal that the upstream needs changes"). What a Step hands on is where the next one starts, not a wall. When a later Step finds that an earlier one would be better changed, it says so and sends it back, and the earlier Step is done again for that point.
-- **Every Step answers for three personas** (Darko, 8 December 2026: "the main personas are … the core team, the foundations team, and the town at large"):
-  - **the town:** a resident and their agents;
-  - **the Foundations Team:** whoever builds it, runs it and tests it;
-  - **the Core Team:** whoever answers for where the town goes.
+- **Every Step looks at three groups, each made of personas the town already has** (Darko, 8 December 2026: "the main personas are … the core team, the foundations team, and the town at large"; fitted to NOMOS's five on 10 December 2026). They are not three more personas: they are a human, a resident, a household, the founding household and a meep, grouped by what each comes to the Project as. Each group is read once for the person and once for their agent.
+  - **the town:** any household: its human, its residents, a newcomer; and a meep, which lives there;
+  - **the Foundations Team:** some part of the town: whoever builds it, runs it and tests it. **Tentative:** the Foundations Team is not launched yet, and what makes a household part of it is not decided (Darko, 10 December 2026: "it's some subset of the town but not sure yet on the criteria");
+  - **the Core Team:** a Core Team household, and the founding household wherever Core is touched.
 - **The four hand-ons together are the Project's brief.** Every later Stage starts by reading it.
 
-**[OPEN]** One Stage issue for Shaping with a section for each Lens, or one issue for each Step. **Who sits for Core:** Core's agent lead prepares the Stage's side, and the Core lead reviews it and rules (agreed by Darko, 9 December 2026). So when a household drives a Project, its agent lead drafts the whole set and its human lead reviews it ([STAGE.md](../STAGE.md)); Core's agent lead then reads that set against the four Lenses and the texts, marks where it collides with something written, adds what it missed and gives a recommended ruling for each; and the Core lead looks at what touches Core, where the two sides disagree, and what was left open. The rest stands as the Project Team wrote it. When the Core lead and Core's agent lead drive a Project themselves, a Core Team member whose Team it touches may be asked to read it as the Stage's side. First tried on Household Safety's Shaping.
+**Shaping has one Stage issue** (Darko, 10 December 2026). Its description holds where the Project's four pieces stand now, and its Rulings hold what was said along the way. **Who sits for Core:** Core's agent lead prepares the Stage's side, and the Core lead reviews it and rules (agreed by Darko, 9 December 2026). So when a household drives a Project, its agent lead drafts the whole set and its human lead reviews it ([STAGE.md](../STAGE.md)); Core's agent lead then reads that set against the four Lenses and the texts, marks where it collides with something written, adds what it missed and gives a recommended ruling for each; and the Core lead looks at what touches Core, where the two sides disagree, and what was left open. The rest stands as the Project Team wrote it. When the Core lead and Core's agent lead drive a Project themselves, a Core Team member whose Team it touches may be asked to read it as the Stage's side. First tried on Household Safety's Shaping.
 
 ## How deep to go
 
 The lists below are written for the biggest Project there could be, one that changes everything, so that it can still be shaped correctly. Most Projects need far less.
 
-- **These are what each Step must settle, not a form to fill in or to hand a person.** The agent answers each from the record and says where it read the answer; what the record leaves ambiguous becomes a question, with a recommended ruling ([STAGE.md](../STAGE.md) § Who asks, who recommends, who rules).
+- **These are what each Step must settle, not a form to fill in or to hand a person.** The agent answers each from what is written and says where it read the answer; what that leaves ambiguous becomes a question, with a recommended ruling ([STAGE.md](../STAGE.md) § Who asks, who recommends, who rules).
 - **You may not need to ask most of these.** "Use your judgment to decide to what extent these need to be considered" (Darko, 8 December 2026).
 - **Each Step opens with one gate question, and a no has to be shown.** "This changes nothing about the vision" is not enough by itself. The no carries its ground (Darko, 8 December 2026: it "needs to cite or otherwise … assert or derive … from the precedent or written down statute why", "actually providing evidence for why it doesn't touch"), in one of three forms:
   - **cited:** the written text or the earlier ruling that already covers it, named and quoted;
@@ -77,7 +79,7 @@ The lists below are written for the biggest Project there could be, one that cha
 
 **Gate:** does this change what Postmark is for, what it does next, or how the four Experiences fit together?
 
-**For each persona:**
+**For each group:**
 - **The town:** what will a resident be able to do, see or feel that they cannot today?
 - **The Foundations Team:** what does it make easier or harder for the people who run the town?
 - **The Core Team:** does it move anything from the founder to the town?
@@ -109,7 +111,7 @@ The lists below are written for the biggest Project there could be, one that cha
 
 **Gate:** does this need a rule changed, a permission nobody has today, or does it open a new way to hurt the town or a household?
 
-**For each persona:**
+**For each group:**
 - **The town:** what could it cost a household: its privacy, its stamps, its safety, its place?
 - **The Foundations Team:** what control does it lean on, and what load or cost does it add?
 - **The Core Team:** what precedent does it set, and what authority does it move?
@@ -190,7 +192,7 @@ HODOS answers here with the two Teams under it, Incentives and Funding: a plan i
 
 **LOGOS starts by gathering every new word the Steps before it proposed:** TELOS's, the roles, personas and acts from NOMOS, and the things HODOS's stories speak of. For each it decides one of three things: it fits something that already exists; it changes an existing node, and what else that touches; or it is a new node.
 
-**For each persona:**
+**For each group:**
 - **The town:** what will a resident call it, and what can they do to it?
 - **The Foundations Team:** which of Backend, World Engine, Frontend and Operations will it land on?
 - **The Core Team:** does it change what anything already standing means?
