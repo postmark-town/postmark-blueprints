@@ -24,9 +24,11 @@ Everything in [STAGE.md](../STAGE.md) holds here. This page adds only what is Im
    - **A note is about how the new thing fits the product that exists, never about time.** Nobody is asked what can land by a date.
 3. **The one page this Sitting opens on is the table "What it touches".** Every surface, one row each.
 
-## Its Sitting: the questions
+## Its Sitting: what it must come out knowing
 
-| Question | The Project Team brings (the what) | Platform brings (the how) |
+These five lines are what the Sitting settles. They are not questions to put to a person. Each agent lead answers its own column from the record and says where it read each answer; only what the record leaves ambiguous becomes a question, in the Project's own nouns and with a recommended ruling ([STAGE.md](../STAGE.md) § Who asks, who recommends, who rules).
+
+| What must be settled | The Project Team brings (the what) | Platform brings (the how) |
 |---|---|---|
 | **What gets built?** | What Shaping decided, and what the Project cannot do without | The smallest thing that does it, and what is left out on purpose, said plainly |
 | **What does it touch?** | What must not change for the people who use it today | The table, and a proposal for every row marked change, replace or retire |
@@ -44,7 +46,7 @@ Everything in [STAGE.md](../STAGE.md) holds here. This page adds only what is Im
 2. **Anything decided that carries a date is its own issue too,** with the date on it.
 3. **The builds are queued** in the order Platform's leads can take them. Every issue the Sitting puts out takes the Stage issue's priority unless said otherwise.
 
-The check before the plan is reviewed is the table itself: no row without a decision or a named owner.
+The check before the plan is reviewed is the table itself: no row without a decision or a named owner. **A question for a person comes out of the table, one for each row marked change, replace or retire whose answer is not already ruled,** never out of the five lines above.
 
 **[OPEN]** What "all of its Doing is done" means for Implementing: merged to the Project's branch, merged to a train, or reviewed and green. The Project's Stage changes to Integrating only then.
 

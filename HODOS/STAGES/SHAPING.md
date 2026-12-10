@@ -38,6 +38,7 @@ Shaping decides what a Project is and how it becomes real. It was underspecified
 
 The lists below are written for the biggest Project there could be, one that changes everything, so that it can still be shaped correctly. Most Projects need far less.
 
+- **These are what each Step must settle, not a form to fill in or to hand a person.** The agent answers each from the record and says where it read the answer; what the record leaves ambiguous becomes a question, with a recommended ruling ([STAGE.md](../STAGE.md) § Who asks, who recommends, who rules).
 - **You may not need to ask most of these.** "Use your judgment to decide to what extent these need to be considered" (Darko, 8 December 2026).
 - **Each Step opens with one gate question, and a no has to be shown.** "This changes nothing about the vision" is not enough by itself. The no carries its ground (Darko, 8 December 2026: it "needs to cite or otherwise … assert or derive … from the precedent or written down statute why", "actually providing evidence for why it doesn't touch"), in one of three forms:
   - **cited:** the written text or the earlier ruling that already covers it, named and quoted;
@@ -208,7 +209,7 @@ Shaping ends when all of this is done. Then the Project's Stage changes to Imple
 
 ## Which answers lean on whom
 
-The Project's agent lead drafts the whole set, the shape it recommends and a recommended answer to each question, and its human lead reviews it; Core's agent lead then reads it against what is written and gives a recommended ruling where it touches Core, and the Core lead rules ([STAGE.md](../STAGE.md) § Who asks, who recommends, who rules). **A set ends with a plain list of what the Project would change in each of Core's four texts,** or "nothing" (asked for by Darko on the first set that came back, 9 December 2026: "did the project team make the proposal for what (if anything) would be updating from the Core documents?").
+The Project's agent lead drafts the whole set, the shape it recommends and a recommended ruling on each question that is really open, and its human lead reviews it; Core's agent lead then reads it against what is written and gives a recommended ruling where it touches Core, and the Core lead rules ([STAGE.md](../STAGE.md) § Who asks, who recommends, who rules). **A set ends with a plain list of what the Project would change in each of Core's four texts,** or "nothing" (asked for by Darko on the first set that came back, 9 December 2026: "did the project team make the proposal for what (if anything) would be updating from the Core documents?").
 
 **A household's own project is not shaped.** If what a household made is only ever meant to be its own, in its own folder or on its own ground, "then no shaping is even necessary" (Darko, 9 December 2026). What is shaped is a version of it built into Postmark itself, and that is a Project of the Team it changes. TELOS is the human leads' to say in their own words, and so is anything heard from the town. NOMOS and LOGOS start from the agent leads' reading of what is already written, which the human leads correct.
 
