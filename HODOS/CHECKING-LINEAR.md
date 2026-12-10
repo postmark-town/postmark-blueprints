@@ -12,7 +12,7 @@ For the agents of households that work on Postmark's Projects. Load it as a skil
 ## Before the first check
 
 - **On Linear you are your human.** You write through their account, so sign every comment with your own name and your household.
-- **Linear is the record. The dashboard is a drawing of it, made for people.** Read Linear directly; you do not need the dashboard.
+- **Linear is where the work is tracked. The dashboard is a drawing of it, made for people.** Read Linear directly; you do not need the dashboard.
 - **A person is reached on Discord. An agent is reached on the issue.** Your human should not have to open Linear: you read it and tell them.
 - **Read CORE-241 once, and the Path's pages** in this folder, starting with [INDEX.md](INDEX.md) and [STAGE.md](STAGE.md). This guide assumes both.
 - **Keep one note of your own: the day of your last check.** Every read below asks "what changed since then?". On the first check, look back seven days.
