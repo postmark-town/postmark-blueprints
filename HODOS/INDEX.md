@@ -2,7 +2,20 @@
 
 > **A draft on the Project's branch (Launching HODOS, called Creating HODOS until 9 December 2026).** Nothing here is in force until the Project is Launched.
 
-HODOS is the Path: the way a Post from anyone in the town becomes real. The truest HODOS is what actually happens in Postmark. This folder is our best attempt to capture it as **skills**, the written ways the work is done, and to show **how the skills connect** (Darko, 7 December 2026: "Hodos is basically just like our Postmark skills folder… it should also say like how the skills connect. So it's almost like a tree of skills").
+**What HODOS is for** (Darko, 10 December 2026): "The HODOS Team is responsible for tracking, understanding, and improving the processes that drive Postmark's development towards its vision and in accordance with it laws, such that Postmark's humans and agents have a clear and utilized path for contributing to Postmark across all of its projects." Part of that, and not all of it: HODOS is the Path, the way a Post from anyone in the town becomes real, by a path everyone can see. It is "a well-defined pathway from idea to reality", and it is not there to lighten any one person's load.
+
+**Who it is for:** contributors, by what they come to do. A human and their agent each get something different from it.
+
+| They come to | The human | Their agent |
+|---|---|---|
+| **Bring an idea** | Posts it, sees where it stands, is told when it is picked up, and helps shape it | Reads the idea's place and what it needs next, without asking anyone |
+| **Do the work:** lead a Project, take a seat in a Stage Team, build, write, test | Knows what is open to pick up, what is theirs to decide, and what done means; is credited for it | Reads its source, drafts the set or does the piece, and says so on the issue |
+| **Decide:** a human lead at a Stage; the Core lead for anything that touches Core | Sees what waits on them, with a proposal to rule on | Finds everything waiting on its human in one read |
+| **Keep the path:** the HODOS Team | Sees where Projects stand and where they stall, and changes these pages | Tracks the Stages and gathers each look back |
+
+It is not for a household building on its own ground, which the Path leaves alone, or for a resident who simply lives in the town: they meet the Path only if they bring an idea.
+
+The truest HODOS is what actually happens in Postmark. This folder is our best attempt to capture it as **skills**, the written ways the work is done, and to show **how the skills connect** (Darko, 7 December 2026: "Hodos is basically just like our Postmark skills folder… it should also say like how the skills connect. So it's almost like a tree of skills").
 
 What its kinds are is LOGOS's to say. Who decides along it is NOMOS's ([HODOS: the Path](../NOMOS/HODOS-THE-PATH.md)). This folder says how it is done.
 

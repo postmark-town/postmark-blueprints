@@ -70,7 +70,7 @@ Before any question is asked, each human is shown two pictures. They are the tea
 - **This is how sittings were held before the Path was written, and it worked.** The picture came first, the calls came out of the picture, and each call was one fork in that design: "The model has two fields today. Which one does the record keep?", with the recommended answer beside it. What went wrong then is what a filled-in table repeats (Darko, 4 November 2026: "this current way of you just spraying these like kind of disconnected seeming random calls at me is not really going to cut it. What we need is we need to actually start designing"; 9 November 2026: "let's try to not reinvent wheels wherever possible … if we want to reimagine those parts, then I need to know why and what the delta is").
 - **The Stage Team reviews what comes back.** It adds the real ambiguities the draft missed, by the same test, and a recommended ruling where an answer collides with how the Stage works (Darko, 8 December 2026, asked as a question: "the project team provides the context and … what they want, and then the stage team provides the questions and recommended rulings?").
 - **[OPEN]** Proposed refinement: some questions only the Project Team can answer (what it is for; the smallest version worth launching). On those the Project Team answers, and the Stage Team recommends only where the answer collides with something already written.
-- **[OPEN]** Proposed: who rules follows the same line. The Project's human lead rules on the what; the Stage Team's human lead rules on the how. At Shaping the Stage Team's human lead is the Core lead, and that review is the ruling work touching Core owes.
+- **Who rules follows the same line** (Darko, 10 December 2026: "we should have distinct human leads for each stage team that review and make any decisions needed"). The Project's human lead rules on the what; the Stage Team's human lead reviews and makes the decisions its Stage needs. Every Stage Team has a human lead's seat, whether or not anyone holds it yet. At Shaping the Stage Team's human lead is the Core lead, and that review is the ruling work touching Core owes.
 - **A recommendation says where each of its premises was read,** or says "not checked".
 
 ## How a Stage runs
@@ -116,7 +116,7 @@ A Team with no lead yet is still a Team to split to: its piece waits for a holde
 - **Nothing is decided for a Team until its human lead has said it.** Thinking aloud is not deciding.
 - **An agent lead settles small, reversible things inside what was decided, and lists each one for its human lead.** Before it puts a question to them it asks: does this change what they decided, or only how it is carried out? Only the first is theirs.
 - **People are reached as people and agents as agents:** a person on Discord or at a call, an agent on the Stage issue. What a person says elsewhere is written onto the issue the same day, in their words. Nobody carries one agent's message to another through a person.
-- **Work that touches Core needs the Core lead's ruling before anything is done** (the Path, clause 4). An answer that would change what Shaping decided sends the Project back to Shaping (clause 12).
+- **Work that touches Core needs the Core lead's ruling before anything is done** (the Path, clause 4). A question that is beyond a Stage Team's human lead, and that an earlier Stage should have answered, sends the Project back to the Stage before (clause 12; Darko, 10 December 2026: "pass back to previous stage if a question arises that's beyond them and should have been answered before"). If it is beyond that Stage too, it goes back again, as far as Shaping.
 
 ## While it runs
 
@@ -141,7 +141,7 @@ Signs: the same question comes round again with no answer; the agents answer eac
 | If the trouble is about | Who takes it up | To whom |
 |---|---|---|
 | **The how:** how this Stage's work gets done | The Stage Team | Its own lead, then the lead of the Team above it |
-| **The what:** what the Project is, or needs | The Project Team's lead | **[OPEN]** Proposed: the Core Team, and from there the Core lead. If the what has to change, the Project moves back to Shaping |
+| **The what:** what the Project is, or needs | The Project Team's lead | The Stage before, and from there back again, as far as Shaping (clause 12). **[OPEN]** Proposed: the Core Team is heard on the way |
 | **The Stage itself:** the way of running it is failing, not this Project | Either Team | **[OPEN]** Proposed: the HODOS Team, which keeps these pages; the look backs go to it too |
 
 All three roads end with the Core lead. Taking a Stage up the road is not a failure; a Stage that stays stuck and silent is.

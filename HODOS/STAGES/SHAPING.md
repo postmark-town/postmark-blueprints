@@ -20,7 +20,7 @@ Shaping decides what a Project is and how it becomes real. It was underspecified
 | Step | The hat | It hands on | The Stage that is later held to it |
 |---|---|---|---|
 | 1. The TELOS Step | The storyteller | The purpose and the proof | Preparing Launch (Outreach) |
-| 2. The NOMOS Step | The risk analyst and the lawyer | The risk analysis | Testing (Quality) |
+| 2. The NOMOS Step | The risk analyst and the lawyer | Who may do what, and the risk analysis | Testing (Quality) |
 | 3. The HODOS Step | The product owner | The stories and their acceptance, and the money shape | Integrating (Coordination) |
 | 4. The LOGOS Step | The architect | The architecture review | Implementing (Platform) |
 | 5. The Doing | | The law written apart, an issue for each Stage ahead, the Project placed, its author told | |
@@ -114,9 +114,12 @@ The lists below are written for the biggest Project there could be, one that cha
 13. What is its Tier: the most upstream Team it touches?
 14. Which of these risks must be tested before launch, and which of Quality's Teams does that need: Bug Catching, Feedback, Security?
 
-**It hands on: the risk analysis.**
+**It hands on: who may do what, and the risk analysis.**
+- **Who may do what, by persona** (Darko, 10 December 2026: "one useful way of defining the nomos shaping is defining personas and what they are/arent allowed to do", and "we should map it onto existing personas if they exist"). A table: each persona the Project touches, what it may do, what it may not, and where that is written.
+  - Use the personas the town already has: a human, a resident, a household, the founding household and a meep (NOMOS's word list); the three sets of households, any household, a Core Team household and the founding household (the Path, clause 14); and the seats the Path names, human lead and agent lead of a Project or a Team.
+  - Add a persona only when none of these fits, and say why. A household in some relation to a thing, such as an idea's author or a tester, is not a new persona.
+  - Each permission that is new names its precedent.
 - A table of risks: the risk, who is hurt, how likely, how bad, whether it can be undone, the guard, and who tests it.
-- Who may do what: each permission, and the precedent for it.
 - The law that changes, if any.
 - Its Tier.
 

@@ -25,7 +25,9 @@ The names are ruled: the Testing site, the Integrating cutoff, the Testing cutof
 
 So anything new reaches the live town no sooner than about eight days after it is ready (Darko, 5 December 2026: "get merged to the train before Saturday 6 UTC, and potentially ship after just 8 days").
 
-**[OPEN], for the release cycle's Sitting (POS-1368):** who says a Project is ready to join a train; who says it passed Testing; who says the train launches, or whether it launches by rule with a stop; the launch's exact hour; how a train is rebuilt when a Project is left out; whether the train is for every Project in the Foundations Stages or only for Foundations Tier Projects.
+**Who decides on a train** is written in the Path, clause 15: a Project's human lead says it is ready to join; Quality's human lead says it passed Testing; and a train launches on the Core lead's go, and by rule with a stop once three trains have launched clean.
+
+**[OPEN], for the release cycle's Sitting (POS-1368):** the launch's exact hour; how a train is rebuilt when a Project is left out; whether the train is for every Project in the Foundations Stages or only for Foundations Tier Projects.
 
 ## Three roads to the live town
 
