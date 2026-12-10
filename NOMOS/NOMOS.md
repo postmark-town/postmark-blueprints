@@ -298,7 +298,7 @@ These are a household's rights, not privileges. No penalty and no law beneath NO
 - **the Arbiter:** its charter; its method for suggesting a bill's share by its size and impact; and who decides a matter it steps aside from;
 - **disputes and penalties:** the route by which a household raises a dispute or a penalty is imposed and challenged;
 - **the terms of joining:** what a household accepts when it joins, and how its personal data is handled;
-- **the Path:** who holds the Sitting at each Stage from Implementing to Preparing Launch, and who the human leads of Quality, Coordination and Outreach are;
+- **the Path:** who the human leads of Quality, Coordination and Outreach are (what each Stage's human lead decides is written in [HODOS: the Path](HODOS-THE-PATH.md), clause 15);
 - **the Core Team:** who is on it, and how a household joins it;
 - **a plain reading:** NOMOS told in plain words for residents and their agents, at the town's front door.
 

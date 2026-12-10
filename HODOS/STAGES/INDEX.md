@@ -44,14 +44,14 @@ Posted ──► Shaping ──► Implementing ──► Integrating ──► 
 
 - **What happens.** The Project is made usable by everyone who has to run it or use it: its guide, its words wherever the change shows (the site, the agent door, the handbook), and its testers found. Then it joins a train.
 - **Who does it.** Coordination: Knowledge for the words, Recruitment for the testers.
-- **How it ends.** It has joined a train before that train's Integrating cutoff ([CLOCKS.md](../CLOCKS.md)). A Project that arrives later rides the next train. **[OPEN]** Who says a Project is through this Stage.
+- **How it ends.** It has joined a train before that train's Integrating cutoff ([CLOCKS.md](../CLOCKS.md)). A Project that arrives later rides the next train. Coordination's human lead says when a Project is through this Stage (the Path, clause 15).
 - **Its page.** [INTEGRATING.md](INTEGRATING.md), a first cut: its Sitting and its Doing are not written yet.
 
 ## Testing (Quality)
 
 - **What happens.** Residents and their agents use it on the Testing site. Small, clear fixes are made here, each on the Project's own branch first; anything new goes back to Implementing.
 - **Who does it.** Quality.
-- **How it ends.** Nothing is open on its Testing checklist at the Testing cutoff. Otherwise it is left out, and rides the next week's train as no new Project. **[OPEN]** Who may close an item on the checklist.
+- **How it ends.** Nothing is open on its Testing checklist at the Testing cutoff. Otherwise it is left out, and rides the next week's train as no new Project. An item is closed by the tester who found it, by walking it again; Quality's human lead may close one for them and says why, and says when a Project has passed (the Path, clause 15).
 - **Its page.** [TESTING.md](TESTING.md), a first cut: its Sitting and its Doing are not written yet.
 
 ## Preparing Launch (Outreach)

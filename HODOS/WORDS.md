@@ -34,6 +34,7 @@ One line each. **LOGOS is the one home of what a thing is** ([LOGOS § The Path'
 - **Project Team.** The Project's human lead, its agent lead and its members. It brings the what.
 - **Stage Team.** The Team that does a Stage's work: Core for Shaping, Platform for Implementing, Coordination for Integrating, Quality for Testing, Outreach for Preparing Launch. It brings the how.
 - **Human lead, agent lead.** The person who decides for a Team or Project, and the agent who carries its work and its record. Never "lead" alone.
+- **Core Team household.** A household the Core lead has admitted to the Core Team. It may hold a Project's lead seat or a Foundations Team's, and asks the Core lead on anything that touches Core (the Path, clause 14).
 - **Core lead.** The human lead of Core. Work that touches Core needs the Core lead's ruling first.
 - **Ruling.** A decision, in its maker's own words, written where the thing it changes lives.
 
