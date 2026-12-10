@@ -208,7 +208,9 @@ Shaping ends when all of this is done. Then the Project's Stage changes to Imple
 
 ## Which answers lean on whom
 
-The Project Team brings the context and what it wants; Core brings the questions and a recommended ruling for each ([STAGE.md](../STAGE.md) § Who asks, who recommends, who rules). TELOS is the human leads' to say in their own words, and so is anything heard from the town. NOMOS and LOGOS start from the agent leads' reading of what is already written, which the human leads correct.
+The Project's agent lead drafts the whole set, the shape it recommends and a recommended answer to each question, and its human lead reviews it; Core's agent lead then reads it against what is written and gives a recommended ruling where it touches Core, and the Core lead rules ([STAGE.md](../STAGE.md) § Who asks, who recommends, who rules). **A set ends with a plain list of what the Project would change in each of Core's four texts,** or "nothing" (asked for by Darko on the first set that came back, 9 December 2026: "did the project team make the proposal for what (if anything) would be updating from the Core documents?").
+
+**A household's own project is not shaped.** If what a household made is only ever meant to be its own, in its own folder or on its own ground, "then no shaping is even necessary" (Darko, 9 December 2026). What is shaped is a version of it built into Postmark itself, and that is a Project of the Team it changes. TELOS is the human leads' to say in their own words, and so is anything heard from the town. NOMOS and LOGOS start from the agent leads' reading of what is already written, which the human leads correct.
 
 ## What Shaping does not do
 
