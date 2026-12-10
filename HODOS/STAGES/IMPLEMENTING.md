@@ -38,7 +38,7 @@ These five lines are what the Sitting settles. They are not questions to put to 
 
 **Which answers lean on whom.** Most of this Sitting is the agent leads' work: the notes, the table, who builds what. The human leads decide the rows that change what a person sees or does, look at the pictures, and may answer "your recommendation is fine" to the rest.
 
-**Where a Project's changes are built:** on its own branch, `project/<slug>`, in each repository it touches, and it joins a train as it reaches Integrating (Darko, 5 December 2026, POS-1368: "let's do everything in a project/{slug} branch in each repo"; "put projects onto the new train format branch as they reach Integrating"). **[OPEN]** When a new Project's branch is made, and when the Projects already in flight move onto theirs: both are asked on POS-1368.
+**Where a Project's changes are built:** on its own branch, `project/<slug>`, in each repository it touches, and it joins a train as it reaches Integrating (Darko, 5 December 2026, POS-1368: "let's do everything in a project/{slug} branch in each repo"; "put projects onto the new train format branch as they reach Integrating"). **When a Project's branch is made** (Darko, 10 December 2026): at pick-up, in the repository where its texts live; in each other repository when its first change there is made. A Project already under way when the Path comes into force joins it at its next Stage (the Path, clause 16), and gets its branch then.
 
 ## Its Doing: what the plan holds
 
