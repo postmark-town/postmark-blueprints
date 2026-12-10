@@ -27,7 +27,11 @@ So anything new reaches the live town no sooner than about eight days after it i
 
 **Who decides on a train** is written in the Path, clause 15: a Project's human lead says it is ready to join; Quality's human lead says it passed Testing; and a train launches on the Core lead's go, and by rule with a stop once three trains have launched clean.
 
-**[OPEN], for the release cycle's Sitting (POS-1368):** the launch's exact hour; how a train is rebuilt when a Project is left out; whether the train is for every Project in the Foundations Stages or only for Foundations Tier Projects.
+**Which Projects ride the train** (Darko, 10 December 2026): every Project while it is in the Foundations Stages, from Implementing to Launched, whatever its Tier. So a Core Tier Project's texts go live in step with the code they describe.
+
+**The trains' names** (Darko, 10 December 2026): the train still taking Projects is the **Integrating train**; the one on the Testing site is the **Testing train**; the moment a train reaches the town is its **launch**; and a train that has launched is a **release**. Branch and tag names stay as they are.
+
+**[OPEN], for the release cycle's Sitting (POS-1368):** the launch's exact hour; how a train is rebuilt when a Project is left out.
 
 ## Three roads to the live town
 

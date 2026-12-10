@@ -40,9 +40,9 @@ One line each. **LOGOS is the one home of what a thing is** ([LOGOS § The Path'
 
 ## The clocks
 
-- **Train.** A weekly bundle of Projects that launch together, named for the week it launches in.
+- **Train.** A weekly bundle of Projects that launch together, named for the week it launches in. While it still takes Projects it is the **Integrating train**; on the Testing site it is the **Testing train**; reaching the town is its **launch**; and once launched it is a **release**.
 - **Testing site.** Where a train is tested by residents and their agents before it launches.
 - **Integrating cutoff, Testing cutoff, Testing Last Call.** The days a train closes to new Projects, to unfinished ones, and to new findings that can still be fixed.
 - **Repair, hotfix.** The two roads that do not wait for a train ([CLOCKS.md](CLOCKS.md)).
 - **Settlement.** The world's twice-daily step, when what households made becomes the town's record.
-- **Project branch.** `project/<slug>`: where a Project's changes live, in every repository it touches, until it joins a train.
+- **Project branch.** `project/<slug>`: where a Project's changes live until it joins a train. It is made at pick-up in the repository where the Project's texts live, and in each other repository when the Project's first change there is made.
