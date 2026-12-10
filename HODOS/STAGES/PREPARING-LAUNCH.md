@@ -18,4 +18,4 @@ Everything in [STAGE.md](../STAGE.md) holds here. This page adds only what is Pr
 - **What it is held to:** the purpose and the proof from Shaping's TELOS Step ([SHAPING.md](SHAPING.md)): what the town must be seen to do for the Project to have worked, and where it sits in Postmark's story. Outreach "is what helps ensure that those acceptance criteria get met" (Darko, 8 December 2026).
 - **Acceptance** (what Preparing Launch hands on): the story is told, and the train launches ([CLOCKS.md](../CLOCKS.md)).
 
-**[OPEN]** Its Sitting's questions and its Doing. **[OPEN]** Who watches a Launched Project, and how ([INDEX.md](INDEX.md) § Launched).
+**Its Sitting's questions and its Doing** are Outreach's to propose when its own launch Project is shaped (Darko, 10 December 2026); until then this Stage runs as [STAGE.md](../STAGE.md)'s default, a Sitting and a Doing. **[OPEN]** Who watches a Launched Project, and how ([INDEX.md](INDEX.md) § Launched).

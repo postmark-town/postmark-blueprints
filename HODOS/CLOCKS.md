@@ -10,7 +10,7 @@ description: The two clocks that move work into the live town (the weekly train 
 ## Two clocks
 
 - **The weekly train** moves Projects through the Foundations Stages. A train is a weekly bundle of Projects that launch together; it is named for the week it launches in. What flows through it is a Project, not a change (Darko, 5 December 2026: "What flows through a cycle is a project").
-- **The world settlement,** twice a day, moves what households make. It is the default cadence for Experiences Tier changes (Darko, 5 December 2026: "to make things elegant, let's say the world settlement is the default cadence for Experiences or gold-tier changes to take place in Postmark").
+- **The world settlement,** twice a day, moves what households make. It is the default cadence for Experiences Tier changes (Darko, 5 December 2026: "to make things elegant, let's say the world settlement is the default cadence for Experiences or gold-tier changes to take place in Postmark"). A Project rides a train, whatever its Tier (below).
 
 ## One train's life
 
@@ -21,7 +21,7 @@ The names are ruled: the Testing site, the Integrating cutoff, the Testing cutof
 3. **Testing opens** on the Testing site the next day, once the train before it has launched and freed the site.
 4. **Testing Last Call** (the Friday): a finding after it may not be fixed in time. It "gives the Quality lead time to escalate any incomplete project test checklists for projects that need to be launched that week" (Darko, 5 December 2026).
 5. **The Testing cutoff:** Saturday, 06:00 UTC. A Project with anything open on its checklist is left out, and rides the next week's train as no new Project (ruled 5 December 2026).
-6. **The launch,** on the Sunday, before that day's first settlement.
+6. **The launch,** on the Sunday between 00:00 and 06:00 UTC, before that day's first settlement (ruled 5 December 2026).
 
 So anything new reaches the live town no sooner than about eight days after it is ready (Darko, 5 December 2026: "get merged to the train before Saturday 6 UTC, and potentially ship after just 8 days").
 
@@ -31,18 +31,18 @@ So anything new reaches the live town no sooner than about eight days after it i
 
 **The trains' names** (Darko, 10 December 2026): the train still taking Projects is the **Integrating train**; the one on the Testing site is the **Testing train**; the moment a train reaches the town is its **launch**; and a train that has launched is a **release**. Branch and tag names stay as they are.
 
-**[OPEN], for the release cycle's Sitting (POS-1368):** the launch's exact hour; how a train is rebuilt when a Project is left out.
+**[OPEN], for this Project's Implementing (Linear POS-1358):** how a train is rebuilt when a Project is left out.
 
 ## Three roads to the live town
 
 | Road | What it carries | How soon |
 |---|---|---|
 | **A train** | A Project: anything new for the town to judge | About eight days at the soonest |
-| **A repair** | A change that makes the town do what was already decided; a bug fix is one kind | On the next twelve-hour release |
+| **A repair** | A change that makes the town do what was already decided; a bug fix is one kind | On the next twice-daily cut to the live town |
 | **A hotfix** | What cannot wait for either | At once, on the Core lead's go |
 
 - Whether a change goes by train or as a hotfix is asked, never assumed.
-- **[OPEN]** Whether repairs and bug fixes are one lane in the record, and whether there is one upkeep project per Team or one in all.
+- A Team's repairs, and its hotfix issues that belong to no Project, are filed in that Team's upkeep project. Each Team has its own, made when its first such issue appears (Darko, 6 December 2026: "I think we actually need upkeep projects to organize hotfix issues").
 
 ## Where the work sits while it waits
 

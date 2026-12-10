@@ -56,9 +56,9 @@ The Path: every Project passes through every Stage, in order
 | EVENTS | Gathering: which round keeps the calendar is not checked | LOGOS: the event |
 | STAMPS | Incentives: the mint and the quests; no written round found | The economy's law |
 | BUGS-AND-IDEAS | Bug Catching, in Quality: the Bug Catcher's round (`bugcatcher-round.md`). An idea picked up goes to the Shaping Sitting, here | LOGOS: Posts. The Path |
-| CODE | Platform: review, merging and the release cycle, written today only where the founding household reads it | The Path |
+| CODE | Platform: review, merging and the weekly train, written today only where the founding household reads it | The Path |
 
-What this shows: most of the Foundations Tier's skills already exist as the meeps' rounds, in public. What is missing is what the people and agents of Foundations do: the Sittings, the release cycle, and the rounds now kept in one agent's private skills.
+What this shows: most of the Foundations Tier's skills already exist as the meeps' rounds, in public. What is missing is what the people and agents of Foundations do: the Sittings, the weekly train, and the rounds now kept in one agent's private skills.
 
 ## Decided already, for pages not yet written
 
@@ -79,7 +79,7 @@ What this shows: most of the Foundations Tier's skills already exist as the meep
 
 ## What belongs here next
 
-- The Sittings and Doings for Integrating, Testing and Preparing Launch, on their pages. What they would decide lives today in places only the founding household reads.
+- The Sittings and Doings for Integrating, Testing and Preparing Launch, on their pages, proposed by Coordination, Quality and Outreach as each Team's own launch Project is shaped. What they would decide lives today in places only the founding household reads.
 - Each Stage's Doing: how a build is briefed, reviewed and merged; how a guide and its words are written and testers found; how a train is tested; how a launch's story is told. Written today in the founding household's own shipping and craft pages and in the meeps' rounds.
 - How a Project is picked up from the Think Tank, and how a Launched one is watched.
 - Each Team's rounds: the regular work a Team does whether or not a Project is passing through it.
