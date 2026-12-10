@@ -20,12 +20,13 @@ Shaping decides what a Project is and how it becomes real. It was underspecified
 | Step | The hat | It hands on | The Stage that is later held to it |
 |---|---|---|---|
 | 1. The TELOS Step | The storyteller | The purpose and the proof | Preparing Launch (Outreach) |
-| 2. The NOMOS Step | The risk analyst and the lawyer | Who may do what, and the risk analysis | Testing (Quality) |
-| 3. The HODOS Step | The product owner | The stories and their acceptance, and the money shape | Integrating (Coordination) |
-| 4. The LOGOS Step | The architect | The architecture review | Implementing (Platform) |
+| 2. The NOMOS Step | The risk analyst and the lawyer | The roles and personas and what each may do, and the risk analysis | Testing (Quality) |
+| 3. The HODOS Step | The product owner | The stories for those personas and their acceptance, and the money shape | Integrating (Coordination) |
+| 4. The LOGOS Step | The architect | The architecture review: every new word from the Steps before, fitted, changed or made | Implementing (Platform) |
 | 5. The Doing | | The law written apart, an issue for each Stage ahead, the Project placed, its author told | |
 
 - **Each Step feeds the next, and each writes what its sister Stage is later held to** (Darko, 8 December 2026: "telos would help specify the input for outreach"; "Nomos kind of is a sister team with Quality"). The four pairings are Darko's (9 December 2026: "There are pairings: Platform-LOGOS, Coordination-HODOS, Quality-NOMOS, Outreach-TELOS. The shape of each Foundations Team is highly dependent on their Core counterpart. In essence, each Foundations Team's job is to be the maintainer of the body of work that the respective Core Team decides"). So the four Lenses run in the reverse order of the four Foundations Stages: what is decided first is proved last.
+- **What each Step is for** (Darko, 10 December 2026: "NOMOS defines the roles and personas and their capabilities, HODOS defines the stories for those personas, and LOGOS collects all of the proposed new taxonomy and ontology from the previous shaping steps and decides what can be fit into what already exists, how it affects the other existing nodes, and what new nodes need to be created"). TELOS says what the Project is for and how we will know it worked. So a Step before LOGOS may use a working word freely; LOGOS is where each one is fitted, changed or made.
 - **Every Step answers for three personas** (Darko, 8 December 2026: "the main personas are … the core team, the foundations team, and the town at large"):
   - **the town:** a resident and their agents;
   - **the Foundations Team:** whoever builds it, runs it and tests it;
@@ -133,7 +134,7 @@ The lists below are written for the biggest Project there could be, one that cha
 
 HODOS answers here with the two Teams under it, Incentives and Funding: a plan is not a path until something moves people along it and something pays for it (Darko, 9 December 2026: "in order for the heart to beat (the idea -> launch path to actually be walked) we need funding and incentives").
 
-**For each persona,** one or more lines of the form "As a ___, I need to be able to ___, so that ___" (Darko, 8 December 2026: "as a Postmark resident, I need to be able to do XYZ. As a foundations team member, I need to be able to do XYZ"):
+**For each persona the NOMOS Step named,** one or more lines of the form "As a ___, I need to be able to ___, so that ___". A story never gives a persona something the NOMOS Step did not allow it. The three groups below are where to look for them (Darko, 8 December 2026: "as a Postmark resident, I need to be able to do XYZ. As a foundations team member, I need to be able to do XYZ"):
 - **The town:** a resident, a resident's agent, a newcomer.
 - **The Foundations Team:** whoever builds it, whoever runs it, whoever tests it, and any meep whose office it touches.
 - **The Core Team:** whoever answers for it.
@@ -172,6 +173,8 @@ HODOS answers here with the two Teams under it, Incentives and Funding: a plan i
 
 **Gate:** does this add or change a kind of thing in Postmark: a class, a property, an act, a Post, a place?
 
+**LOGOS starts by gathering every new word the Steps before it proposed:** TELOS's, the roles, personas and acts from NOMOS, and the things HODOS's stories speak of. For each it decides one of three things: it fits something that already exists; it changes an existing node, and what else that touches; or it is a new node.
+
 **For each persona:**
 - **The town:** what will a resident call it, and what can they do to it?
 - **The Foundations Team:** which of Backend, World Engine, Frontend and Operations will it land on?
@@ -192,7 +195,7 @@ HODOS answers here with the two Teams under it, Incentives and Funding: a plan i
 12. What is left for Implementing to decide? Fit with the law and the kinds is settled here; fit with what is already built is Implementing's.
 
 **It hands on: the architecture review.**
-- A table of kinds: the name, new or existing, what it extends, what it holds, who may act on it, its tier.
+- A table of every word the earlier Steps proposed: which Step proposed it; whether it fits an existing kind, changes one (and what else that touches), or is new; and for a new one, what it extends, what it holds, who may act on it, its tier.
 - The names adopted.
 - The records it reaches.
 - The law text, written apart on the Project's branch.
