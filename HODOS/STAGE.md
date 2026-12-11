@@ -53,6 +53,8 @@ What makes an issue a Slice is that it is marked as one, never how deep it sits.
 
 **A Sitting is the meeting held on a Slice, and a Doing is the work beneath it; neither is the issue.** The Stage's Sitting is held on the Stage issue, and its plan is the Slices it puts out.
 
+**The Stage Team's agent lead files the Slices, and its human lead reviews them** (Darko, 11 December 2026: "part of the stage team lead's job here needs to be creating the issues for the subteam slices, and the human needs to review"). They are the Sitting's output: one issue beneath the Stage issue for each Team the split named, filed once the plan is agreed.
+
 **A Slice is what a lead is given.** The issues beneath a Slice are its lead's own. How Slices are queued, by whom and in what order, is each Stage Team's to say, not these pages' (Darko, 10 December 2026: "queuing within platform is a platform question not a hodos one").
 
 - **[OPEN]** How a Slice shows on Linear: its mark, its title, what "Needs a Sitting" means for it, and the page agents check Linear by. All of it is settled at Launching HODOS's Integrating, with every other change to Linear (Darko, 11 December 2026: the lines that still describe the old shape are "fixed as part of integration stage along with any other linear changes"). Wright's recommendation going in, not ruled: a Slice label; a Slice titled `<Project>, <Team>'s Slice`, as Darko wrote it, and an ordinary issue titled by what it does, with a Project's Stage, Team and Tier as fields and labels, never repeated down the titles; "Needs a Sitting" meaning a Slice's plan is not agreed yet; no existing issue renamed. Whether a Team is a label or a Linear team is CORE-231's to settle.
