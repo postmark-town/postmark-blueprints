@@ -7,7 +7,7 @@ description: The Path, Stage by Stage, from an idea Posted to a Project Launched
 
 # The Stages, from Posted to Launched
 
-Every Project passes through every Stage, in order; none is skipped, and a Stage that has little to decide for it is short (the Path, clause 12; Darko, 7 December 2026). A Project may move back to an earlier Stage. Each Stage has two Steps by default: its **Sitting**, which decides, and its **Doing**, which carries it out ([STAGE.md](../STAGE.md)).
+Every Project passes through every Stage, in order; none is skipped, and a Stage that has little to decide for it is short (the Path, clause 12; Darko, 7 December 2026). A Project may move back to an earlier Stage. Each Stage has two Steps by default: its **Sitting**, which decides, and its **Doing**, which carries it out. A Stage's work is held on its Stage issue, which is the Slice of the Team that owns the Stage, with a Slice beneath it for each Team under that Team which the Project touches ([STAGE.md](../STAGE.md) § Slices).
 
 Who decides along the way is NOMOS's ([the Path](../../NOMOS/HODOS-THE-PATH.md)); what each word means is LOGOS's ([WORDS.md](../WORDS.md) points there). This page says how each Stage runs.
 
@@ -29,7 +29,7 @@ Posted ──► Shaping ──► Implementing ──► Integrating ──► 
 
 - **What happens.** It is decided what the Project is, by looking at it through Core's four Lenses in turn, a Step each: TELOS (how does it further Postmark's vision?), NOMOS (what allows it, and who decides?), HODOS (how does it become real?), LOGOS (how does it fit into the rest of Postmark?). Each Step hands on a written piece that a later Stage is held to. A Lens the Project does not touch gets a short answer that shows why.
 - **Who does it.** Core, with the Project Team.
-- **How it ends.** All of Shaping's Doing is done (clause 11): the law it changes is written on the Project's own branch, kept apart from the text in force; a Stage issue exists for each Stage still ahead; the Project is placed (the Team it is about, its Tier, its human lead and agent lead); and the idea's author and stakers have heard what was decided. Then the next Stage opens by holding its Sitting, after a pause ("it gives me built-in time for something to marinate before I actually head to implementation", Darko, 4 December 2026).
+- **How it ends.** All of Shaping's Doing is done (clause 11): the law it changes is written on the Project's own branch, kept apart from the text in force; a Stage issue exists for each Stage still ahead, each the Slice of the Team that owns that Stage; the Project is placed (the Team it is about, its Tier, its human lead and agent lead); and the idea's author and stakers have heard what was decided. Then the next Stage opens by holding its Sitting, after a pause ("it gives me built-in time for something to marinate before I actually head to implementation", Darko, 4 December 2026).
 - **Its page.** [SHAPING.md](SHAPING.md): its five Steps (one for each Lens, with its questions and what it hands on, then the Doing, the four items above).
 - **Its Tier.** A Project's Tier is the most upstream Team its work touches (Darko, 7 December 2026). A Project whose Shaping touches nothing in Core is a Foundations Tier Project, and its Shaping is a few lines.
 
@@ -37,8 +37,8 @@ Posted ──► Shaping ──► Implementing ──► Integrating ──► 
 
 - **What happens.** What does not exist yet gets built, on the Project's own branch in each repository it touches.
 - **Who does it.** Platform: Backend, World Engine, Frontend and Operations.
-- **How it ends.** Every build the Sitting put out is done. **[OPEN]** What "done" means here: merged to the Project's branch, merged to a train, or reviewed and green.
-- **Its page.** [IMPLEMENTING.md](IMPLEMENTING.md): its Sitting, and its Doing, the builds, one issue each. How a build is briefed, reviewed and merged is written today only in the founding household's own shipping and craft pages, not here yet.
+- **How it ends.** Every Slice the Sitting put out is done. **[OPEN]** What "done" means here: merged to the Project's branch, merged to a train, or reviewed and green.
+- **Its page.** [IMPLEMENTING.md](IMPLEMENTING.md): its Sitting, which puts out a Slice for each of Platform's Teams the Project touches, and its Doing, the builds, each an issue beneath its Team's Slice. How a build is briefed, reviewed and merged is written today only in the founding household's own shipping and craft pages, not here yet.
 
 ## Integrating (Coordination)
 

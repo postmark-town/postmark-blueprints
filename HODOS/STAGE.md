@@ -1,6 +1,6 @@
 ---
 name: stage
-description: What every Stage of the Path has in common, whatever the Project. Two Teams meet at it, each knowing only half; the Stage Team's human lead splits the Project among the Teams under them, a plan is agreed, and the plan is delivered. The Sitting is one part of this. Read it before any Stage's own page (STAGES/).
+description: What every Stage of the Path has in common, whatever the Project. Two Teams meet at it, each knowing only half; the Stage issue is the Stage Team's Slice, the Stage Team's human lead puts out a Slice for each Team under them that the Project touches, a plan is agreed at the Sitting, and the Slices are done in the Doing. Read it before any Stage's own page (STAGES/).
 ---
 
 > **A draft on the Project's branch (Launching HODOS, called Creating HODOS until 9 December 2026).** Nothing here is in force until the Project is Launched. **This is a work in progress:** we are still finding out how Stages run, and this page will change as we learn (Darko, 7 December 2026). Lines marked **[OPEN]** are not decided.
@@ -27,12 +27,37 @@ So each brings the half the other lacks, and each is given the half they lack in
 
 ## Where it is held: on Linear
 
-**Everything said and decided in a Stage lives on its Stage issue in Linear** (the Sitting issue filed for it at Shaping). Its description holds where the Stage stands and the plan; its comments are the conversation (Darko, 4 December 2026: "The sitting issue itself is where the discussion will take place").
+**Everything said and decided in a Stage lives on its Stage issue in Linear** (filed for it at Shaping). Its description holds where the Stage stands and the plan; its comments are the conversation (Darko, 4 December 2026: "The sitting issue itself is where the discussion will take place"). **The Stage issue is the Stage Team's Slice of the Project** (below).
 
 - **Every human surface is rendered from that issue, by that human's own agent, for that human** (Darko, 7 and 8 December 2026). Nobody keeps a shared page true by hand. A person may also simply read the issue. What an agent shows its human first is the next section.
 - **A Project that came from an idea already has a public discussion** (the Path, clause 10). The Project Team's agent lead says there what is being decided and what was decided, and quotes onto the Stage issue what the idea's author and the town say there.
 - **A Stage of a Project on Risk or Security is held on Linear only.**
 - **[OPEN]** A Project Team that is not on Linear: given a seat for the length of the Project, or its Stage held in the public discussion with the Stage Team's agent lead keeping the issue.
+
+## Slices: how a Stage's work is held
+
+**A Slice is a Team's whole scope of work on one Project at one Stage, as one issue,** held by that Team's agent lead, with its acceptance. A Slice is at Team scope (Darko, 11 December 2026: "a slice must be at team scope, and any further down than a team would be beneath a slice").
+
+**Slices follow the Team tree.**
+
+- **The Stage issue is the Slice of the Team that owns the Stage:** Core's at Shaping, Platform's at Implementing, Coordination's at Integrating, Quality's at Testing, Outreach's at Preparing Launch (Darko, 11 December 2026: "So the Shaping Stage is itself a Slice (e.g. <Project>, Core's Slice), which can be further broken down into TELOS, NOMOS, HODOS, and LOGOS Slices, since each of those is a formal subteam").
+- **Beneath it, one Slice for each Team under the Stage Team that the Project touches:** TELOS's, NOMOS's, HODOS's and LOGOS's beneath Core's; Backend's, World Engine's, Frontend's and Operations' beneath Platform's. Each Stage's page names its Teams. At Shaping a Lens gets a Slice only when it has real work on the Project; a Lens with none is answered on Core's Slice (Darko, 11 December 2026, ruled as recommended).
+- **Beneath those, a Team under a Team may have a Slice of its own,** as Shipping, Hosting or MeepOps beneath Operations'.
+
+**An issue beneath a Slice is one of two things** (Darko, 11 December 2026: "for any subissue to a Team's Slice, if the issue itself is a Slice then it is a subteam's Slice, else it is a regular subissue under the parent Team"):
+
+- **itself a Slice,** and then it is the Slice of a Team under that Team; or
+- **an ordinary issue of the parent Team's,** made by its lead for as much detail as the work needs.
+
+What makes an issue a Slice is that it is marked as one, never how deep it sits. Work that crosses the Teams under a Stage Team is ordinary issues directly beneath the Stage Team's Slice, held by its agent lead.
+
+**A Sitting is the meeting held on a Slice, and a Doing is the work beneath it; neither is the issue.** The Stage's Sitting is held on the Stage issue, and its plan is the Slices it puts out.
+
+**A Slice is what a lead is given.** The issues beneath a Slice are its lead's own. How Slices are queued, by whom and in what order, is each Stage Team's to say, not these pages' (Darko, 10 December 2026: "queuing within platform is a platform question not a hodos one").
+
+- **[OPEN]** How a Slice shows on Linear: its mark, its title, what "Needs a Sitting" means for it, and the page agents check Linear by. All of it is settled at Launching HODOS's Integrating, with every other change to Linear (Darko, 11 December 2026: the lines that still describe the old shape are "fixed as part of integration stage along with any other linear changes"). Wright's recommendation going in, not ruled: a Slice label; a Slice titled `<Project>, <Team>'s Slice`, as Darko wrote it, and an ordinary issue titled by what it does, with a Project's Stage, Team and Tier as fields and labels, never repeated down the titles; "Needs a Sitting" meaning a Slice's plan is not agreed yet; no existing issue renamed. Whether a Team is a label or a Linear team is CORE-231's to settle.
+- **[OPEN]** How many Projects a Stage Team carries at once.
+- **[OPEN]** Whether a Project already in flight is given Slices at the Stage it stands at now. None is made for the Stages behind it (the Path, clause 16: nothing is backfilled).
 
 ## What each human is shown first: two explainers
 
@@ -83,9 +108,9 @@ Before any question is asked, each human is shown two pictures. They are the tea
    - **Nobody sends a human the content.** The only word a human gets is a doorbell, one Discord mention: "your agent has something to catch you up on", with the Project's name. An agent that watches sends it itself, once its catch-up is ready. Until a household has a watcher, whoever moved the Project sends the doorbell, and the human's first move is to ask their agent. **On trial from 9 December 2026: no doorbell at all** (Darko: "No need to doorbell them every time, I want to see if they can just pick it up when they check linear"). The six Core Team Shapings of that evening were put out with none; what the trial shows decides this line.
    - **Each agent lead says "read in" on the Stage issue** when it has read its source and its catch-up is ready. No question is put to anyone until both lines are there.
 2. **Reading in.** Each agent lead reads its source whole: the Stage Team's agent reads the Project's issues; the Project Team's agent reads the Stage's page. Each human is shown the two explainers (above), so each has the half they lack before anything is asked.
-3. **The split.** The Stage Team's human lead reads what the Stage must hand on (its page's **acceptance**), and splits this Project among the Teams under them that it touches, naming the ones it does not. A Project touches only the Teams it needs: one whose change is small may skip a Team outright, as a Testing Stage skipping Feedback and Security when the existing checks are enough (Darko, 8 December 2026, on the Moon).
-4. **Planning (the Sitting).** The Project Team and the Stage Team meet, with the leads of the Teams the split named. The Project Team gives its context and what it wants; the Stage Team puts the Stage's questions, each with a recommended ruling. They agree the plan: one issue for each piece of this Stage's work, each with a holder in one of those Teams and its acceptance. Both human leads review the plan before any of it starts, each in a line of their own on the Stage issue. The Sitting goes in this order: the Project's agent lead proposes, and its human lead reviews; then the Stage Team's agent lead proposes, and its human lead reviews. The Stage Team's proposal also names the moments its human lead will look during the Doing.
-5. **Delivering (the Doing).** The pieces are done, each by its Team, and each says so on its own issue.
+3. **The split.** The Stage Team's human lead reads what the Stage must hand on (its page's **acceptance**), and splits this Project among the Teams under them that it touches, naming the ones it does not. Each Team it touches will get a Slice. A Project touches only the Teams it needs: one whose change is small may skip a Team outright, as a Testing Stage skipping Feedback and Security when the existing checks are enough (Darko, 8 December 2026, on the Moon).
+4. **Planning (the Sitting).** The Project Team and the Stage Team meet, with the leads of the Teams the split named. The Project Team gives its context and what it wants; the Stage Team puts the Stage's questions, each with a recommended ruling. They agree the plan: one Slice for each Team the split named, held by that Team's agent lead, each with its acceptance; and, beneath the Stage issue, an ordinary issue for each piece of work that crosses those Teams, held by the Stage Team's agent lead. Both human leads review the plan before any of it starts, each in a line of their own on the Stage issue. The Sitting goes in this order: the Project's agent lead proposes, and its human lead reviews; then the Stage Team's agent lead proposes, and its human lead reviews. The Stage Team's proposal also names the moments its human lead will look during the Doing.
+5. **Delivering (the Doing).** Each Team does its Slice: its lead makes the issues beneath it, and says on the Slice when its acceptance is met. The Stage Team's agent lead carries the work that crosses Teams.
 6. **Through.** When the Stage's acceptance is met, the Stage Team's human lead says so on the Stage issue, the Project moves to the next Stage, and each Team leaves the look back (below).
 
 **A Sitting and a Doing are every Stage's default at launch, and each Stage Team proposes its own Stage's structure when that Team is launched** (Darko, 10 December 2026: "how about we say the sitting-doing is the default at launch, and each stage team proposes its own structure within the stage when that team gets its own launching?"). So Platform, Coordination, Quality and Outreach each say how their Stage runs when their own launch Project is shaped; until one does, its Stage runs as above. A Sitting is short where there is little to decide. The case for one is strongest for a Core Tier Project: "creating Hodos itself is a project, is actually very strong evidence that we do need to have design sittings for subsequent stages, particularly for core tier projects".
@@ -96,16 +121,16 @@ Before any question is asked, each human is shown two pictures. They are the tea
 
 The same shape at every Stage: the Stage Team's lead, the Teams under it, and the acceptance on its page.
 
-| Stage | Stage Team | The Teams a Project is split among | What it hands on (its acceptance) |
+| Stage | Stage Team (its Slice is the Stage issue) | The Teams a Project is split among (a Slice each) | What it hands on (its acceptance) |
 |---|---|---|---|
-| [Shaping](STAGES/SHAPING.md) | Core | TELOS, NOMOS, HODOS, LOGOS: the four Lenses, a Step each | The Project's brief (the purpose and the proof; who may do what, and the risk analysis; the stories and their acceptance, and what the Project needs from each Stage Team; the architecture review); the law it changes written apart; an issue for each Stage ahead; the Project placed; its author told |
+| [Shaping](STAGES/SHAPING.md) | Core | TELOS, NOMOS, HODOS, LOGOS: the four Lenses, a Step each | The Project's brief (the purpose and the proof; who may do what, and the risk analysis; the stories and their acceptance, and what the Project needs from each Stage Team; the architecture review); the law it changes written apart; a Stage issue for each Stage ahead; the Project placed; its author told |
 | [Implementing](STAGES/IMPLEMENTING.md) | Platform | Backend, World Engine, Frontend, Operations | Every build done on the Project's branch. **[OPEN]** what "done" means |
 | [Integrating](STAGES/INTEGRATING.md) | Coordination | Knowledge (its guide and its words wherever it shows), Recruitment (its testers). **[OPEN]** whether Integrating ever needs Mediation, Coordination's third Team | Joined to a train before the Integrating cutoff, with its guide and its testers |
 | [Testing](STAGES/TESTING.md) | Quality | Bug Catching, Feedback, Security, and the testers | Nothing open on its checklist at the Testing cutoff |
 | [Preparing Launch](STAGES/PREPARING-LAUNCH.md) | Outreach | The Town's Voice, Word of Mouth, Other Towns, Welcome | Its story told; its train launches |
 | Launched | **[OPEN]** nobody named | Watched against Connecting, Worldbuilding, Gathering and Displaying | It does not end |
 
-A Team with no lead yet is still a Team to split to: its piece waits for a holder, and the Stage Team's lead says so on the Stage issue.
+A Team with no lead yet is still a Team to split to: its Slice waits for a holder, and the Stage Team's human lead says so on the Stage issue.
 
 ## Inside each Team: the person and the agent
 
@@ -113,7 +138,7 @@ A Team with no lead yet is still a Team to split to: its piece waits for a holde
 |---|---|---|
 | **Before** | Says in a sentence what they want out of this Stage | Reads its source whole; renders its human's missing half; drafts its Team's side with a recommendation |
 | **During** | Thinks aloud, steers, and decides for their Team, in their own words | Carries most of the conversation with the other Team's agents; shows what is already written when it conflicts with what is said; writes each answer down as it is given |
-| **After** | Reviews the plan; looks at what needs a person's eyes; does what only a person's hands may do | Files the pieces, tells who has to be told, and carries its Team's pieces out or hands them on |
+| **After** | Reviews the plan; looks at what needs a person's eyes; does what only a person's hands may do | Files the Slices or the issues beneath its own, tells who has to be told, and carries its Team's Slice out or hands it on |
 
 - **Nothing is decided for a Team until its human lead has said it.** Thinking aloud is not deciding.
 - **An agent lead settles small, reversible things inside what was decided, and lists each one for its human lead.** Before it puts a question to them it asks: does this change what they decided, or only how it is carried out? Only the first is theirs.
@@ -131,7 +156,7 @@ A Team with no lead yet is still a Team to split to: its piece waits for a holde
 ## How a Stage ends
 
 - **Every question has an answer, or "not needed" with the reason.**
-- **Every piece of the plan is an issue with a holder, and is done.**
+- **Every Slice the plan put out has a holder, and is done,** and so is every issue beneath the Stage issue.
 - **The acceptance on the Stage's page is met,** and the Stage Team's human lead has said so.
 - **The look back, on the whole Stage** (Darko, 8 December 2026: the feedback on how a Sitting went "could also just extend to the stage in general"). Before the Stage issue is closed, each Team leaves one last comment on it: what worked and what did not, in the split, the planning, the delivering and the hand-on to the next Stage. A few plain lines are enough. The look backs go to the HODOS Team, which keeps these pages, and are how they get better.
 

@@ -11,7 +11,8 @@ Everything in [STAGE.md](../STAGE.md) holds here. This page adds only what is Im
 
 - **It decides what is built and how that fits what already stands.** It does not reopen what the Project is: that was Shaping's.
 - **The Stage Team is Platform, and the split is by its four Teams:** Platform's human lead reads this page's acceptance, splits the Project among Backend, World Engine, Frontend and Operations by what each piece touches, and plans each with that Team's lead (Darko, 8 December 2026, with Platform as his example).
-- **Acceptance** (what Implementing hands on): every build the plan put out is done on the Project's own branch.
+- **The Stage issue is Platform's Slice; beneath it, a Slice for each of its Teams the Project touches** ([STAGE.md](../STAGE.md) § Slices). In Darko's words of 11 December 2026: "The part of the decided how that is sent to Implementing Stage is given to the Platform lead, who would generally have a handful of these Implementing Stage projects at a given time. The Platform lead should decide prioritization at the project scope, and hand off the specfic projects to be implemented to the Frontend, World, Backend, and Operations leads, and do any cross-team stuff as needed." So Platform's agent lead orders Platform's Projects, hands each Team's Slice to that Team's lead, and carries the work that crosses Teams as ordinary issues beneath Platform's Slice. Where Platform's agent lead also leads Operations, as today, it does Operations' Slice too ("In our case Jetto is both platform lead and ops lead so he would do the ops stuff for the project, while the other leads work on their project slices").
+- **Acceptance** (what Implementing hands on): every Slice the Sitting put out is done, each build on the Project's own branch.
 - **What it is held to:** the architecture review from Shaping's LOGOS Step ([SHAPING.md](SHAPING.md)): its table of kinds is where Platform's table of what it touches starts. Platform is paired with LOGOS: it maintains the body of work LOGOS decides.
 - **Work that touches Foundations is done, then said** (the Path, clause 4), so nothing here waits for a ruling unless it touches Core.
 - **A question beyond Platform's human lead, that Shaping should have answered, is not settled here.** Nor is an answer that would change what Shaping decided. The Project is passed back to Shaping (clause 12).
@@ -32,7 +33,7 @@ These five lines are what the Sitting settles. They are not questions to put to 
 |---|---|---|
 | **What gets built?** | What Shaping decided, and what the Project cannot do without | The smallest thing that does it, and what is left out on purpose, said plainly |
 | **What does it touch?** | What must not change for the people who use it today | The table, and a proposal for every row marked change, replace or retire |
-| **Who builds each piece?** | Who on the Project Team can answer the builders' questions, and how fast | The lead for each piece, and where this Project sits among the others Platform is carrying |
+| **Who builds each piece?** | Who on the Project Team can answer the builders' questions, and how fast | Which of Platform's Teams get a Slice, and where this Project sits among the others Platform is carrying |
 | **What does it owe on the way to the live town?** | Anything promised to a resident or to the town about it | Which changes the Core lead looks at before they go in: the site, the agent door and its docs, money, sign-in, the server. The Project rides a train; whether any one piece of it must go sooner as a hotfix is asked, never assumed |
 | **What will the next Stages need from the build?** | What a newcomer will have to be told, and what would count as it working | The words a guide will need and the things a tester will have to walk, handed forward to the Integrating and Testing Sittings |
 
@@ -40,11 +41,13 @@ These five lines are what the Sitting settles. They are not questions to put to 
 
 **Where a Project's changes are built:** on its own branch, `project/<slug>`, in each repository it touches, and it joins a train as it reaches Integrating (Darko, 5 December 2026, POS-1368: "let's do everything in a project/{slug} branch in each repo"; "put projects onto the new train format branch as they reach Integrating"). **When a Project's branch is made** (Darko, 10 December 2026): at pick-up, in the repository where its texts live; in each other repository when its first change there is made. A Project already under way when the Path comes into force joins it at its next Stage (the Path, clause 16), and gets its branch then.
 
+**What the Sitting puts out is the Teams' Slices** (Darko, 11 December 2026, asked as a question: "we should make it one of the key outputs from the implementation sitting: one issue per subteam that acts as its scoped work for that project? and any subissues can be made for more granularity, but won't be queued explicitly?"). One Slice for each of Backend, World Engine, Frontend and Operations that the Project touches, each held by that Team's agent lead, with its acceptance and the rows of the table it owns.
+
 ## Its Doing: what the plan holds
 
-1. **Each build is its own issue,** carrying the decided lines that govern it and the surfaces it owns from the table, so its brief and its report account for each one.
-2. **Anything decided that carries a date is its own issue too,** with the date on it.
-3. **The builds are queued** in the order Platform's leads can take them. Every issue the Sitting puts out takes the Stage issue's priority unless said otherwise.
+1. **Each Team does its Slice.** Its lead makes an issue beneath the Slice for each build, as much detail as the work needs, each carrying the decided lines that govern it and the surfaces it owns from the table, so its brief and its report account for each one.
+2. **Anything decided that carries a date is its own issue too,** with the date on it, beneath the Slice it belongs to.
+3. **The Slices are queued, and the issues beneath them are not.** Who queues them, and in what order among Platform's Projects, is Platform's to say. Every issue the Sitting puts out takes the Stage issue's priority unless said otherwise.
 4. **A piece the plan says is done "by hand" is not Implementing's to finish.** It builds nothing, so it is handed on to Integrating's Sitting, which settles how it is done by hand, by whom and how often (Darko, 11 December 2026: the parts "by hand" go "downstream for Integrating Sitting to figure out how and by whom it will be done by hand on what cadence"). The plan names each such piece, so nothing done by hand is left with no holder.
 
 The check before the plan is reviewed is the table itself: no row without a decision or a named owner. **A question for a person comes out of the table, one for each row marked change, replace or retire whose answer is not already ruled,** never out of the five lines above.
@@ -54,7 +57,7 @@ The check before the plan is reviewed is the table itself: no row without a deci
 ## While the builds run
 
 - **Before settling a builder's question, read the Stage issue again.** A summary is not the decision.
-- **Inside what was decided:** the lead of that ground settles it and says so on the build's issue.
+- **Inside what was decided:** the lead of that ground settles it and says so on the build's issue, or on its Team's Slice if it reaches more than one build.
 - **Outside it:** a design question the Sitting did not settle, money, law, or a resident's words goes back to both Teams' leads; if it touches Core, to the Core lead.
 
 ## What Implementing does not do
