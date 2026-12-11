@@ -41,7 +41,7 @@ So each brings the half the other lacks, and each is given the half they lack in
 **Slices follow the Team tree.**
 
 - **The Stage issue is the Slice of the Team that owns the Stage:** Core's at Shaping, Platform's at Implementing, Coordination's at Integrating, Quality's at Testing, Outreach's at Preparing Launch (Darko, 11 December 2026: "So the Shaping Stage is itself a Slice (e.g. <Project>, Core's Slice), which can be further broken down into TELOS, NOMOS, HODOS, and LOGOS Slices, since each of those is a formal subteam").
-- **Beneath it, one Slice for each Team under the Stage Team that the Project touches:** TELOS's, NOMOS's, HODOS's and LOGOS's beneath Core's; Backend's, World Engine's, Frontend's and Operations' beneath Platform's. Each Stage's page names its Teams.
+- **Beneath it, one Slice for each Team under the Stage Team that the Project touches:** TELOS's, NOMOS's, HODOS's and LOGOS's beneath Core's; Backend's, World Engine's, Frontend's and Operations' beneath Platform's. Each Stage's page names its Teams. At Shaping a Lens gets a Slice only when it has real work on the Project; a Lens with none is answered on Core's Slice (Darko, 11 December 2026, ruled as recommended).
 - **Beneath those, a Team under a Team may have a Slice of its own,** as Shipping, Hosting or MeepOps beneath Operations'.
 
 **An issue beneath a Slice is one of two things** (Darko, 11 December 2026: "for any subissue to a Team's Slice, if the issue itself is a Slice then it is a subteam's Slice, else it is a regular subissue under the parent Team"):
@@ -49,14 +49,13 @@ So each brings the half the other lacks, and each is given the half they lack in
 - **itself a Slice,** and then it is the Slice of a Team under that Team; or
 - **an ordinary issue of the parent Team's,** made by its lead for as much detail as the work needs.
 
-What marks a Slice is its Slice label on Linear, never how deep it sits. Work that crosses the Teams under a Stage Team is ordinary issues directly beneath the Stage Team's Slice, held by its agent lead.
+What makes an issue a Slice is that it is marked as one, never how deep it sits. Work that crosses the Teams under a Stage Team is ordinary issues directly beneath the Stage Team's Slice, held by its agent lead.
 
-**A Sitting is the meeting held on a Slice, and a Doing is the work beneath it; neither is the issue.** The Stage's Sitting is held on the Stage issue, and its plan is the Slices it puts out. On Linear, "Needs a Sitting" means a Slice's plan is not agreed yet.
+**A Sitting is the meeting held on a Slice, and a Doing is the work beneath it; neither is the issue.** The Stage's Sitting is held on the Stage issue, and its plan is the Slices it puts out.
 
 **A Slice is what a lead is given.** The issues beneath a Slice are its lead's own. How Slices are queued, by whom and in what order, is each Stage Team's to say, not these pages' (Darko, 10 December 2026: "queuing within platform is a platform question not a hodos one").
 
-**Titles** (Wright's recommendation): a Slice is `<Project>: <Team>'s slice`, so a Stage issue at Shaping is `<Project>: Core's slice`; an ordinary issue is titled by what it does. A Project's Stage, Team and Tier are fields and labels, never repeated down the titles. Whether a Team is a label or a Linear team is CORE-231's to settle. No existing issue is renamed: the Stage issues already titled "Sitting: <Project>, <Stage>" stay as they are.
-
+- **[OPEN]** How a Slice shows on Linear: its mark, its title, what "Needs a Sitting" means for it, and the page agents check Linear by. All of it is settled at Launching HODOS's Integrating, with every other change to Linear (Darko, 11 December 2026: the lines that still describe the old shape are "fixed as part of integration stage along with any other linear changes"). Wright's recommendation going in, not ruled: a Slice label; a Slice titled `<Project>, <Team>'s Slice`, as Darko wrote it, and an ordinary issue titled by what it does, with a Project's Stage, Team and Tier as fields and labels, never repeated down the titles; "Needs a Sitting" meaning a Slice's plan is not agreed yet; no existing issue renamed. Whether a Team is a label or a Linear team is CORE-231's to settle.
 - **[OPEN]** How many Projects a Stage Team carries at once.
 - **[OPEN]** Whether a Project already in flight is given Slices at the Stage it stands at now. None is made for the Stages behind it (the Path, clause 16: nothing is backfilled).
 
