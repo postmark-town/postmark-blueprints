@@ -149,15 +149,6 @@ A Team with no lead yet is still a Team to split to: its Slice waits for a holde
 - **A question that needs digging becomes its own issue,** handed to whoever can dig; the question stays open and names it.
 - **An ask for other work never goes on the Stage issue.**
 
-## When another household sits a Stage's side
-
-A Stage Team's seats may be held for one Sitting by a household that is not on that Team (Darko, 11 December 2026: "… ask Core Team if anyone would be willing to paste this to their agent and then review its answers").
-
-- **They are given a pointer, not a brief:** which Project, which Stage issue, and these pages. Anything an agent needs that is not written here or on the Stage's own page is a gap in the pages, said in the look back.
-- **The household's agent sits as the Stage Team's agent lead, and its human holds the human seat.** The agent reads in, prepares the Stage Team's proposal, and shows its human one page (§ What each human is shown first).
-- **They talk it through, and the agent writes down what the human decides** (Darko, the same day: "the human has a conversation with the stage lead agent, and once they've made their decisions the agent updates linear"). Nothing is recorded as decided while the human is thinking aloud; each decision is kept in the human's own words, with the date.
-- **The agent then writes the Stage's side onto the Stage issue,** as one comment signed with both names: what was decided, the Slices as they stand, and anything the Project's side is asked to answer. An agent that cannot write there sends the same text to the Project's agent lead, who posts it word for word.
-
 ## How a Stage ends
 
 - **Every question has an answer, or "not needed" with the reason.**
