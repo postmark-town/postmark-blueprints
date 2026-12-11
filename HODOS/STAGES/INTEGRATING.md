@@ -31,6 +31,7 @@ What the Sitting settles, not questions to put to a person ([STAGE.md](../STAGE.
 | **Which seats does it need filled?** | The seats at each Stage ahead that nobody holds | The households willing to hold one, as a list for the Core lead to place |
 | **Can Testing's checklist be built from what is written so far?** | The stories' "a tester knows it is true when" | A plain yes or no, and what is missing if no |
 
+- **Shown to the human as this Sitting's topics, before anything is asked:** "In an Integrating Sitting you are looking at how this Project gets used once it is built: what has to be readable and by whom, what is done by hand and by whom, who tests it, which seats need filling, and whether Testing will have a checklist to start from." Then the check ([STAGE.md](../STAGE.md)).
 - **What is done by hand is assigned here:** every piece Implementing left to be done by hand ([IMPLEMENTING.md](IMPLEMENTING.md), its Doing) gets how it is done, by whom and how often (Darko, 11 December 2026: "part of integrating also needs to cover the specifics of how whatever is "manual" and thus wasn't built in implementing gets assigned and done by whom").
 - **The checklist itself is Testing's** (Darko, the same day: "Testing's sitting should create the official checklist, but the checklist should be easy to construct from the previous layers. we can check whether THAT is true during this stage").
 
