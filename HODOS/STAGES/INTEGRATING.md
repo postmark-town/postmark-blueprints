@@ -1,6 +1,6 @@
 ---
 name: integrating
-description: The Integrating Stage, whatever the Project. Coordination makes the Project usable by everyone who has to run it or use it (its guide, its words wherever the change shows, its testers found) and joins it to a train. A first cut; its Sitting and Doing are not written yet. Read STAGE.md first.
+description: The Integrating Stage, whatever the Project. Coordination makes the Project usable by everyone who has to run it or use it (its guide, its words wherever the change shows, its testers found) and joins it to a train. A first cut: its Sitting's lines are a first list, and its Doing is not written yet. Read STAGE.md first.
 ---
 
 > **A draft on the Project's branch (Launching HODOS, called Creating HODOS until 9 December 2026).** Nothing here is in force until the Project is Launched. A first cut, from what is ruled so far. Lines marked **[OPEN]** are not decided.
@@ -15,7 +15,7 @@ Everything in [STAGE.md](../STAGE.md) holds here. This page adds only what is In
   - **Recruitment:** the testers it will need, found before the Integrating cutoff.
   - **[OPEN]** Whether Integrating ever needs Mediation, Coordination's third Team.
 - **Acceptance** (what Integrating hands on): the Project has joined a train before that train's Integrating cutoff ([CLOCKS.md](../CLOCKS.md)), with its guide written and its testers named. **No date is set for this Stage:** a Project joins whichever train is open when its Integrating is done, and one that arrives later rides the next train (Darko, 11 December 2026: "the trains are designed such that a project can hop on a train whenever it's done").
-- **What it is held to:** the stories and their acceptance from Shaping's HODOS Step ([SHAPING.md](SHAPING.md)): the guide, the words and the testers' checklist are written from them. Coordination is paired with HODOS: it maintains the body of work HODOS decides (Darko, 9 December 2026). **[OPEN]** Proposed: the Testing checklist is written here, from those stories and from the risk analysis, so that Testing starts with a list and does not invent one.
+- **What it is held to:** the stories and their acceptance from Shaping's HODOS Step ([SHAPING.md](SHAPING.md)): the guide and the words are written from them, and Testing's Sitting builds its checklist from them. Coordination is paired with HODOS: it maintains the body of work HODOS decides (Darko, 9 December 2026).
 - **A Team's new agent lead is decided here, at the Integrating Stage of that Team's own launch Project,** not before (Darko, 11 December 2026: "the proper cadence for new leads should be as part of a Launching Team project's Integrating stage").
 - **Where its changes live.** On the Project's own branch, the same one Implementing used, in every repository it touches, the blueprints included (Darko, 5 December 2026).
 
@@ -34,4 +34,4 @@ What the Sitting settles, not questions to put to a person ([STAGE.md](../STAGE.
 - **What is done by hand is assigned here:** every piece Implementing left to be done by hand ([IMPLEMENTING.md](IMPLEMENTING.md), its Doing) gets how it is done, by whom and how often (Darko, 11 December 2026: "part of integrating also needs to cover the specifics of how whatever is "manual" and thus wasn't built in implementing gets assigned and done by whom").
 - **The checklist itself is Testing's** (Darko, the same day: "Testing's sitting should create the official checklist, but the checklist should be easy to construct from the previous layers. we can check whether THAT is true during this stage").
 
-**Who says a Project is through this Stage:** Coordination's human lead (the Path, clause 15). **Its Sitting's lines and questions, and its Doing,** are Coordination's to propose when its own launch Project is shaped (Darko, 10 December 2026); until then this Stage runs as [STAGE.md](../STAGE.md)'s default, a Sitting and a Doing.
+**Who says a Project is through this Stage:** Coordination's human lead (the Path, clause 15). **Its Sitting's lines and questions, and its Doing,** are Coordination's to revise and complete when its own launch Project is shaped (Darko, 10 December 2026); until then this Stage runs as [STAGE.md](../STAGE.md)'s default, a Sitting and a Doing.
