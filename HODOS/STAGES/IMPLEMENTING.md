@@ -45,6 +45,7 @@ These five lines are what the Sitting settles. They are not questions to put to 
 1. **Each build is its own issue,** carrying the decided lines that govern it and the surfaces it owns from the table, so its brief and its report account for each one.
 2. **Anything decided that carries a date is its own issue too,** with the date on it.
 3. **The builds are queued** in the order Platform's leads can take them. Every issue the Sitting puts out takes the Stage issue's priority unless said otherwise.
+4. **A piece the plan says is done "by hand" is not Implementing's to finish.** It builds nothing, so it is handed on to Integrating's Sitting, which settles how it is done by hand, by whom and how often (Darko, 11 December 2026: the parts "by hand" go "downstream for Integrating Sitting to figure out how and by whom it will be done by hand on what cadence"). The plan names each such piece, so nothing done by hand is left with no holder.
 
 The check before the plan is reviewed is the table itself: no row without a decision or a named owner. **A question for a person comes out of the table, one for each row marked change, replace or retire whose answer is not already ruled,** never out of the five lines above.
 
