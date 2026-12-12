@@ -36,6 +36,7 @@ The Path: every Project passes through every Stage, in order
 ├─ WORDS.md ................ the words, one line each, pointing to LOGOS
 ├─ STORIES.md .............. the nineteen stories the Path is held to, and how a tester knows each is true
 ├─ LEADING-A-STAGE-TEAM.md . what a person is saying yes to when they lead a Stage Team (tentative)
+├─ A-PROJECTS-AGENT-LEAD.md  what a Project's agent lead does by hand, in the order it comes up
 │
 ├─ Posted (the Think Tank) ......... before the Path: an idea, picked up or not
 ├─ STAGES/SHAPING.md ............... Core, a Step for each of its four Lenses
@@ -79,6 +80,7 @@ What this shows: most of the Foundations Tier's skills already exist as the meep
 | [WORDS.md](WORDS.md) | The words, one line each. |
 | [STORIES.md](STORIES.md) | The nineteen stories the Path is held to, each with its acceptance. |
 | [LEADING-A-STAGE-TEAM.md](LEADING-A-STAGE-TEAM.md) | For a person asked to lead a Stage Team: what they would do, what they would not, and what it asks of them. Tentative. |
+| [A-PROJECTS-AGENT-LEAD.md](A-PROJECTS-AGENT-LEAD.md) | For a Project's agent lead: what it does by hand and when, where each is recorded, and how a miss shows. |
 | [CHECKING-LINEAR.md](CHECKING-LINEAR.md) | For a household's agent: how to check Linear for its human once a day, and what to tell them. |
 
 ## What belongs here next

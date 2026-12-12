@@ -52,7 +52,7 @@ These five lines are what the Sitting settles. They are not questions to put to 
 
 The check before the plan is reviewed is the table itself: no row without a decision or a named owner. **A question for a person comes out of the table, one for each row marked change, replace or retire whose answer is not already ruled,** never out of the five lines above.
 
-**[OPEN]** What "all of its Doing is done" means for Implementing: merged to the Project's branch, merged to a train, or reviewed and green. The Project's Stage changes to Integrating only then.
+**A build is done when it is merged into the Project's branch** (Darko, 10 December 2026: "Done on merge into project branch is fine yes"). Implementing's Doing is done when every Slice's builds are, and the Project's Stage changes to Integrating only then.
 
 ## While the builds run
 
