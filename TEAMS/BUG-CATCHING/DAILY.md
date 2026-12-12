@@ -52,7 +52,7 @@ A bug is named by its reporter's handle and a few words of its title, never by a
 | A finding in the credit audit that looks like a wrong credit | The Core lead hears first |
 | A bug post partway up whose issue is already closed | Wright finishes the ladder with receipts |
 
-Giving a yes, posting a bug for a reporter, checking a credit and advancing a rung are acts. This update only says what is waiting; how each act is done is on [DUTIES](DUTIES.md), and until the Project is Launched they are done from the operator round and the week's skill.
+Giving a yes, posting a bug for a reporter, checking a credit and advancing a rung are acts. They stay in the operator round and the week's skill; this update only says what is waiting.
 
 ## 4. Post it
 
