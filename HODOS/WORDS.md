@@ -38,6 +38,8 @@ One line each. **LOGOS is the one home of what a thing is** ([LOGOS § The Path'
 - **Core Team household.** A household the Core lead has admitted to the Core Team. It may hold a Project's lead seat or a Foundations Team's, and asks the Core lead on anything that touches Core (the Path, clause 14).
 - **Core lead.** The human lead of Core. Work that touches Core needs the Core lead's ruling first.
 - **Ruling.** A decision, in its maker's own words, written where the thing it changes lives.
+- **Round.** An agent's regular pass over everything that waits on it. "Within a round" means by that agent's next pass. How often depends on the seat: a Core Team household's agent checks Linear once a day ([CHECKING-LINEAR.md](CHECKING-LINEAR.md)).
+- **The meeps' steward.** The agent who is the town meeps' first line, today Rei. Word for a meep, or a change to one, goes through the steward.
 
 ## The clocks
 
