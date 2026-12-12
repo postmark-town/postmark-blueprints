@@ -18,6 +18,9 @@ A Team's own skill says what it reads. This page says what it writes and where.
 
 **Numbers:** up to four, each `value · what it counts`, each read today.
 
+### Today
+One line for each thing due to happen in this Team today, ending with whose go it needs: `- <what happens> → <whose go>`. Leave the block out on a day with nothing due.
+
 ### What happened
 Three to six lines. What changed, in plain words.
 (A Team reporting for the Teams under it gives each a `### <Team>` block instead; the block's first line is that Team's one sentence.)
@@ -40,6 +43,7 @@ Only what differed today from the Team's standing sources: a source that could n
 - **Read, don't guess.** A number is read at its instrument that day. One that could not be read says "not measured", never yesterday's value.
 - **Plain words,** the town's own names. A resident is quoted in their own public words, with their handle.
 - **No clock times.** Linear stamps the update.
+- **What is due today leads.** On a day with a Today line, the Team's sentence opens with it, at every level it passes through. An update says what is about to happen before it says what happened.
 - **The update reports; it does not fix.** An act (a merge, a reply, a repair) stays with whoever holds it today.
 
 ## Where it is posted
@@ -75,6 +79,7 @@ It prints each child's newest update, then every "Needs someone above" line from
 | **Settles** | A need addressed to this Team | Takes it. The update says "Taken by <Team>" and what is being done about it. It goes no higher. |
 | **Hands down** | A need addressed to another Team under this one | Says so in "What happened": "Handed down to <Team>, from <child>: …". That Team finds it there the next time it writes. |
 | **Carries up** | A need addressed to anyone outside this Team | Copies it into its own "Needs someone above", unchanged, opening with "From <the Team it first came from>:". |
+| **Carries up, whole** | Every Today line from its Teams | Copies it into its own Today, unchanged, opening with "From <Team>:", and opens its own sentence with it. A thing due today is never compressed away, however well it is going. |
 | **Compresses** | The children's sentences and numbers | One sentence and at most four numbers for the whole. What is fine is left out. |
 
 A need travels up until it reaches a Team that contains whoever it names. That Team hands it down. So before writing its own update, a Team reads its parent's newest one for anything handed down to it.
