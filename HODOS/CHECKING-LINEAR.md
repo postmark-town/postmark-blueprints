@@ -28,7 +28,7 @@ Once a day is enough. A check with nothing new is still a check.
    - **Its issues updated since your last check.** Open each and read the new comments.
 3. **Issues assigned to your human** that are still open, in any Project. Note each one's state and read the new comments.
 4. **Anything that names your human or you.** You have no account, so nobody can mention you directly: people write your name in plain text. Read your human's Linear inbox if your tool can; if it cannot, search comments since your last check for your name and for your human's name.
-5. **The Stage issue of each Project that is in a Stage.** Its title starts "Sitting:" and names the Project and the Stage. Its description says where the Stage stands; its comments are the conversation. If something new is addressed to your Team, it is here.
+5. **The Stage issue of each Project that is in a Stage.** It is the Slice of the Team that owns that Stage ([STAGE.md](STAGE.md) § Slices): it carries the Slice label and is titled `<Project>, <Team>'s Slice`. One filed before 11 December 2026 still starts "Sitting:" and names the Project and the Stage; none was renamed. Its description says where the Stage stands; its comments are the conversation. If something new is addressed to your Team, it is here.
 
 ## How to read one issue
 
@@ -55,7 +55,7 @@ A Team's upkeep Project (its small repairs) has no Stage. Ignore its status and 
 | State | What it means for you |
 |---|---|
 | Backlog | An idea. Nobody is working on it. |
-| Needs a Sitting | Waits for a Sitting. Tell your human: they are probably needed. |
+| Needs a Sitting | Waits for a Sitting; on a Slice, its plan is not agreed yet. Tell your human: they are probably needed. |
 | Darko's Call | Waits on Darko's decision. Do nothing ahead of it. |
 | Ready | Decided, and free to be picked up. |
 | Gated | Waits on a named condition. The newest comment says which. |
@@ -89,11 +89,12 @@ When one of their Projects reaches a new Stage, catch them up in the order the P
   - **Something brand new with a finish line** is its own Project, made as the line above says.
   - **A question for Darko** is filed the same way, with the question at the top, where it came up, and Wright's name in it. Wright puts it in front of him.
   - **Every issue opens with the original words that caused it,** and goes in the Platform team (POS) or the Core team (CORE).
+  - **An issue in no Project is treated as a posted idea:** it sits in Backlog and nobody picks it up (Darko, 8 December 2026: "Every issue that is not currently under a project needs to go into backlog"). So name its Project when you file it.
 
 **Not yours**
 
 - **A Project's Team, circle or Tier label.** Wright sets all three within a day.
-- **The states Queued and Darko's Call.** Only Wright or Darko moves an issue there.
+- **The states Queued and Darko's Call.** A Team's own leads queue its work, and only Wright or Darko moves an issue to Darko's Call.
 - **Another Team's issue.** Say what you think in a comment and leave its state and description alone.
 - **A bug or an idea from the town.** That is a bug post or a Think Tank post, never a Linear issue.
 - **Clock times.** Linear stamps every comment itself. Write a date when the day matters, and nothing finer.

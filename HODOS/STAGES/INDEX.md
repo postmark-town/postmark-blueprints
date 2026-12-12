@@ -37,7 +37,7 @@ Posted ──► Shaping ──► Implementing ──► Integrating ──► 
 
 - **What happens.** What does not exist yet gets built, on the Project's own branch in each repository it touches.
 - **Who does it.** Platform: Backend, World Engine, Frontend and Operations.
-- **How it ends.** Every Slice the Sitting put out is done. **[OPEN]** What "done" means here: merged to the Project's branch, merged to a train, or reviewed and green.
+- **How it ends.** Every Slice the Sitting put out is done: each of its builds is merged into the Project's branch (Darko, 10 December 2026: "Done on merge into project branch is fine yes").
 - **Its page.** [IMPLEMENTING.md](IMPLEMENTING.md): its Sitting, which puts out a Slice for each of Platform's Teams the Project touches, and its Doing, the builds, each an issue beneath its Team's Slice. How a build is briefed, reviewed and merged is written today only in the founding household's own shipping and craft pages, not here yet.
 
 ## Integrating (Coordination)

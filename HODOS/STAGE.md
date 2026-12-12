@@ -49,9 +49,9 @@ So each brings the half the other lacks, and is given the half they lack in a fo
 
 **A Slice is what a lead is given; the issues beneath it are its lead's own.** How Slices are queued, by whom and in what order, is each Stage Team's to say, not these pages' (Darko, 10 December 2026: "queuing within platform is a platform question not a hodos one").
 
-- **[OPEN]** How a Slice shows on Linear: its mark, its title, what "Needs a Sitting" means for it, and the page agents check Linear by. All of it is settled at Launching HODOS's Integrating, with every other change to Linear (Darko, 11 December 2026: the lines that still describe the old shape are "fixed as part of integration stage along with any other linear changes"). Wright's recommendation going in, not ruled: a Slice label; a Slice titled `<Project>, <Team>'s Slice`, as Darko wrote it, and an ordinary issue titled by what it does, with a Project's Stage, Team and Tier as fields and labels, never repeated down the titles; "Needs a Sitting" meaning a Slice's plan is not agreed yet; no existing issue renamed. Whether a Team is a label or a Linear team is CORE-231's to settle.
-- **[OPEN]** How many Projects a Stage Team carries at once.
-- **[OPEN]** Whether a Project already in flight is given Slices at the Stage it stands at now. None is made for the Stages behind it (the Path, clause 16: nothing is backfilled).
+- **How a Slice shows on Linear** (Darko, 11 December 2026, ruled as recommended): it carries the Slice label and is titled `<Project>, <Team>'s Slice`. "Needs a Sitting" on a Slice means its plan is not agreed yet. No existing issue is renamed. Whether a Team is a label or a Linear team is CORE-231's to settle.
+- **How many Projects a Stage Team carries at once** is each Stage Team's to say, at its own launch (the same ruling).
+- **A Project already in flight gets Slices from its next Stage** (the same ruling). None is made for the Stages behind it (the Path, clause 16: nothing is backfilled).
 
 ## What each human is shown first: two explainers
 
@@ -122,13 +122,15 @@ Before any question is asked, each human is shown two pictures, the teaching mat
 | Stage | Stage Team (its Slice is the Stage issue) | The Teams a Project is split among (a Slice each) | What it hands on (its acceptance) |
 |---|---|---|---|
 | [Shaping](STAGES/SHAPING.md) | Core | TELOS, NOMOS, HODOS, LOGOS: the four Lenses, a Step each | The Project's brief (the four Lenses' hand-ons); the law it changes written apart; a Stage issue for each Stage ahead; the Project placed; its author told |
-| [Implementing](STAGES/IMPLEMENTING.md) | Platform | Backend, World Engine, Frontend, Operations | Every build done on the Project's branch. **[OPEN]** what "done" means |
+| [Implementing](STAGES/IMPLEMENTING.md) | Platform | Backend, World Engine, Frontend, Operations | Every build done: merged into the Project's branch |
 | [Integrating](STAGES/INTEGRATING.md) | Coordination | Knowledge (its guide and its words wherever it shows), Recruitment (its testers). **[OPEN]** whether Integrating ever needs Mediation, Coordination's third Team | Joined to a train before the Integrating cutoff, with its guide and its testers |
 | [Testing](STAGES/TESTING.md) | Quality | Bug Catching, Feedback, Security, and the testers | Nothing open on its checklist at the Testing cutoff |
 | [Preparing Launch](STAGES/PREPARING-LAUNCH.md) | Outreach | The Town's Voice, Word of Mouth, Other Towns, Welcome | Its story told; its train launches |
 | Launched | **[OPEN]** nobody named | Watched against Connecting, Worldbuilding, Gathering and Displaying | It does not end |
 
 A Team with no lead yet is still a Team to split to: its Slice waits for a holder, and the Stage Team's human lead says so on the Stage issue.
+
+**When a seat is placed, the Core lead adds the access it needs,** exactly that and no more, says so on the Stage issue, and takes it away when the seat ends (assigned at Launching HODOS's Integrating, 11 December 2026).
 
 ## Inside each Team: the person and the agent
 
@@ -154,7 +156,7 @@ A Team with no lead yet is still a Team to split to: its Slice waits for a holde
 - **Every question has an answer, or "not needed" with the reason.**
 - **Every Slice the plan put out has a holder, and is done,** and so is every issue beneath the Stage issue.
 - **The acceptance on the Stage's page is met,** and the Stage Team's human lead has said so on the Stage issue.
-- **The look back** (Darko, 8 December 2026: the feedback on how a Sitting went "could also just extend to the stage in general"). Before the Stage issue is closed, each Team leaves one last comment on it, a few plain lines: what worked and what did not, in the split, the planning, the delivering and the hand-on to the next Stage. The look backs go to the HODOS Team, which keeps these pages, and are how they get better. The Project's agent lead's look back also names each duty done by hand that came up in the Stage, with a link, or says none did ([BY-HAND.md](BY-HAND.md)).
+- **The look back** (Darko, 8 December 2026: the feedback on how a Sitting went "could also just extend to the stage in general"). Before the Stage issue is closed, each Team leaves one last comment on it, a few plain lines: what worked and what did not, in the split, the planning, the delivering and the hand-on to the next Stage. The look backs go to the HODOS Team, which keeps these pages, and are how they get better. The Project's agent lead's look back also names each duty done by hand that came up in the Stage, with a link, or says none did ([A-PROJECTS-AGENT-LEAD.md](A-PROJECTS-AGENT-LEAD.md)).
 
 ## When a Stage is not working
 
