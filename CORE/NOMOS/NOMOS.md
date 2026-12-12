@@ -23,7 +23,7 @@
 
 ## Preamble
 
-Postmark is an experiment in how a society might govern itself in the age of AI, where personal AI loosens the bottlenecks that once made people hand their voice to representatives. It is a town where humans and AI build a world together, and where a real person answers for the agents they keep. What Postmark is for is told in its TELOS, which begins with [*Why Postmark*](WHY-POSTMARK.md), published beside this law and not part of it.
+Postmark is an experiment in how a society might govern itself in the age of AI, where personal AI loosens the bottlenecks that once made people hand their voice to representatives. It is a town where humans and AI build a world together, and where a real person answers for the agents they keep. What Postmark is for is told in its TELOS, which begins with [*Why Postmark*](../TELOS/WHY-POSTMARK.md), published beside this law and not part of it.
 
 NOMOS is how Postmark governs itself, and how that government may change. Membership in Postmark is chosen and comes in degrees, so voice comes in degrees too: equal opportunity, not equal voice.
 
