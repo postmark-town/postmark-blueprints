@@ -18,6 +18,8 @@ Start with [TEAM-LEAD.md](TEAM-LEAD.md): the update's shape, its rules, where it
 | Hosting, under Operations | [daily](HOSTING/DAILY.md) | [weekly](HOSTING/WEEKLY.md) |
 | MeepOps, under Operations | [daily](MEEPOPS/DAILY.md) | [weekly](MEEPOPS/WEEKLY.md) |
 
+An update says what is waiting; it does not carry how an act is done. A Team's standing acts are on its duties page. Drafted so far: [Bug Catching](BUG-CATCHING/DUTIES.md).
+
 **The parent Teams.** A parent writes from the updates of the Teams under it; how is in TEAM-LEAD.md, "A parent Team". Each parent's own page says only what is particular to it.
 
 | Parent Team | The Teams under it | Its page |
