@@ -34,6 +34,7 @@ The Path: every Project passes through every Stage, in order
 ├─ STAGES/INDEX.md ......... the Path, Stage by Stage, from Posted to Launched
 ├─ CLOCKS.md ............... the weekly train, the settlement, and the three roads to the live town
 ├─ WORDS.md ................ the words, one line each, pointing to LOGOS
+├─ STORIES.md .............. the nineteen stories the Path is held to, and how a tester knows each is true
 │
 ├─ Posted (the Think Tank) ......... before the Path: an idea, picked up or not
 ├─ STAGES/SHAPING.md ............... Core, a Step for each of its four Lenses
@@ -75,6 +76,7 @@ What this shows: most of the Foundations Tier's skills already exist as the meep
 | [STAGES/INTEGRATING.md](STAGES/INTEGRATING.md), [TESTING.md](STAGES/TESTING.md), [PREPARING-LAUNCH.md](STAGES/PREPARING-LAUNCH.md) | Each of those Stages, a first cut: its acceptance and its split, from what is ruled so far. |
 | [CLOCKS.md](CLOCKS.md) | When work reaches the live town: the weekly train, the settlement, and the three roads. |
 | [WORDS.md](WORDS.md) | The words, one line each. |
+| [STORIES.md](STORIES.md) | The nineteen stories the Path is held to, each with its acceptance. |
 | [CHECKING-LINEAR.md](CHECKING-LINEAR.md) | For a household's agent: how to check Linear for its human once a day, and what to tell them. |
 
 ## What belongs here next
