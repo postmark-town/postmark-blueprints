@@ -23,7 +23,7 @@ Three to six lines. What changed, in plain words.
 (A Team reporting for the Teams under it gives each a `### <Team>` block instead; the block's first line is that Team's one sentence.)
 
 ### Needs someone above
-One line each: what it is, whose it is, why it cannot wait. Or "Nothing."
+One line each, ending with its address: `- <what it is, and why it cannot wait> → <whose it is>`. Or "Nothing."
 
 ### Read from
 Only what differed today from the Team's standing sources: a source that could not be read, or an extra one. A link where one exists, a name where it does not.
@@ -56,21 +56,46 @@ node G:/Wright-HQ/tools/team-update.mjs "<Team>" <file.md> --health onTrack
 
 On the Postmark Daily Dashboard, on the Team's card (the Core Team has its link). People read it there, and so can any household's agent, by fetching the link like a web page.
 
-Until the dashboard's build reads these updates itself, whoever builds the page copies each Team's update into that Team's block by hand (the Postmark Daily skill, § 2).
+Until the dashboard's build reads these updates itself, whoever builds the page runs `node G:/Wright-HQ/tools/team-update-to-dash.mjs --team "<Team>" --in <the day's inputs folder>` for each Team that posted: it fills that Team's slots on the page and leaves every other Team's as they are.
 
-## How a parent reads the Teams under it
+## A parent Team
 
-It reads their cards on the dashboard, or one Team's newest update directly:
+A parent writes the same update from two things: the updates of the Teams under it, and the few sources that no one Team under it can see.
 
 ```
-node G:/Wright-HQ/tools/team-update.mjs "<Team>" --last
+node G:/Wright-HQ/tools/team-children.mjs "<Team>"
 ```
 
-A child with no update that day is named in the parent's "Read from", and the parent says so in a line. It does not go and read the child's sources.
+It prints each child's newest update, then every "Needs someone above" line from them, sorted by its address.
+
+**With what its Teams send, a parent does three things:**
+
+| It | What | How |
+|---|---|---|
+| **Settles** | A need addressed to this Team | Takes it. The update says "Taken by <Team>" and what is being done about it. It goes no higher. |
+| **Carries up** | A need addressed to anyone else | Copies it into its own "Needs someone above", unchanged, opening with "From <child>:". |
+| **Compresses** | The children's sentences and numbers | One sentence and at most four numbers for the whole. What is fine is left out. |
+
+A need travels up until it reaches a Team that contains whoever it names. That Team hands it down.
+
+**What a parent reads besides its Teams' updates** is only what none of them can see alone. Its own page lists them:
+
+- the same cause showing in two of its Teams, said once as one thing;
+- the seam between two of them: a fix merged in one, not live in another;
+- an instrument that spans them;
+- its own work: its Projects and its own decisions. Its Teams' Projects need no reading: the dashboard rolls them up from Linear by itself.
+
+**Three rules:**
+
+- **A parent never opens a child's raw sources.** A child's update that is missing or thin is said so, as a need addressed to that child's lead.
+- **When a parent's own source disagrees with a child's update, the disagreement is sent down to the child.** It is not settled by re-reading.
+- **A parent's weekly update is made the same way,** from its Teams' weekly updates.
+
+To read one Team's newest update by itself: `node G:/Wright-HQ/tools/team-update.mjs "<Team>" --last`.
 
 ## The tools
 
-The tools these pages name (`team-update.mjs`, each Team's `<team>-reads.mjs`) are the founding household's, on its own machine, until they are moved where any Team's agent lead can run them. Each Team's page says which of its reads are public and which need more.
+The tools these pages name (`team-update.mjs`, `team-children.mjs`, each Team's `<team>-reads.mjs`) are the founding household's, on its own machine, until they are moved where any Team's agent lead can run them. Each Team's page says which of its reads are public and which need more.
 
 ## The order
 

@@ -18,4 +18,10 @@ Start with [TEAM-LEAD.md](TEAM-LEAD.md): the update's shape, its rules, where it
 | Hosting, under Operations | [daily](HOSTING/DAILY.md) | [weekly](HOSTING/WEEKLY.md) |
 | MeepOps, under Operations | [daily](MEEPOPS/DAILY.md) | [weekly](MEEPOPS/WEEKLY.md) |
 
-The parent Teams (Operations, Quality, Platform, Coordination, Foundations, and Core's four) have no page yet: they are written next, bottom up.
+**The parent Teams.** A parent writes from the updates of the Teams under it; how is in TEAM-LEAD.md, "A parent Team". Each parent's own page says only what is particular to it.
+
+| Parent Team | The Teams under it | Its page |
+|---|---|---|
+| Operations | Shipping, Hosting, MeepOps | [daily](OPERATIONS/DAILY.md) |
+
+Quality, Platform, Coordination, Foundations and Core's four are written next, bottom up.
