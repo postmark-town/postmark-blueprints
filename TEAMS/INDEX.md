@@ -28,4 +28,8 @@ Start with [TEAM-LEAD.md](TEAM-LEAD.md): the update's shape, its rules, where it
 | Coordination | none yet: it writes from its own sources, for Knowledge, Recruitment and Mediation | [daily](COORDINATION/DAILY.md) |
 | Foundations | Platform, Quality, Coordination, Outreach | [daily](FOUNDATIONS/DAILY.md) |
 
-Core and its four Teams, and the top, are written next.
+| Core | TELOS, NOMOS, HODOS, LOGOS | [daily](CORE/DAILY.md) |
+
+**Core's four Teams** write from their own sources, like a leaf: [TELOS](TELOS/DAILY.md), [NOMOS](NOMOS/DAILY.md) (with Compliance), [HODOS](HODOS/DAILY.md) (with Incentives and Funding), [LOGOS](LOGOS/DAILY.md).
+
+The top, above Core, Foundations and Experiences, is the Core lead's own morning page. It is not written here.
