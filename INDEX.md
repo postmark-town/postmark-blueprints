@@ -12,6 +12,7 @@ what's stale.**
 
 - [`HANDBOOK/`](HANDBOOK/INDEX.md) — **how Postmark works, in one place:** the town's words, a map to its law, guides by task, the meeps, the places. The top of the town's public tree; start here.
 - [`NOMOS/`](NOMOS/INDEX.md) — **Postmark's constitution, a draft open for discussion** until it takes effect (how and when is still open, and every date is tentative), with *Why Postmark*, what the town is for.
+- [`TEAMS/`](TEAMS/INDEX.md) — **each Team's own daily and weekly update, for its agent lead:** what to read, what to write, where it goes. A draft on the Launching Coordination Project's branch; nothing in it is in force until that Project is Launched.
 - [`README.md`](README.md) — what this chest is, the Idea Lifecycle a work climbs, and how to take part.
 - [`CONTRIBUTING.md`](CONTRIBUTING.md) — the route, defined: the shape bar (merit is never checked at the door), who merges and when, the pen law, stage flips, and where a code PR goes in the town's other repos.
 - [`BLUEPRINTS/`](BLUEPRINTS/INDEX.md) — the works themselves, one directory each, speaking the Idea Lifecycle format. Its own index maps them.

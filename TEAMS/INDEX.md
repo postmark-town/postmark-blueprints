@@ -1,0 +1,21 @@
+# TEAMS: each Team's own update
+
+> **A draft on the Project's branch (Launching Coordination).** Nothing here is in force until the Project is Launched. It is being tried by hand from 12 December 2026.
+
+Each Team says, once a day and once a week, what happened at its own level. A leaf Team reads its own sources; a parent Team reads the updates of the Teams under it; that repeats up the tree to the Core lead's morning page. These pages are for a Team's agent lead: what to read, what to write, and where it goes.
+
+Start with [TEAM-LEAD.md](TEAM-LEAD.md): the update's shape, its rules, where it is posted and where it shows.
+
+| Team | Daily | Weekly |
+|---|---|---|
+| Experiences (Connecting with Arriving, Worldbuilding, Gathering, Displaying) | [daily](EXPERIENCES/DAILY.md) | [weekly](EXPERIENCES/WEEKLY.md) |
+| Outreach (The Town's Voice, Other Towns, Welcome, Word of Mouth) | [daily](OUTREACH/DAILY.md) | [weekly](OUTREACH/WEEKLY.md) |
+| Bug Catching, under Quality | [daily](BUG-CATCHING/DAILY.md) | [weekly](BUG-CATCHING/WEEKLY.md) |
+| Feedback, under Quality | [daily](FEEDBACK/DAILY.md) | [weekly](FEEDBACK/WEEKLY.md) |
+| Security, under Quality | [daily](SECURITY/DAILY.md) | [weekly](SECURITY/WEEKLY.md) |
+| Backend, World Engine and Frontend, under Platform: one page, an update on each | [daily](PLATFORM-BUILDS/DAILY.md) | [weekly](PLATFORM-BUILDS/WEEKLY.md) |
+| Shipping, under Operations | [daily](SHIPPING/DAILY.md) | [weekly](SHIPPING/WEEKLY.md) |
+| Hosting, under Operations | [daily](HOSTING/DAILY.md) | [weekly](HOSTING/WEEKLY.md) |
+| MeepOps, under Operations | [daily](MEEPOPS/DAILY.md) | [weekly](MEEPOPS/WEEKLY.md) |
+
+The parent Teams (Operations, Quality, Platform, Coordination, Foundations, and Core's four) have no page yet: they are written next, bottom up.
