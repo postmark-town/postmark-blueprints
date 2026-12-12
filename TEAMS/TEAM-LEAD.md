@@ -73,10 +73,13 @@ It prints each child's newest update, then every "Needs someone above" line from
 | It | What | How |
 |---|---|---|
 | **Settles** | A need addressed to this Team | Takes it. The update says "Taken by <Team>" and what is being done about it. It goes no higher. |
-| **Carries up** | A need addressed to anyone else | Copies it into its own "Needs someone above", unchanged, opening with "From <child>:". |
+| **Hands down** | A need addressed to another Team under this one | Says so in "What happened": "Handed down to <Team>, from <child>: …". That Team finds it there the next time it writes. |
+| **Carries up** | A need addressed to anyone outside this Team | Copies it into its own "Needs someone above", unchanged, opening with "From <the Team it first came from>:". |
 | **Compresses** | The children's sentences and numbers | One sentence and at most four numbers for the whole. What is fine is left out. |
 
-A need travels up until it reaches a Team that contains whoever it names. That Team hands it down.
+A need travels up until it reaches a Team that contains whoever it names. That Team hands it down. So before writing its own update, a Team reads its parent's newest one for anything handed down to it.
+
+An address names a Team's lead ("Platform's agent lead"), or a person ("the Core lead", "Wright", "Rei"). The first one named is where it goes; "the Core lead" and "Wright" travel to the top.
 
 **What a parent reads besides its Teams' updates** is only what none of them can see alone. Its own page lists them:
 

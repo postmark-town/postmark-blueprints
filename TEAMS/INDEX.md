@@ -23,5 +23,9 @@ Start with [TEAM-LEAD.md](TEAM-LEAD.md): the update's shape, its rules, where it
 | Parent Team | The Teams under it | Its page |
 |---|---|---|
 | Operations | Shipping, Hosting, MeepOps | [daily](OPERATIONS/DAILY.md) |
+| Quality | Bug Catching, Feedback, Security | [daily](QUALITY/DAILY.md) |
+| Platform | Backend, World Engine, Frontend, Operations | [daily](PLATFORM/DAILY.md) |
+| Coordination | none yet: it writes from its own sources, for Knowledge, Recruitment and Mediation | [daily](COORDINATION/DAILY.md) |
+| Foundations | Platform, Quality, Coordination, Outreach | [daily](FOUNDATIONS/DAILY.md) |
 
-Quality, Platform, Coordination, Foundations and Core's four are written next, bottom up.
+Core and its four Teams, and the top, are written next.
