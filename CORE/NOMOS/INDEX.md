@@ -4,5 +4,5 @@
 
 - [`NOMOS.md`](NOMOS.md) — the draft itself, with what takes effect and how hard each part is to change, at the top.
 - [`STARFORGE-NOMOS.md`](STARFORGE-NOMOS.md) — the founding household's own nomos (NOMOS Part IV): its promises to the town, as a draft beside NOMOS.
-- [`WHY-POSTMARK.md`](WHY-POSTMARK.md) — *TELOS: Why Postmark*, what Postmark is for, by Darko. Published beside NOMOS, not part of it.
+- [`../TELOS/WHY-POSTMARK.md`](../TELOS/WHY-POSTMARK.md) — *TELOS: Why Postmark*, what Postmark is for, by Darko. Published beside NOMOS, not part of it; it lives under TELOS.
 - **The discussion** — the repository's Discussions tab, one thread for each part of NOMOS.
