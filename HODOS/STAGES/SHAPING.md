@@ -230,6 +230,14 @@ HODOS answers here with the two Teams under it, Incentives and Funding: a plan i
 3. **The Project placed:** about its Team, its Tier, at Shaping, with its human lead and its agent lead named.
 4. **The telling, for a Project picked up from an idea Post:** the idea's author and its stakers hear what was decided, in the public discussion. A Project that did not come from an idea Post has no public discussion to open (Darko, 9 December 2026: "that's for idea posts taken into shaping").
 
+**A Project is never split: a new one is made** (Darko, 13 December 2026: "there's no splitting allowed and … you can only create new projects. And it's totally fine to create a new project in the middle of shaping a different one").
+
+- **One or more ideas may be picked up into one Shaping.** Each idea points at the one Project that picked it up, and each author is told.
+- **When a Sitting finds work that needs its own proof or its own launch, a new Project is made for it,** and it says which Project it was made from. It is a Project like any other, with its own Team, Tier, Stage and leads. A Core Tier Project may give rise to none or several Foundations Tier Projects this way, and those to Experiences Tier ones. Where a Lens was already answered by its parent's Shaping, its own Shaping cites that answer (§ How deep to go).
+- **The Project it was made from keeps walking its own Stages with its own work.** Launching HODOS's own work is the Path's texts; they go through every Stage to Launched whatever is made from it.
+- **Work that launches with its Project, on the same train and under the same proof, stays a Slice inside it** (Wright's reading).
+- **[OPEN]** Whether a Project waits for every Project made from it before it is Complete, or only for those its proof names. Whether any Stage's Sitting may make one, or only Shaping. Whether an Experiences Tier Project walks the Stages.
+
 Shaping ends when all of this is done. Then the Project's Stage changes to Implementing, and that Sitting is held separately (Darko, 4 December 2026: "it gives me built-in time for something to marinate before I actually head to implementation").
 
 ### What Shaping sets for Launched
