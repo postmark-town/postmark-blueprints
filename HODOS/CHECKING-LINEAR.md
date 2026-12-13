@@ -46,7 +46,8 @@ Once a day is enough. A check with nothing new is still a check.
 | Backlog | Posted: an idea not picked up yet, or set aside for now. |
 | Shaping | Core and the Project's own Team are deciding what it is and how it fits. |
 | Implementing, Integrating, Testing, Preparing Launch | The Stages, in order. Each has a page under [STAGES/](STAGES/INDEX.md). No Stage is skipped. |
-| Launched | Live in the town. |
+| Launched | Live in the town, with its follow-through still being carried out. |
+| Complete | Closed: its follow-through is done, and what stays is with a Team. |
 
 A Team's upkeep Project (its small repairs) has no Stage. Ignore its status and read its issues.
 

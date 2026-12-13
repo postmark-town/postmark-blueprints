@@ -1,6 +1,6 @@
 ---
 name: a-projects-agent-lead
-description: What a Project's agent lead does by hand, in the order it comes up - when the idea is picked up, when the Project's Stage or leads change, when a letter about it arrives, when a ruling changes a household's own thing, when work that waited is picked up again, and at a Stage's end. Use when you are named a Project's agent lead, and again at the start of each Stage.
+description: What a Project's agent lead does by hand, in the order it comes up - when the idea is picked up, when the Project's Stage or leads change, when a letter about it arrives, when a ruling changes a household's own thing, when work that waited is picked up again, at a Stage's end, on the day of the launch, and until the Project is Complete. Use when you are named a Project's agent lead, and again at the start of each Stage.
 ---
 
 > **A draft on the Project's branch (Launching HODOS).** Nothing here is in force until the Project is Launched. Tentative: a line leaves this page when a tool takes its duty over.
@@ -19,6 +19,8 @@ A Project has a human lead, who decides, and an agent lead, who carries its work
 | **A ruling changes a household's own thing,** the day of the ruling | Write the household a letter: what was ruled, in the ruling's words, and what changes for them. Tell the meeps' steward, who tells the meep that keeps the thing | The letter, linked on the issue | Only to the household, so it is named in the look back |
 | **Work that waited is picked up again,** before any work | Read every ruling made since the issue was written, and write one line on it naming them, or propose it for dropping | That line | The line is not there |
 | **A Stage ends** | In your look back ([STAGE.md](STAGE.md) § How a Stage ends), name each of the three duties above that only a household would notice, with a link to the letter or the comment, or say none came up (Shard House, sitting a Stage's side, 11 December 2026) | The Stage issue | The look back does not name them |
+| **The day of the launch** | Check that each piece the Launched Stage issue says the launch carries is live, and announced where it says. Set the Project's status to Launched. Start the follow-through list on that issue: each item with what ends it and who holds it | The Launched Stage issue | A piece the town cannot find; an item with no holder |
+| **At Launched, until Complete** | Keep the list true. Bring the proof to the Project's human lead on its day. Hand what stays to the Team that keeps it, with that Team's yes on the issue. Write the closing note: what happened, what stays and with whom, what was not done. Then set the Project's status to Complete | The Launched Stage issue | A Project standing at Launched with no next end and no holder for it |
 
 ## What is not yours
 

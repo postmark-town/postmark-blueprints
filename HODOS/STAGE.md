@@ -126,7 +126,7 @@ Before any question is asked, each human is shown two pictures, the teaching mat
 | [Integrating](STAGES/INTEGRATING.md) | Coordination | Knowledge (its guide and its words wherever it shows), Recruitment (its testers). **[OPEN]** whether Integrating ever needs Mediation, Coordination's third Team | Joined to a train before the Integrating cutoff, with its guide and its testers |
 | [Testing](STAGES/TESTING.md) | Quality | Bug Catching, Feedback, Security, and the testers | Nothing open on its checklist at the Testing cutoff |
 | [Preparing Launch](STAGES/PREPARING-LAUNCH.md) | Outreach | The Town's Voice, Word of Mouth, Other Towns, Welcome | Its story told; its train launches |
-| Launched | **[OPEN]** nobody named | Watched against Connecting, Worldbuilding, Gathering and Displaying | It does not end |
+| [Launched](STAGES/INDEX.md) | None: the Project Team holds it. **[OPEN]** who sits across from it | None. Its change lands in the Experiences (Connecting, Worldbuilding, Gathering, Displaying), which nobody governs | Every follow-through item complete, and what stays given to a Team that said yes. Then the Project is Complete |
 
 A Team with no lead yet is still a Team to split to: its Slice waits for a holder, and the Stage Team's human lead says so on the Stage issue.
 
