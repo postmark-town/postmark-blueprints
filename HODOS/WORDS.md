@@ -23,6 +23,7 @@ One line each. **LOGOS is the one home of what a thing is** ([LOGOS § The Path'
 - **The Path (HODOS).** How a piece of the town's work goes from an idea to Launched, and is then lived in.
 - **Stage.** One of the six places a Project passes through: Shaping, Implementing, Integrating, Testing, Preparing Launch, Launched. Every Project passes through every Stage.
 - **Complete.** The state a Project reaches when its Launched Stage is done: every follow-through item complete, and what stays given to a Team. A state after the Path, as Posted is one before it; not a Stage (Darko, 13 December 2026: "Complete is good").
+- **Post-Launch issue.** The one Linear issue that holds what is followed after a Project's launch until it is Complete, including whatever it has in the Experiences (Darko, 13 December 2026).
 - **Made from.** What a Project says of the Project whose Sitting made it. A Project is never split into several; a new one is made, and it points back (Darko, 13 December 2026).
 - **Step.** A part of a Stage. Every Stage has two by default, its Sitting and its Doing; a Stage Team may name others for its Stage when it is launched. Shaping names five: a Step for each Lens, then its Doing.
 - **Lens.** One of the four ways Core looks at a Project: TELOS, NOMOS, HODOS, LOGOS. The same four are Core's Teams; "Lens" names them when they are a way of looking, as in "the NOMOS Lens". None contains another. A new word, adopted on 8 December 2026 (Darko: "we can say lens").
