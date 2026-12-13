@@ -7,7 +7,7 @@ description: What every Team's agent lead does with its Team's daily and weekly 
 
 # A Team's update: its shape, and where it goes
 
-Each Team says, once a day and once a week, what happened at its own level. A leaf Team reads its own sources. A parent Team reads the updates of the Teams under it, plus its own sources, and writes its own. That repeats up the tree until it reaches the Core lead's morning page. Nobody above a Team re-reads that Team's raw sources (Darko, 2026-12-12).
+Each Team says, once a day and once a week, what happened at its own level. A leaf Team reads its own sources. A parent Team reads the whole of each Team directly under it, which is that Team's update and the instruments under it (what its read held that morning), plus its own sources, and writes its own. That repeats up the tree until it reaches the Core lead's morning page. So each level overlaps the one below it by one tier, and a compression is made from the detail it compresses, not from another compression (Darko, 2026-12-13). A parent reads one tier down and no further: it does not open the instruments of a Team two levels below it.
 
 A Team's own skill says what it reads. This page says what it writes and where.
 
@@ -64,13 +64,13 @@ Until the dashboard's build reads these updates itself, whoever builds the page 
 
 ## A parent Team
 
-A parent writes the same update from two things: the updates of the Teams under it, and the few sources that no one Team under it can see.
+A parent writes the same update from two things: the whole of each Team directly under it, and the few sources that no one Team under it can see.
 
 ```
 node G:/Wright-HQ/tools/team-children.mjs "<Team>"
 ```
 
-It prints each child's newest update, then every "Needs someone above" line from them, sorted by its address.
+It prints, for each Team directly under it, that Team's newest update whole and then its instruments (the detail its read held that morning, the same block that sits folded under its update on the dashboard). After them it prints every "Needs someone above" line, sorted by its address. The parent reads all of it before writing a word.
 
 **With what its Teams send, a parent does three things:**
 
@@ -86,7 +86,7 @@ A need travels up until it reaches a Team that contains whoever it names. That T
 
 An address names a Team's lead ("Platform's agent lead"), or a person ("the Core lead", "Wright", "Rei"). The first one named is where it goes; "the Core lead" and "Wright" travel to the top.
 
-**What a parent reads besides its Teams' updates** is only what none of them can see alone. Its own page lists them:
+**What a parent reads besides its Teams' updates and instruments** is only what none of them can see alone. Its own page lists them:
 
 - the same cause showing in two of its Teams, said once as one thing;
 - the seam between two of them: a fix merged in one, not live in another;
@@ -95,8 +95,8 @@ An address names a Team's lead ("Platform's agent lead"), or a person ("the Core
 
 **Three rules:**
 
-- **A parent never opens a child's raw sources.** A child's update that is missing or thin is said so, as a need addressed to that child's lead.
-- **When a parent's own source disagrees with a child's update, the disagreement is sent down to the child.** It is not settled by re-reading.
+- **A parent reads each child's instruments beside its update, and goes one tier down only.** The instruments are the child's own read, as the tool gathered it; the parent does not run the child's reads again, and does not open the instruments of a Team two levels down. A child's update that is missing, thin, or that leaves out something its own instruments show is said so, as a need addressed to that child's lead.
+- **When a parent's own source, or a child's instruments, disagree with that child's update, the disagreement is sent down to the child.** The parent says what it saw and where; it does not settle it by rewriting the child's account.
 - **A parent's weekly update is made the same way,** from its Teams' weekly updates.
 
 To read one Team's newest update by itself: `node G:/Wright-HQ/tools/team-update.mjs "<Team>" --last`.
