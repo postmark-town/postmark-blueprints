@@ -35,7 +35,7 @@ One sentence, then up to four numbers: new comments on the threads, days since a
 
 "What happened", three to five lines: what was said on the threads, in the speaker's own words where short, with their handle; a change to the text, quoted; each Project that moved; each hotfix, with what it fixed. What counts as a hotfix is NOMOS's to say, so each one is named here.
 
-## 3. What goes in "Needs someone above"
+## 3. What goes in "Escalated to Core"
 
 | What the reads show | Whose it is |
 |---|---|

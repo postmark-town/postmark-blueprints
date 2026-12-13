@@ -34,7 +34,7 @@ One sentence, then up to four numbers: comments by others, comments by the found
 
 "What happened", three to five lines: who took part and on what; what was filed, and whether it was placed; what changed in the handbook; a line each for Recruitment and Mediation, even if it is "nothing is read for it".
 
-## 3. What goes in "Needs someone above"
+## 3. What goes in "Escalated to Foundations"
 
 | What the reads show | Whose it is |
 |---|---|

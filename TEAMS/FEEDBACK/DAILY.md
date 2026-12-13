@@ -35,7 +35,7 @@ Then "What happened", three to six lines: what the testers found, in their own w
 
 A tester is named by their handle. A finding is told in plain words, never by its number alone.
 
-## 3. What goes in "Needs someone above"
+## 3. What goes in "Escalated to Quality"
 
 | What the reads show | Whose it is |
 |---|---|

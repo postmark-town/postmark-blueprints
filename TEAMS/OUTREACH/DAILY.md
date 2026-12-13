@@ -37,7 +37,7 @@ Then a block for each Team, its first line that Team's one sentence:
 - **Welcome:** each visitor at the quay, and whether they were answered.
 - **Word of Mouth:** nothing is read for it yet; say so in a line.
 
-## 3. What goes in "Needs someone above"
+## 3. What goes in "Escalated to Foundations"
 
 | What the reads show | Whose it is |
 |---|---|

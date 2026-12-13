@@ -31,7 +31,7 @@ One sentence, then up to four numbers. The usual four: commits on main not yet l
 
 Then "What happened", three to five lines: whether everything merged is live; whether the trains are level; what is aimed at a train and not yet in; the day's launch or cut, if there was one, and what it carried.
 
-## 3. What goes in "Needs someone above"
+## 3. What goes in "Escalated to Operations"
 
 | What the reads show | Whose it is |
 |---|---|

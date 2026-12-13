@@ -32,7 +32,7 @@ It is built from the week's daily updates. If a day has no update, say which day
 
 At most five questions for the weekly review, each with a recommended answer and one line of why. No questions is a good week.
 
-They go in "Needs someone above", each marked `For the weekly review`.
+They go in "Escalated to Operations", each marked `For the weekly review`.
 
 ## 4. Post it
 

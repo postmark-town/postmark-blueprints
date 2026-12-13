@@ -39,7 +39,7 @@ Then "What happened", three to six lines:
 
 A bug is named by its reporter's handle and a few words of its title, never by a number alone.
 
-## 3. What goes in "Needs someone above"
+## 3. What goes in "Escalated to Quality"
 
 | What the reads show | Whose it is |
 |---|---|

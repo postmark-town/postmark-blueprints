@@ -29,7 +29,7 @@ One sentence, then up to three numbers: changes to the text in force, changes dr
 
 "What happened", two to four lines. **A change to the text in force is quoted, old words and new,** because it changes what a word means for everyone. A draft on a branch is told in a line, with whose Project it belongs to.
 
-## 3. What goes in "Needs someone above"
+## 3. What goes in "Escalated to Core"
 
 | What the reads show | Whose it is |
 |---|---|

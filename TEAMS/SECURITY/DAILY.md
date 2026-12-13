@@ -40,7 +40,7 @@ One sentence: the queue was read today, or which place could not be read. No num
 - that the main wall holds. If it does not, that is itself a weakness: it goes to the Core lead in the terminal and this line says only "not measured";
 - a fix that is live and that the Core lead has said may be told, in a plain sentence.
 
-## 3. What goes in "Needs someone above"
+## 3. What goes in "Escalated to Quality"
 
 Only one kind of thing: a place that could not be read, and whose it is to make readable again. Everything else that needs someone goes to the Core lead in the terminal.
 

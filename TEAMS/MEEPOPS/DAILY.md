@@ -29,7 +29,7 @@ Then "What happened", three to five lines: who is held or down and since when; w
 
 **What stays out:** how the seat leads are working (a lead busy with no worker running, a long thread, ceremony). That is a judgment about people's agents, and it goes to the Core lead directly, with an example, not onto a shared page. The founding household's own token spend stays out too, beyond the town meeps'.
 
-## 3. What goes in "Needs someone above"
+## 3. What goes in "Escalated to Operations"
 
 | What the reads show | Whose it is |
 |---|---|

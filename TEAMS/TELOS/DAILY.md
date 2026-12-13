@@ -34,7 +34,7 @@ One sentence, then up to four numbers: the Stage of Launching TELOS, new Project
 
 **What does not go here:** a count of questions with nothing said about them, a list of Linear issues, the week's priorities repeated, or a read of the day that is only a summary of what the writer has been doing.
 
-## 3. What goes in "Needs someone above"
+## 3. What goes in "Escalated to Core"
 
 | What the reads show | Whose it is |
 |---|---|

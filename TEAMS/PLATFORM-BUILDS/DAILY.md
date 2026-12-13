@@ -40,7 +40,7 @@ The usual numbers: Queued plus Building of three slots; In Review; merged since 
 
 A security matter, or an issue held back from the shared page, is never named: say "one waits for the Core lead's look" and no more.
 
-## 3. What goes in "Needs someone above"
+## 3. What goes in "Escalated to Platform"
 
 | What the reads show | Whose it is |
 |---|---|

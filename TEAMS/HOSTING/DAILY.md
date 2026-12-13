@@ -37,7 +37,7 @@ Then "What happened", three to five lines: the town's health; each alarm and its
 
 Nothing here names a weakness that is not yet closed (an expired certificate, an open port): that goes to the Core lead in the terminal, and the line says "not measured".
 
-## 3. What goes in "Needs someone above"
+## 3. What goes in "Escalated to Operations"
 
 | What the reads show | Whose it is |
 |---|---|

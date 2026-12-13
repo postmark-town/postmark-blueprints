@@ -37,7 +37,7 @@ One sentence, then up to four numbers: live Projects on the Path, issues with a 
 
 Then a block for Incentives and one for Funding, each opening with its one sentence. Funding names each pot and what is staked on it, and says whether that moved since yesterday.
 
-## 3. What goes in "Needs someone above"
+## 3. What goes in "Escalated to Core"
 
 | What the reads show | Whose it is |
 |---|---|

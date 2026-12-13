@@ -34,7 +34,7 @@ Each is built from that Team's daily updates, not from the raw sources again. If
 
 At most five questions for the weekly review, each with a recommended answer and one line of why. A question about one Project goes on that Project's Stage issue instead. No questions is a good week.
 
-They go in "Needs someone above", each marked `For the weekly review`.
+They go in "Escalated to Platform", each marked `For the weekly review`.
 
 ## 4. Post each
 

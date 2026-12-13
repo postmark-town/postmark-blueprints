@@ -32,7 +32,7 @@ It is built from the week's daily updates, not from the raw sources again. If a 
 
 At most five questions for the weekly review, each with a recommended answer and one line of why. A question about one bug goes on that bug's issue instead, never here. No questions is a good week.
 
-They go in "Needs someone above", each marked `For the weekly review`.
+They go in "Escalated to Quality", each marked `For the weekly review`.
 
 ## 4. Post it
 

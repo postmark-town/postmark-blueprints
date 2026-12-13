@@ -25,14 +25,14 @@ One line for each thing due to happen in this Team today, ending with whose go i
 Three to six lines. What changed, in plain words.
 (A Team reporting for the Teams under it gives each a `### <Team>` block instead; the block's first line is that Team's one sentence.)
 
-### Needs someone above
+### Escalated to <the Team directly above>
 One line each, ending with its address: `- <what it is, and why it cannot wait> → <whose it is>`. Or "Nothing."
 
 ### Read from
 Only what differed today from the Team's standing sources: a source that could not be read, or an extra one. A link where one exists, a name where it does not.
 ```
 
-- **Health** goes with the update: `onTrack` when nothing needs someone above, `atRisk` when something does, `offTrack` when something is broken now.
+- **Health** goes with the update: `onTrack` when nothing is escalated, `atRisk` when something is, `offTrack` when something is broken now.
 - **A weekly update has the same shape,** and its first words are `Week NN:`.
 - **The Team's Projects are not restated.** The dashboard reads each Project's Stage and what moved from Linear by itself. Add a line only where a move needs explaining.
 
@@ -70,7 +70,7 @@ A parent writes the same update from two things: the whole of each Team directly
 node G:/Wright-HQ/tools/team-children.mjs "<Team>"
 ```
 
-It prints, for each Team directly under it, that Team's newest update whole and then its instruments (the detail its read held that morning, the same block that sits folded under its update on the dashboard). After them it prints every "Needs someone above" line, sorted by its address. The parent reads all of it before writing a word.
+It prints, for each Team directly under it, that Team's newest update whole and then its instruments (the detail its read held that morning, the same block that sits folded under its update on the dashboard). After them it prints every escalated line, sorted by its address. The parent reads all of it before writing a word.
 
 **With what its Teams send, a parent does three things:**
 
@@ -78,7 +78,7 @@ It prints, for each Team directly under it, that Team's newest update whole and 
 |---|---|---|
 | **Settles** | A need addressed to this Team | Takes it. The update says "Taken by <Team>" and what is being done about it. It goes no higher. |
 | **Hands down** | A need addressed to another Team under this one | Says so in "What happened": "Handed down to <Team>, from <child>: …". That Team finds it there the next time it writes. |
-| **Carries up** | A need addressed to anyone outside this Team | Copies it into its own "Needs someone above", unchanged, opening with "From <the Team it first came from>:". |
+| **Carries up** | A need addressed to anyone outside this Team | Copies it into its own "Escalated to …" section, unchanged, opening with "From <the Team it first came from>:". |
 | **Carries up, whole** | Every Today line from its Teams | Copies it into its own Today, unchanged, opening with "From <Team>:", and opens its own sentence with it. A thing due today is never compressed away, however well it is going. |
 | **Compresses** | The children's sentences and numbers | One sentence and at most four numbers for the whole. What is fine is left out. |
 

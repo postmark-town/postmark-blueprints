@@ -30,7 +30,7 @@ It is built from the week's daily updates, not from the box again. If a day has 
 
 At most five questions for the weekly review, each with a recommended answer and one line of why. A question that would name an open weakness is never asked here: it goes to the Core lead in the terminal.
 
-They go in "Needs someone above", each marked `For the weekly review`.
+They go in "Escalated to Operations", each marked `For the weekly review`.
 
 ## 4. Post it
 

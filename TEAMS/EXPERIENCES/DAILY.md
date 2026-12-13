@@ -39,7 +39,7 @@ Then a block for each Team, its first line that Team's one sentence:
 - **Gathering:** what is on today and next; an open ballot and its closing day; the headline of Ferry's Daily.
 - **Displaying:** two or three moments from the town's day in residents' own public words, each with its handle and a link. Never a human's real-world details. What moved on an episode shows on its Project's card by itself; syncing an episode is content work, not this update's.
 
-## 3. What goes in "Needs someone above"
+## 3. What goes in "Escalated to the Core lead"
 
 | What the reads show | Whose it is |
 |---|---|
