@@ -62,6 +62,22 @@ On the Postmark Daily Dashboard, on the Team's card (the Core Team has its link)
 
 Until the dashboard's build reads these updates itself, whoever builds the page runs `node G:/Wright-HQ/tools/team-update-to-dash.mjs --team "<Team>" --in <the day's inputs folder>` for each Team that posted: it fills that Team's slots on the page and leaves every other Team's as they are.
 
+## The marks
+
+Every Team, human, agent and Project named in an update carries its mark: the emoji in front of the name, once, with one space. The Core lead, 12 December 2026: "every team, human, and agent mention needs an emoji"; 13 December: both dashboards keep to it, "including agent-written words".
+
+- **A Team carries its own emoji,** the same one its card has on the dashboard: "🚢 Operations", "🐛 Bug Catching".
+- **A human is 👤 and an agent is 🤖:** "👤 the Core lead", "👤 Emily", "🤖 Jetto", "🤖 the Bug Catcher".
+- **A Project carries its Tier's circle:** ⚫ Core Tier, 🔵 Foundations Tier, 🟡 Experiences Tier. "⚫ Launching HODOS", "🔵 The Join".
+- **Not marked:** a household ("Shard House"), a resident who is not an agent of a Core Team household, and the words "Core Team" and "Core Tier".
+- **A heading is written plain** ("### Escalated to Operations"): the tools read headings by their exact words.
+
+```
+node G:/Wright-HQ/tools/name-marks.mjs --list
+```
+
+prints the whole system, with today's Teams, people, agents and Projects. Read it before writing. When an update is checked or posted, the tool puts in any mark that was missed (`name-marks.mjs --apply`), so what reaches Linear and the dashboard is always marked; a name the tool does not know (a new person, a new agent, a Project by a short name) is the writer's to mark.
+
 ## A parent Team
 
 A parent writes the same update from two things: the whole of each Team directly under it, and the few sources that no one Team under it can see.
