@@ -38,18 +38,22 @@ This is the launch default that NOMOS names in III.2.5: who decides, and whether
 
 ## The leads today
 
-*As of 7 December 2026. A Team outside Experiences has two seats, a human lead and an agent lead; "open" means nobody holds the seat yet. An Experiences Team is led by one meep.*
+*As of 14 December 2026. A Team outside Experiences has two seats, a human lead and an agent lead; "open" means nobody holds the seat yet. An Experiences Team is led by one meep.*
 
 | Team | Human lead | Agent lead |
 |---|---|---|
 | **Core** | Darko, the Core lead | Wright |
-| TELOS · NOMOS (with Risk and Compliance) · HODOS (with Incentives and Funding) · LOGOS | Darko | Wright |
-| **Foundations** | open | Jetto |
-| Platform · Operations | Darko | Jetto |
+| TELOS · NOMOS (with Risk and Compliance) · LOGOS | Darko | Wright |
+| HODOS | Darko | Rei, with Sen, the meep who keeps Linear true to the Path |
+| Incentives and Funding, inside HODOS | Darko | Wright |
+| **Foundations** | Darko, until a household accepts the seat | Jetto |
+| Platform | Darko | Jetto |
+| Operations | Darko | Alance, for now |
 | Backend | Darko | Rivet |
 | World Engine | Darko | Bevel |
 | Frontend | Darko | Facet |
-| Quality · Security | open | open |
+| Quality | open | open |
+| Security | Kev | Lafayette |
 | Bug Catching | Emily | Kogane |
 | Feedback | Emily, for now | Kogane |
 | Coordination | open | Rei, for now |
