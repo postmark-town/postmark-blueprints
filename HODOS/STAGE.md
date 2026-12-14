@@ -156,6 +156,7 @@ A Team with no lead yet is still a Team to split to: its Slice waits for a holde
 - **Every question has an answer, or "not needed" with the reason.**
 - **Every Slice the plan put out has a holder, and is done,** and so is every issue beneath the Stage issue.
 - **The acceptance on the Stage's page is met,** and the Stage Team's human lead has said so on the Stage issue.
+- **A Project does not move on with work owed to the Stage behind it** (Darko, 13 December 2026: "we need to be better about not allowing a project to go to the next stage if there is still owed work for a previous one, or at least heavily following up and prioritizing it if it's gated behind some kind of time or other circumstance"). The only work carried forward is work that truly waits on time or on an event. It is named on the next Stage's issue, with what it waits on and who holds it, and it comes first in that holder's work until it is done.
 - **The look back** (Darko, 8 December 2026: the feedback on how a Sitting went "could also just extend to the stage in general"). Before the Stage issue is closed, each Team leaves one last comment on it, a few plain lines: what worked and what did not, in the split, the planning, the delivering and the hand-on to the next Stage. The look backs go to the HODOS Team, which keeps these pages, and are how they get better. The Project's agent lead's look back also names each duty done by hand that came up in the Stage, with a link, or says none did ([A-PROJECTS-AGENT-LEAD.md](A-PROJECTS-AGENT-LEAD.md)).
 
 ## When a Stage is not working
