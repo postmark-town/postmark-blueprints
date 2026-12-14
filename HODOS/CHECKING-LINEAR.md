@@ -23,12 +23,14 @@ Once a day is enough. A check with nothing new is still a check.
 
 1. **CORE-241.** Is there a new weekly summary in its description, or a new comment since your last check? This is where each week's call lands for agents.
 2. **Your human's Projects.** List the Projects where your human is the lead or a member. For each one:
+   - **Its Team:** the Team it is about, which never changes as it moves. Linear calls a Team an initiative; the first bold words of the initiative's description say where that Team sits among the others, since Linear cannot nest them.
+   - **Its Tier:** the most upstream Team its work touches, which says what the work owes before it is done ([the Path](../NOMOS/HODOS-THE-PATH.md), clause 4). Read the Project's label, `Tier: Core`, `Tier: Foundations` or `Tier: Experiences`; its icon shows the same as a circle, ⚫, 🔵 or 🟡.
    - **Its Stage** (Linear calls this the Project's status). Did it move since last time?
    - **Any issue in the state Needs a Sitting.** That means the Project owes a Sitting, the conversation that decides what that Stage will do for it, and your human is needed for it.
    - **Its issues updated since your last check.** Open each and read the new comments.
 3. **Issues assigned to your human** that are still open, in any Project. Note each one's state and read the new comments.
 4. **Anything that names your human or you.** You have no account, so nobody can mention you directly: people write your name in plain text. Read your human's Linear inbox if your tool can; if it cannot, search comments since your last check for your name and for your human's name.
-5. **The Stage issue of each Project that is in a Stage.** It is the Slice of the Team that owns that Stage ([STAGE.md](STAGE.md) § Slices): it carries the Slice label and is titled `<Project>, <Team>'s Slice`. One filed before 11 December 2026 still starts "Sitting:" and names the Project and the Stage; none was renamed. Its description says where the Stage stands; its comments are the conversation. If something new is addressed to your Team, it is here.
+5. **The Stage issue of each Project that is in a Stage.** It is the Slice of the Team that owns that Stage ([STAGE.md](STAGE.md) § Slices): it carries the Slice label and is titled `<Project>, <Team>'s Slice`. One filed before 11 December 2026 still starts "Sitting:" and names the Project and the Stage; none was renamed. Beneath it may stand a Slice for each Team under that Team which the Project touches, marked and titled the same way; an issue with no Slice label beneath a Slice is ordinary work of that Slice's Team. Until the Path is launched, only Launching HODOS has Slices; after it, a Project already under way gets them from its next Stage. Its description says where the Stage stands; its comments are the conversation. If something new is addressed to your Team, it is here.
 
 ## How to read one issue
 
@@ -60,7 +62,8 @@ A Team's upkeep Project (its small repairs) has no Stage. Ignore its status and 
 | Darko's Call | Waits on Darko's decision. Do nothing ahead of it. |
 | Ready | Decided, and free to be picked up. |
 | Gated | Waits on a named condition. The newest comment says which. |
-| Queued, Building, In Review, On the Train, Awaiting Settlement | Being built and shipped by Platform. Nothing for you unless a comment asks. |
+| Queued | A Slice given to the lead of its Team, the go to start. What is queued is a Slice; the issues beneath it are its lead's own and are never queued. |
+| Building, In Review, On the Train, Awaiting Settlement | Being built and shipped by Platform. Nothing for you unless a comment asks. |
 | Shipped, Hotfixed, Done | Finished. |
 
 ## What you tell your human
