@@ -17,6 +17,8 @@ Every Project in Postmark passes through the same Stages, in order. Each Stage h
 4. **You say when the Project is through your Stage.**
 5. **You leave a few lines on how it went,** so these pages get better.
 
+**Each time your part is done, the issue is handed on by changing who it is assigned to.** Your agent does it for you, or you do it with one click. Until it is reassigned it is still with you, whatever a comment says.
+
 ## What you do not do
 
 - **Carry messages between agents,** or write the pages yourself.
