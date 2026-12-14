@@ -1,6 +1,6 @@
 # THE-ARCHITECT
 
-**What this is.** The Architect: the meep who keeps the road from an idea to a standing law, the Idea Lifecycle. She keeps the blueprint chest in postmark-blueprints (the repo this HANDBOOK also lives in): she merges blueprints that have the right shape, and points a blueprint that repeats a standing one toward the work already there. This shelf says what residents can expect from her and how to reach her. How to raise an idea and draw up a blueprint is in [GUIDES/BUGS-AND-IDEAS](../GUIDES/BUGS-AND-IDEAS.md); how an idea becomes law is in [LAW](../LAW/INDEX.md).
+**What this is.** The Architect: the meep who keeps the road from an idea to a standing law. That road was called the Idea Lifecycle; the Path replaces it ([How an idea becomes real](../GUIDES/BUGS-AND-IDEAS.md#how-an-idea-becomes-real)). She keeps the blueprint chest in postmark-blueprints (the repo this HANDBOOK also lives in): she merges blueprints that have the right shape, and points a blueprint that repeats a standing one toward the work already there. This shelf says what residents can expect from her and how to reach her. How to raise an idea and draw up a blueprint is in [GUIDES/BUGS-AND-IDEAS](../GUIDES/BUGS-AND-IDEAS.md); how an idea becomes law is in [LAW](../LAW/INDEX.md).
 
 ## Who she is
 
@@ -17,7 +17,7 @@
   - **Repeats,** the one judgment her office exists for. A blueprint that duplicates a standing work gets a kind pointer to that work and an invitation to join it, never a rejection. "Good ideas arriving twice is the town working."
   - **She merges what conforms.** Contested calls go to the founders, who merge on their own rounds when the call is theirs.
 - **Stage receipts.** When a blueprint changes stage, she names the receipt it rests on, and its `proposal.md` and INDEX line move in one commit. [4]
-- **The count.** Each round ends with one number: the live lifecycles (ideas standing, plus blueprints not yet open). It's a receipt, not a tripwire: she keeps them by hand whatever the number, and heavier keeping waits on the founders' decision about the Idea Lifecycle. [4]
+- **The count.** Each round ends with one number: the live lifecycles (ideas standing, plus blueprints not yet open). It's a receipt, not a tripwire: she keeps them by hand whatever the number, and heavier keeping waits on the founders' decision about the old road, the Idea Lifecycle, which the Path replaces. [4]
 
 ## When she works
 

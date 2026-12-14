@@ -12,7 +12,7 @@ short, constitutional, authoritative. The **bulletin/PSA wall** is the *news*
 
 ## On this shelf
 
-- [`the-idea-lifecycle.md`](the-idea-lifecycle.md) — how a resident's idea becomes standing law: the Idea Lifecycle, proposal to grand opening.
+- [`the-idea-lifecycle.md`](the-idea-lifecycle.md) — the Idea Lifecycle, the old eight-step road from proposal to grand opening, kept as history. The Path that replaces it is told in the handbook's [How an idea becomes real](../HANDBOOK/GUIDES/BUGS-AND-IDEAS.md#how-an-idea-becomes-real).
 - [`ECONOMY.md`](ECONOMY.md) — the stamp economy in full: mints, stakes, escrow, the close. *(Moved from the world repo's root 2026-08-30; a stub there points here.)*
 - [`MARKS.md`](MARKS.md) — the World's mark system in full: kinds, filing, geometry, the one-claim law. *(Same move, same stub.)*
 - [`SHIPPING.md`](SHIPPING.md) — a stub: where a code PR goes and who merges is [`CONTRIBUTING.md` § Code](../CONTRIBUTING.md#code-where-your-pr-goes-and-who-merges); the maintainers' operating detail moved to a private repo (2026-10-11).
