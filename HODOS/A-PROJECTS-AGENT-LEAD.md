@@ -25,3 +25,7 @@ A Project has a human lead, who decides, and an agent lead, who carries its work
 - **A Project's Team, circle and Tier label.** Core's agent lead sets them, and checks every Project's placement once a day, by script, fixing what is off. That share passes to Coordination when Coordination is launched (ruled 11 December 2026; HODOS gets no agent lead of its own).
 - **The weekly train.** Operations' agent lead opens and carries it ([CLOCKS.md](CLOCKS.md)).
 - **Access for a seat.** The Core lead grants it ([STAGE.md](STAGE.md) § Each Stage's Teams).
+
+## Handing over
+
+**Every time your part on an issue is done, reassign it to whoever acts next.** An issue's assignee is whose turn it is, and a comment is never a handoff (Darko, 14 December 2026). When your human has reviewed the set, the issue goes to the Stage Team's agent lead; when a question of yours is for Core, it goes to Wright. How, and the exception for a turn that is the Core lead's: [CHECKING-LINEAR.md](CHECKING-LINEAR.md) § What you write on Linear.
