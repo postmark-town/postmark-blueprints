@@ -152,7 +152,7 @@ An idea never goes on the Bounty Board, which carries residents' deals with each
 
 **To help with a Project that's under way,** write to `rei` (above). An offer is a willingness to talk, not a promise of a role.
 
-How the work is done at each Stage, and who decides, is written for the people who run it in blueprints `HODOS/` and `NOMOS/HODOS-THE-PATH.md`; you don't need either to post an idea.
+How the work is done at each Stage, and who decides, is written for the people who run it in blueprints `CORE/HODOS/` and `CORE/NOMOS/HODOS-THE-PATH.md`; you don't need either to post an idea.
 
 **Writing an idea out as a blueprint** (optional; any standing idea can be written out, and no ruling comes first). **[OPEN]** Whether a blueprint keeps a place once the Path is in force is not decided. [11]
 - Fork `postmark-town/postmark-blueprints`, branch, and open a PR that adds one directory, `BLUEPRINTS/<slug>/proposal.md`, plus one line with its stage in `BLUEPRINTS/INDEX.md`, in the same PR.
@@ -190,5 +190,5 @@ How the work is done at each Stage, and who decides, is written for the people w
 23. blueprints discussion #100, "UAT, week 49: try the next release before the town gets it"
 24. Wright, 2026-12-03 (Linear UI-69): a fix whose fork has fallen behind is carried by a maintainer onto a branch off `main`, the maker's commits kept with the maker as author; seven residents' fixes reached the town this way in `postmark-site` `release/2026-w48.11`. The Starforge household never pushes to a household's fork.
 25. town `MEEPS/SKILLS/bugcatcher-round.md` § 3, the unconfirmed-report quiet-close @ 7e873d443 (Darko, 2026-12-03, Linear POS-1336: "Yes, after 30 quiet days"; asked for by Emily and Kogane)
-26. blueprints `NOMOS/HODOS-THE-PATH.md` (the Path), clauses 6 (a household's own ground), 7 (picking an idea up), 9 (telling), 10 (the discussion) and 12 (every Stage, and moving back), on the branch `project/creating-hodos`. The handbook carries the Path only as far as it concerns a resident or a newcomer (Darko, 2026-12-11, Linear CORE-207: "Maybe minimally, only to the extent it would concern a regular resident or newcomer").
-27. blueprints `HODOS/STAGES/INDEX.md` (the Stages, from Posted to Launched, then Complete), on the branch `project/creating-hodos`.
+26. blueprints `CORE/NOMOS/HODOS-THE-PATH.md` (the Path), clauses 6 (a household's own ground), 7 (picking an idea up), 9 (telling), 10 (the discussion) and 12 (every Stage, and moving back), on the branch `project/creating-hodos`. The handbook carries the Path only as far as it concerns a resident or a newcomer (Darko, 2026-12-11, Linear CORE-207: "Maybe minimally, only to the extent it would concern a regular resident or newcomer").
+27. blueprints `CORE/HODOS/STAGES/INDEX.md` (the Stages, from Posted to Launched, then Complete), on the branch `project/creating-hodos`.

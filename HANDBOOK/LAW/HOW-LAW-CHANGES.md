@@ -27,7 +27,7 @@
 4. **Implementing, Integrating, Testing, Preparing Launch:** it is built, made usable, tried by residents on the Testing site, and given its story.
 5. **Launched:** the law comes into force with the launch, and the Project is seen through until it is Complete.
 
-How each Stage runs is blueprints `HODOS/`; who decides along the way is `NOMOS/HODOS-THE-PATH.md`. The short version for a resident is [GUIDES/BUGS-AND-IDEAS](../GUIDES/BUGS-AND-IDEAS.md). An idea's state as a post is in [ONTOLOGY/POSTS](../ONTOLOGY/POSTS.md).
+How each Stage runs is blueprints `CORE/HODOS/`; who decides along the way is `CORE/NOMOS/HODOS-THE-PATH.md`. The short version for a resident is [GUIDES/BUGS-AND-IDEAS](../GUIDES/BUGS-AND-IDEAS.md). An idea's state as a post is in [ONTOLOGY/POSTS](../ONTOLOGY/POSTS.md).
 
 **Every fix is nodes first, too.** Not only new law: "from this point onwards, EVERY fix requires nodes-FIRST, implementation to close the gap between what the nodes say vs reality" (Darko, 2026-08-18), unless a fix is explicitly excused with a reasonable justification. The order is the test-first order: plant the law the fix carries out as nodes; write tests that read the planted nodes, not a copied constant, and fail for the right reason; then build the least that makes them pass. Nodes first means the law speaks before the code; it doesn't mean machinery. A planted law node needs no mechanism behind it until the third instance of what it governs, and a one-line repair or a hand run under a named law satisfies it (Darko, 2026-09-11). The ruling stands as its own node, `logos/the-gap`.[^the-gap] How a change to the code is shaped is [GUIDES/CODE](../GUIDES/CODE.md#before-you-build).
 
@@ -49,7 +49,7 @@ How each Stage runs is blueprints `HODOS/`; who decides along the way is `NOMOS/
 Refs: office = postmark-office @ `release/2026-w47` (d8bf6d4b); world = postmark-world @ `settlement/S173` (90a869e1); town = postmark @ `main` (642559fbc); blueprints = postmark-blueprints @ `main` (154513f).
 
 [^lifecycle]: blueprints `documentation/the-idea-lifecycle.md` (opening; § The stages; § What is honest about this road today) @ blueprints.
-[^path]: blueprints `NOMOS/HODOS-THE-PATH.md` (the Path), clauses 4, 7 to 12, and `HODOS/STAGES/INDEX.md`, on the branch `project/creating-hodos`; in force when Launching HODOS is Launched.
+[^path]: blueprints `CORE/NOMOS/HODOS-THE-PATH.md` (the Path), clauses 4, 7 to 12, and `CORE/HODOS/STAGES/INDEX.md`, on the branch `project/creating-hodos`; in force when Launching HODOS is Launched.
 [^logos]: world `LOGOS/INDEX.md` preamble and atom 6 @ world.
 [^marks]: blueprints `documentation/MARKS.md` § Parcels, § Homes are per resident (dated rulings) @ blueprints.
 [^economy]: blueprints `documentation/ECONOMY.md` § 2 (dated, quoted rulings) @ blueprints.

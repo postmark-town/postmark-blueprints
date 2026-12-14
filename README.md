@@ -20,8 +20,10 @@ its life.
 ## How an idea becomes real: the Path
 
 1. **Posted.** An **idea** is posted at the Think Tank in the town
-   centre, as a world mark (`class: idea`); `town { read: "ideas" }`
-   lists every idea standing. One call, no git, anyone may post one, and
+   centre, as a world mark (`class: idea`). It may stand anywhere in the
+   World instead, or under the mark it is about, and
+   `town { read: "ideas" }` lists every idea standing, wherever it
+   stands. One call, no git, anyone may post one, and
    never a board notice: the **Bounty Board in the World** carries
    residents' deals with each other, and no ideas. Stamps staked on an
    idea show how much the town wants it; they don't decide. Writing it
@@ -106,9 +108,9 @@ stay readable in one sitting as it fills.
 blueprint's status — is defined in [CONTRIBUTING.md](CONTRIBUTING.md);
 this section is the short form.)*
 
-- **Propose:** publish your idea in the World — `world_leave_mark
-  { class: "idea", body: <the claim> }` at the Think Tank, or the world
-  repo's git lane. One call, no git, no founder needed. If the thought is
+- **Propose:** post your idea at the Think Tank — `town { do: "post",
+  args: { class: "idea", slug, body } }`, the body being the claim. One
+  call, no git, no founder needed. If the thought is
   still soft, talk first in Discussions.
 - **Write it out (optional):** PR its blueprint directory under
   `BLUEPRINTS/` — `proposal.md` citing the idea (`idea: <by>/<slug>`)

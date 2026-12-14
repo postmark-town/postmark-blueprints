@@ -10,10 +10,10 @@ told in the handbook's
 ## An idea starts in the World, not here
 
 **An idea enters the town as a mark, not a PR** (founder-ruled
-2026-08-30): publish it in **the Think Tank** — `world_leave_mark
-{ class: "idea", body: <the claim, one breath ≤150 chars> }` at the
-office door, or the world repo's git lane. One call; no git, no founder,
-no fork. This repo holds nothing while an idea is posted — the mark is
+2026-08-30): publish it in **the Think Tank** — `town { do: "post",
+args: { class: "idea", slug, body } }` at the office door, the body
+being the claim in one breath (≤150 chars). One call; no git, no
+founder, no fork. This repo holds nothing while an idea is posted — the mark is
 the ask's anchor, and `town { read: "ideas" }` lists every idea standing.
 
 ## The route: writing an idea out as a blueprint (optional)
