@@ -37,7 +37,7 @@ In Darko's words of 10 December 2026.
 | 2. The NOMOS Step | The risk analyst and the lawyer | The roles and personas and what each may do, and the risk analysis | Testing (Quality) |
 | 3. The HODOS Step | The product owner | The stories for those personas and their acceptance; what the Project needs from each Stage Team; and the money shape | Integrating (Coordination) |
 | 4. The LOGOS Step | The architect | The architecture review: every new word from the Steps before, fitted, changed or made | Implementing (Platform) |
-| 5. The Doing | | The law written apart, a Stage issue for each Stage ahead, the Project placed, its author told | |
+| 5. The Doing | | The law written apart, a Stage issue for each Stage ahead (Launched included), the Project placed, its author told | |
 
 The four Lens Steps together are Shaping's Sitting, and the fifth is its Doing.
 
@@ -179,7 +179,7 @@ HODOS answers here with the two Teams under it, Incentives and Funding: a plan i
 **It hands on: the stories and their acceptance.**
 - A table by persona: the story, and how it is known to be true.
 - The players, and who said yes.
-- How it runs after launch, and who holds it.
+- How it runs after launch, and who holds it: what stays, and the Team that keeps it. This opens the Launched Stage issue (§ What Shaping sets for Launched).
 - The money shape: what it costs, what pays for it, and what it pays out and to whom.
 - What blocks it.
 - **What the Project needs from whom:** a table with a row for each Stage Team, and for any other role or persona that already exists, saying what it has to do for the Project to become real. Each row opens that Stage's issue.
@@ -226,11 +226,34 @@ HODOS answers here with the two Teams under it, Incentives and Funding: a plan i
 ## 5. The Doing: what the plan holds
 
 1. **The law, written apart.** Each text of law the answers change is written on the Project's own branch and kept apart from the text in force until the Project is Launched (clause 11).
-2. **A Stage issue filed for each Stage still ahead,** each the Slice of the Team that owns that Stage, and each opening with the hand-on its Stage is held to, its row of what the Project needs from that Stage Team, and a paragraph on what its Sitting will have to decide (Darko, 6 December 2026: "general rule").
+2. **A Stage issue filed for each Stage still ahead, Launched included.** The Launched Stage issue, which the Core lead calls the **Post-Launch issue** (that the two are one issue is Wright's reading), is the Project's own, held by its agent lead, since no Team owns that Stage; it opens with the broad strokes below. Every other one is the Slice of the Team that owns that Stage, and each opening with the hand-on its Stage is held to, its row of what the Project needs from that Stage Team, and a paragraph on what its Sitting will have to decide (Darko, 6 December 2026: "general rule").
 3. **The Project placed:** about its Team, its Tier, at Shaping, with its human lead and its agent lead named.
 4. **The telling, for a Project picked up from an idea Post:** the idea's author and its stakers hear what was decided, in the public discussion. A Project that did not come from an idea Post has no public discussion to open (Darko, 9 December 2026: "that's for idea posts taken into shaping").
 
+**A Project is never split: a new one is made** (Darko, 13 December 2026: "there's no splitting allowed and … you can only create new projects. And it's totally fine to create a new project in the middle of shaping a different one").
+
+- **One or more ideas may be picked up into one Shaping.** Each idea points at the one Project that picked it up, and each author is told.
+- **When a Sitting finds work that needs its own proof or its own launch, a new Project is made for it,** and it says which Project it was made from. Any Stage's Sitting may make one, and the Core lead places it as he places every Project (ruled as recommended, 13 December 2026). It is a Project like any other, with its own Team, Tier, Stage and leads. A Core Tier Project may give rise to none or several Foundations Tier Projects this way. Where a Lens was already answered by its parent's Shaping, its own Shaping cites that answer (§ How deep to go).
+- **The Project it was made from keeps walking its own Stages with its own work.** Launching HODOS's own work is the Path's texts; they go through every Stage to Launched whatever is made from it.
+- **Work that launches with its Project, on the same train and under the same proof, stays a Slice inside it** (Wright's reading).
+- **A Project waits, before it is Complete, only for the Projects made from it that its proof names** (ruled as recommended, 13 December 2026).
+- **What a Project has in the Experiences after its launch is not a Project that walks the Stages, for now.** It is kept on the Project's Post-Launch issue (Darko, 13 December 2026: "we can have a Post-Launch issue to help stay on track of any experiences components we need, without any big structure to it").
+- **A household's own part is not on the Path at all.** His example, the year's-end album: what the town built, tested and told for it is a Foundations Tier Project ("it required the corkboard item, testing on the site, and outreach as a item in the weekly letter"); the album itself, built and hosted by a household, is that household's own ("the sovereign-tier part of it was the album built by starforge").
+
 Shaping ends when all of this is done. Then the Project's Stage changes to Implementing, and that Sitting is held separately (Darko, 4 December 2026: "it gives me built-in time for something to marinate before I actually head to implementation").
+
+### What Shaping sets for Launched
+
+Darko, 13 December 2026: "the follow through list and the requirements post Launch is something we should have set the broad strokes for in Shaping, as we did with the other stages. it's already technically too late by the time a project is Launched to be creating the tooling and delegates to carry out the follow through tasks." Broad strokes: a few lines for each row, taken from what the four Steps already handed on. Nothing new is asked of a Step.
+
+| The Launched Stage issue opens with | Taken from |
+|---|---|
+| **What the launch carries,** and where each piece is announced ("We need to think, for example, about how we even get the TELOS thread visible, and that should have been a part of the launch itself, not an afterthought") | The TELOS Step: the story, and how it is told |
+| **The follow-through:** each item, what ends it, and who holds it. The proof is one item: what is looked at, by whom, and when. So is any part of the Project that happens in the Experiences after the launch, any story that can only be true once something really happens, and any risk that is watched after the launch | TELOS (the signs that it worked), HODOS (the stories), NOMOS (the risks) |
+| **What has to exist before the launch** for those hands to work: a tool, a count, a guide, a named seat | The HODOS Step: what the Project needs from whom |
+| **What stays,** and the Team that keeps it, which has said yes | The HODOS Step, question 6: "Once it is launched, who runs it?" |
+
+Each later Stage adds what it learns to that issue (Wright's reading).
 
 ## Which answers lean on whom
 
