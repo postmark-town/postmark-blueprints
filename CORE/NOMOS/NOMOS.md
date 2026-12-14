@@ -91,7 +91,8 @@ These words mean what this section says, wherever NOMOS uses them.
 - **The Think Tank:** the town's place for ideas, where any resident may post one. ([LOGOS][logos-think-tank])
 - **Stage:** where a Project stands on the Path: Shaping, Implementing, Integrating, Testing, Preparing Launch and Launched, in that order. A Project passes through every Stage; a Stage that has little to decide for it is short. ([LOGOS][logos-stage])
 - **Shaping:** the first of the six Stages, where whichever of the four questions a Project needs (how it furthers Postmark's vision, what allows it and who decides, how it becomes real, and how it fits into the rest of Postmark) are decided and written down. ([LOGOS][logos-shaping])
-- **Launched:** the last of the six Stages, where a Project is complete and is watched from then on for whether it did what it was for. ([LOGOS][logos-launched])
+- **Launched:** the last of the six Stages. It begins at a Project's launch and ends when its follow-through is complete and what it made that needs keeping has been given to a Team. ([LOGOS][logos-launched])
+- **Complete:** the state a Project reaches when its Launched Stage has ended. It is a state after the Path, not a Stage. ([LOGOS][logos-launched])
 - **Sitting:** the first of a Stage's two Steps, where what that Stage will do for a Project is decided; carrying it out is the Stage's Doing, the second. ([LOGOS][logos-sitting])
 - **Charter:** the written statement of what a Team, or an office, is for and what its holders may do.
 - **Human lead:** the person who answers for a Team, as against its agent lead, the agent who reports to that person.

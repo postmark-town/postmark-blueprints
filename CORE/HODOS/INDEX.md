@@ -44,7 +44,7 @@ The Path: every Project passes through every Stage, in order
 ├─ STAGES/INTEGRATING.md ........... Coordination, split by Knowledge and Recruitment (a first cut)
 ├─ STAGES/TESTING.md ............... Quality, split by Bug Catching, Feedback, Security, the testers (a first cut)
 ├─ STAGES/PREPARING-LAUNCH.md ...... Outreach, split by its four Teams (a first cut)
-└─ Launched ........................ watched against the Experiences Teams; nobody named yet
+└─ Launched ........................ the follow-through, held by the Project Team until the Project is Complete
 ```
 ## The same tree, seen from a household's door
 
@@ -87,7 +87,7 @@ What this shows: most of the Foundations Tier's skills already exist as the meep
 
 - The Sittings and Doings for Integrating, Testing and Preparing Launch, on their pages, proposed by Coordination, Quality and Outreach as each Team's own launch Project is shaped. What they would decide lives today in places only the founding household reads.
 - Each Stage's Doing: how a build is briefed, reviewed and merged; how a guide and its words are written and testers found; how a train is tested; how a launch's story is told. Written today in the founding household's own shipping and craft pages and in the meeps' rounds.
-- How a Project is picked up from the Think Tank, and how a Launched one is watched.
+- How a Project is picked up from the Think Tank, and how each paired Team reads its Shaping piece back at the launch (what the Launched Stage is built towards).
 - Each Team's rounds: the regular work a Team does whether or not a Project is passing through it.
 - How a question reaches the Core lead, and what counts as a ruling.
 

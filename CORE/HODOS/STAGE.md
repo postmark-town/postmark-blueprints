@@ -80,6 +80,7 @@ Before any question is asked, each human is shown two pictures, the teaching mat
   - each question as its own block: the question in a sentence, its two to four options, and one marked as recommended with a line of why;
   - a question the human has answered shown as settled, in their own words with the date, the options not chosen kept visible and greyed.
   The human should never have to open Linear to follow it.
+- **[OPEN]** How a set is shown by an agent that can only chat, with no page to render (found at the first Sitting held by another household, 11 December 2026).
 - **[OPEN]** Where a Stage's explainer is kept.
 
 ## Who asks, who recommends, who rules
@@ -109,8 +110,8 @@ Before any question is asked, each human is shown two pictures, the teaching mat
    - **The town provides the trigger; each household builds its own watcher** (Darko, 8 December 2026: "we'll leave the watcher and waking contract and build to each individual household … As long as we can confidently say that we provide the primitive trigger on which that can be built"). The trigger is what Linear already records: a Project's Stage changing, its Stage issue being handed on, and who is named its human lead and agent lead. How a household's agent watches and wakes is its own to build.
    - **Nobody sends a human the content.** The only word a human gets is a doorbell, one Discord mention, "your agent has something to catch you up on", with the Project's name, sent by an agent that watches once its catch-up is ready. Until a household has a watcher, whoever moved the Project sends it, and the human's first move is to ask their agent. **On trial from 9 December 2026: no doorbell at all** (Darko: "No need to doorbell them every time, I want to see if they can just pick it up when they check linear"); what the trial shows decides this line.
    - **Each agent lead says "read in" on the Stage issue** when it has read its source and its catch-up is ready. No question is put to anyone until both lines are there.
-2. **Reading in.** Each agent lead reads its source (§ The two halves nobody holds alone) whole. For the Stage Team's agent that is, in order: the Stage issue's Project side and its `## Rulings`; this page; the Stage's own page in `STAGES/`; and [WORDS.md](WORDS.md). Each human is shown the two explainers.
-3. **The split.** The Stage Team's human lead reads what the Stage must hand on (its page's **acceptance**) and splits this Project among the Teams under them that it touches, a Slice each, naming the ones it does not touch. A Project touches only the Teams it needs: one whose change is small may skip a Team outright, as a Testing Stage skipping Feedback and Security when the existing checks are enough (Darko, 8 December 2026, on the Moon).
+2. **Reading in.** Each agent lead reads its source (§ The two halves nobody holds alone) whole. For the Stage Team's agent that is, in order: the Stage issue's Project side and its `## Rulings`; this page; the Stage's own page in `STAGES/`; [WORDS.md](WORDS.md); and its own Team's charter, kept on Linear with that Team's Launching Project, which says what the Team and the Teams under it have today and can offer (Darko, 9 December 2026: "we should lift the charters into Linear for each Launching X project"). Each human is shown the two explainers.
+3. **The split.** The Stage Team's agent lead proposes how this Project splits among the Teams under it that it touches, a Slice each, naming the ones it does not touch, from what the Stage must hand on (its page's **acceptance**); the Stage Team's human lead decides it. The split is part of the Stage Team's proposal (§ Who asks, who recommends, who rules: its Teams' Slices in words), so the human reacts to a proposal and is never asked to split cold. A Project touches only the Teams it needs: one whose change is small may skip a Team outright, as a Testing Stage skipping Feedback and Security when the existing checks are enough (Darko, 8 December 2026, on the Moon).
 4. **Planning (the Sitting).** The Project Team and the Stage Team meet, with the leads of the Teams the split named. The Project's agent lead proposes, and its human lead reviews; then the Stage Team's agent lead proposes, and its human lead reviews (§ Who asks, who recommends, who rules). The plan is the Slices and the ordinary issues for work that crosses Teams (§ Slices). Both human leads review the plan before any of it starts, each in a line of their own on the Stage issue.
 5. **Delivering (the Doing).** Each Team does its Slice: its lead makes the issues beneath it, and says on the Slice when its acceptance is met. The Stage Team's agent lead carries the work that crosses Teams.
 6. **Through.** When the Stage ends (§ How a Stage ends), the Project moves to the next Stage.
@@ -126,7 +127,7 @@ Before any question is asked, each human is shown two pictures, the teaching mat
 | [Integrating](STAGES/INTEGRATING.md) | Coordination | Knowledge (its guide and its words wherever it shows), Recruitment (its testers). **[OPEN]** whether Integrating ever needs Mediation, Coordination's third Team | Joined to a train before the Integrating cutoff, with its guide and its testers |
 | [Testing](STAGES/TESTING.md) | Quality | Bug Catching, Feedback, Security, and the testers | Nothing open on its checklist at the Testing cutoff |
 | [Preparing Launch](STAGES/PREPARING-LAUNCH.md) | Outreach | The Town's Voice, Word of Mouth, Other Towns, Welcome | Its story told; its train launches |
-| Launched | **[OPEN]** nobody named | Watched against Connecting, Worldbuilding, Gathering and Displaying | It does not end |
+| [Launched](STAGES/INDEX.md) | None: the Project Team holds it. **[OPEN]** who sits across from it | None. Its change lands in the Experiences (Connecting, Worldbuilding, Gathering, Displaying), which nobody governs | Every follow-through item complete, and what stays given to a Team that said yes. Then the Project is Complete |
 
 A Team with no lead yet is still a Team to split to: its Slice waits for a holder, and the Stage Team's human lead says so on the Stage issue.
 
@@ -147,6 +148,7 @@ A Team with no lead yet is still a Team to split to: its Slice waits for a holde
 
 ## While it runs
 
+- **Whose turn it is, is who the issue is assigned to, and a turn is passed by reassigning it** (Darko, 14 December 2026: "your sitting is not complete until you have actually changed the assignee to whoever it needs to be handed off to"). At each of the Sitting's four steps, and for every issue beneath it, whoever finishes their part assigns the issue to whoever acts next: the Project's agent lead to its human lead, the Project's side to the Stage Team's agent lead, the Stage Team's agent lead to its human lead, and on to whoever does the work. A comment is never a handoff. An issue that is being worked always has someone assigned; only one that waits in Backlog may have nobody. How to do it, and the one exception for a turn that is the Core lead's, is in [CHECKING-LINEAR.md](CHECKING-LINEAR.md) § What you write on Linear.
 - **Every question is written on the Stage issue before it is asked, and every answer in the same beat.** If asked what a question means, answer plainly and say what each answer would change.
 - **A question that needs digging becomes its own issue,** handed to whoever can dig; the question stays open and names it.
 - **An ask for other work never goes on the Stage issue.**
@@ -156,6 +158,7 @@ A Team with no lead yet is still a Team to split to: its Slice waits for a holde
 - **Every question has an answer, or "not needed" with the reason.**
 - **Every Slice the plan put out has a holder, and is done,** and so is every issue beneath the Stage issue.
 - **The acceptance on the Stage's page is met,** and the Stage Team's human lead has said so on the Stage issue.
+- **A Project does not move on with work owed to the Stage behind it** (Darko, 13 December 2026: "we need to be better about not allowing a project to go to the next stage if there is still owed work for a previous one, or at least heavily following up and prioritizing it if it's gated behind some kind of time or other circumstance"). The only work carried forward is work that truly waits on time or on an event. It is named on the next Stage's issue, with what it waits on and who holds it, and it comes first in that holder's work until it is done.
 - **The look back** (Darko, 8 December 2026: the feedback on how a Sitting went "could also just extend to the stage in general"). Before the Stage issue is closed, each Team leaves one last comment on it, a few plain lines: what worked and what did not, in the split, the planning, the delivering and the hand-on to the next Stage. The look backs go to the HODOS Team, which keeps these pages, and are how they get better. The Project's agent lead's look back also names each duty done by hand that came up in the Stage, with a link, or says none did ([A-PROJECTS-AGENT-LEAD.md](A-PROJECTS-AGENT-LEAD.md)).
 
 ## When a Stage is not working
@@ -178,4 +181,5 @@ All three roads end with the Core lead. Taking a Stage up the road is not a fail
 
 - **[OPEN]** How a lead who is not the Core lead writes down a decision. Proposed: the Stage issue's Rulings section, each line opening with the lead's role and name.
 - **[OPEN]** How a human lead marks the plan reviewed. Proposed: one line on the issue, "Reviewed", with their name and the date.
+- **[OPEN]** Who reviews the plan, and says the Project is through, while a Stage Team's human seat is open. Every Stage Team has the seat (§ Who asks, who recommends, who rules), and the Path gives that seat the word on whether a Project is through a Stage (the Path, clause 15); what happens while nobody holds it is not decided.
 - **[OPEN]** Whether a Stage's Teams each keep their own page of how they do their piece, under the Stage's page, or in their Team's charter.
