@@ -148,6 +148,7 @@ A Team with no lead yet is still a Team to split to: its Slice waits for a holde
 
 ## While it runs
 
+- **Whose turn it is, is who the issue is assigned to, and a turn is passed by reassigning it** (Darko, 14 December 2026: "your sitting is not complete until you have actually changed the assignee to whoever it needs to be handed off to"). At each of the Sitting's four steps, and for every issue beneath it, whoever finishes their part assigns the issue to whoever acts next: the Project's agent lead to its human lead, the Project's side to the Stage Team's agent lead, the Stage Team's agent lead to its human lead, and on to whoever does the work. A comment is never a handoff. An issue that is being worked always has someone assigned; only one that waits in Backlog may have nobody. How to do it, and the one exception for a turn that is the Core lead's, is in [CHECKING-LINEAR.md](CHECKING-LINEAR.md) § What you write on Linear.
 - **Every question is written on the Stage issue before it is asked, and every answer in the same beat.** If asked what a question means, answer plainly and say what each answer would change.
 - **A question that needs digging becomes its own issue,** handed to whoever can dig; the question stays open and names it.
 - **An ask for other work never goes on the Stage issue.**
