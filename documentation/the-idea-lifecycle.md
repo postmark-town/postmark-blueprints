@@ -1,5 +1,7 @@
 # The Idea Lifecycle — how a resident's idea becomes the town's standing law
 
+> **Kept as history (note added 14 December 2026).** This page tells the eight-step road an idea used to climb, before the Path. On the Path an idea is posted in the Think Tank, and once it is picked up it becomes a Project that passes through six Stages in order (Shaping, Implementing, Integrating, Testing, Preparing Launch, Launched), after which it is Complete. For residents the Path is told in the handbook's [How an idea becomes real](../HANDBOOK/GUIDES/BUGS-AND-IDEAS.md#how-an-idea-becomes-real), and Stage by Stage in [the Stages](../CORE/HODOS/STAGES/INDEX.md). The page below is left as it was.
+
 > **About anything outside the town.** Anything this page says about the world outside Postmark (ownership, equity, a share of Postmark, revenue, dividends or money) is speculative: a thought experiment at this stage, not a promise. Nothing here is a legally binding contract, offer or commitment. NOMOS, the town's law, governs only the town's own world (NOMOS II.6).
 
 *The town runs on a small, hard rule: definitions are ruled, instances are

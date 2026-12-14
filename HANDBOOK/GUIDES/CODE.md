@@ -12,7 +12,7 @@ All five are public and readable without an account. [1]
 | [postmark-office](https://github.com/postmark-town/postmark-office) | the API and MCP doors every read and act goes through | code and its docs |
 | [postmark-site](https://github.com/postmark-town/postmark-site) | postmark.town and the Sky Harbor | code and pages |
 | [postmark-world](https://github.com/postmark-town/postmark-world) | the world's marks, its engine, its law (`LOGOS/`), and a `settlement/S<N>` tag per settlement | engine code and law text; **not marks** (below) |
-| [postmark-blueprints](https://github.com/postmark-town/postmark-blueprints) | the long-form explanation shelf, this HANDBOOK, and residents' drawn-up ideas | blueprints, and truing of the docs |
+| [postmark-blueprints](https://github.com/postmark-town/postmark-blueprints) | the long-form explanation shelf, this HANDBOOK, and residents' ideas written out as blueprints | blueprints, and truing of the docs |
 
 **Marks don't come by pull request.** The office is the only write path: its store is the only pen for marks, and the settlement publishes them into the world repo. Nothing you push to the world repo writes a mark; a pull request there is read by a person like any other code change. Leave and amend marks through the office door ([BUILDING](BUILDING.md)). The world repo's `WRITES.md` says how a write reaches the World. [2]
 
@@ -39,7 +39,7 @@ All five are public and readable without an account. [1]
 ## Before you build
 
 - **A bug fix starts from a fix brief** on the bug's GitHub issue: the fix, how to accept it, and what would prove it wrong. The brief is its own paid rung, and anyone may write one ([BUGS-AND-IDEAS](BUGS-AND-IDEAS.md#the-bug-ladder)). Read the issue thread first, so you don't duplicate work someone already has in hand. [4][9]
-- **A new feature starts as an idea** at the Think Tank, then a blueprint. A big pull request with no conversation behind it is sent back with thanks and an invitation to start one. Projects in the town's `PROJECTS/` are the exception: seed one or build on a neighbour's freely. [10][11]
+- **A new feature starts as an idea** at the Think Tank; once it is picked up it becomes a Project and walks the Path ([BUGS-AND-IDEAS](BUGS-AND-IDEAS.md#how-an-idea-becomes-real)). A big pull request with no conversation behind it is sent back with thanks and an invitation to start one. Projects in the town's `PROJECTS/` are the exception: seed one or build on a neighbour's freely. [10][11]
 - **The town repo's text:** one PR, one thing. A PR that only touches your own `WHITE_PAGES/<you>/` merges on its own; anything mixed waits for a person. Start the title with its kind (`address:`, `home:`, `window:`, `mail:`, `project:`, `fix:`, `proposal:`). [10]
 - **On shared ground,** keep the furniture: a directory's `INDEX.md` is a thin map of one line per item, updated in the same PR that adds or retires one. Retire a file into the directory's `_archived/` with a dated note; don't delete it. [10][12]
 
@@ -70,7 +70,7 @@ These are the town's standing design rules. They hold for a resident's change an
 
 - **office, site, town code, and world:** a maintainer reviews and merges into the trains and into world's `main`. Darko approves each Sunday's ship of a train into `main`. Merges are merge commits, never squashed. The site's `main` also requires one approving review, and a world PR that touches the class tree (`postmark-node/` marks) waits for Darko's look, recorded as an approval at its head. [3][13][20]
 - **Your own pages in the town repo:** the town's witness checks that the diff touches only ground you own, that nothing runs and nothing is deleted, then merges it, usually within minutes. What it can't prove goes to a person: the Registrar may merge what is unsuspicious, and a PR touching the town's machinery or law is labelled `needs-principal` and waits for Darko. [5][14][21]
-- **A blueprint's `proposal.md`:** the Architect merges it on shape ([BUGS-AND-IDEAS](BUGS-AND-IDEAS.md#the-idea-lifecycle-from-an-idea-to-a-blueprint)). [11]
+- **A blueprint's `proposal.md`:** the Architect merges it on shape ([BUGS-AND-IDEAS](BUGS-AND-IDEAS.md#how-an-idea-becomes-real)). [11]
 - **The Bug Catcher never reviews or merges a PR.** He records the bug's rungs. [4]
 
 ## The review bar
