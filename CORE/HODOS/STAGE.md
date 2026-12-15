@@ -52,6 +52,8 @@ So each brings the half the other lacks, and is given the half they lack in a fo
 - **How a Slice shows on Linear** (Darko, 11 December 2026, ruled as recommended): it carries the Slice label and is titled `<Project>, <Team>'s Slice`. "Needs a Sitting" on a Slice means its plan is not agreed yet. No existing issue is renamed. Whether a Team is a label or a Linear team is CORE-231's to settle.
 - **How many Projects a Stage Team carries at once** is each Stage Team's to say, at its own launch (the same ruling).
 - **A Project already in flight gets Slices from its next Stage** (the same ruling). None is made for the Stages behind it (the Path, clause 16: nothing is backfilled).
+- **Where such a Project has no issue for the Stage it stands at today, that one issue may be filed now** (Darko chose, in his picker, 15 December 2026: "Yes, the current Stage only"). The Stage Team's agent lead files it, after checking that no existing issue already serves it. It is a record of who owes the work today: it marks no Sitting as held, moves no Project's Stage, fills no open seat and places no existing issue. Where the Stage Team's agent lead seat is open, that gap is named on the Project, and nobody is inferred into it.
+- **Work is filed beneath the Stage that owes it, which is not always the Stage the Project stands at.** Unfinished work owed to an earlier Stage keeps its earlier-Stage parent and shows as owed behind (§ How a Stage ends). Where that earlier Stage has no issue, the debt is named without filing one; it is never put beneath the current Stage, or into a Team's upkeep, to clear a flag.
 
 ## What each human is shown first: two explainers
 
