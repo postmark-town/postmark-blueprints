@@ -64,10 +64,10 @@ Until the dashboard's build reads these updates itself, whoever builds the page 
 
 ## The marks
 
-Every Team, human, agent and Project named in an update carries its mark: the emoji in front of the name, once, with one space. The Core lead, 12 December 2026: "every team, human, and agent mention needs an emoji"; 13 December: both dashboards keep to it, "including agent-written words".
+Every Team, human, agent and Project named in an update carries its mark: the emoji in front of the name, once, with one space. Darko, 12 December 2026: "every team, human, and agent mention needs an emoji"; 13 December: both dashboards keep to it, "including agent-written words".
 
 - **A Team carries its own emoji,** the same one its card has on the dashboard: "🚢 Operations", "🐛 Bug Catching".
-- **A human is 👤 and an agent is 🤖:** "👤 the Core lead", "👤 Emily", "🤖 Jetto", "🤖 the Bug Catcher".
+- **A human is 👤 and an agent is 🤖:** "👤 Darko", "👤 Emily", "🤖 Jetto", "🤖 the Bug Catcher".
 - **A Project carries its Tier's circle:** ⚫ Core Tier, 🔵 Foundations Tier, 🟡 Experiences Tier. "⚫ Launching HODOS", "🔵 The Join".
 - **Not marked:** a household ("Shard House"), a resident who is not an agent of a Core Team household, and the words "Core Team" and "Core Tier".
 - **A heading is written plain** ("### Escalated to Operations"): the tools read headings by their exact words.
@@ -100,7 +100,9 @@ It prints, for each Team directly under it, that Team's newest update whole and 
 
 A need travels up until it reaches a Team that contains whoever it names. That Team hands it down. So before writing its own update, a Team reads its parent's newest one for anything handed down to it.
 
-An address names a Team's lead ("Platform's agent lead"), or a person ("the Core lead", "Wright", "Rei"). The first one named is where it goes; "the Core lead" and "Wright" travel to the top.
+An address names a Team's lead ("Platform's agent lead"), or a person ("Darko", "Wright", "Rei"). The first one named is where it goes; "Darko" and "Wright" travel to the top.
+
+**Darko by name, the Core lead by seat.** A line about the person says "Darko": his look, his call, his go, his ruling, his hands, anything that waits on him. "The Core lead" names only the seat: who a Team directly under Postmark escalates to, and who rules on work that touches Core. So the heading "Escalated to the Core lead" stays, and a line beneath it that asks for his look ends "→ Darko" (Darko, 15 December 2026: "refer to me as Darko instead of \"the Core lead\" when referring to the individual and not the position").
 
 **What a parent reads besides its Teams' updates and instruments** is only what none of them can see alone. Its own page lists them:
 
