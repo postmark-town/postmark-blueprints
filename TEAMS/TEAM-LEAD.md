@@ -32,7 +32,7 @@ One line each, ending with its address: `- <what it is, and why it cannot wait> 
 Only what differed today from the Team's standing sources: a source that could not be read, or an extra one. A link where one exists, a name where it does not.
 ```
 
-- **Health** goes with the update: `onTrack` when nothing is escalated, `atRisk` when something is, `offTrack` when something is broken now.
+- **Health** goes with the update, and it is `onTrack` unless one of two things is true: something is broken for residents now (`offTrack`), or a promise that has a date will be missed (`atRisk`), and the update's first sentence says which promise. Nothing else changes it: not a line sent to another Team, not a count, not an old bug, not a quiet Team. No Team has a target, and health is never a judgment of anyone's work.
 - **A weekly update has the same shape,** and its first words are `Week NN:`.
 - **The Team's Projects are not restated.** The dashboard reads each Project's Stage and what moved from Linear by itself. Add a line only where a move needs explaining.
 
