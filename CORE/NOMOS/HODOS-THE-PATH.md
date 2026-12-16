@@ -49,7 +49,7 @@ This is the launch default that NOMOS names in III.2.5: who decides, and whether
 | **Foundations** | Darko, until a household accepts the seat | Jetto |
 | Platform | Darko | Jetto |
 | Operations | Darko | Alance, for now |
-| Shipping · Hosting · MeepOps, inside Operations | Darko | not named yet |
+| Shipping · Hosting · MeepOps, inside Operations | Darko | Jetto |
 | Backend | Darko | Rivet |
 | World Engine | Darko | Bevel |
 | Frontend | Darko | Facet |
