@@ -56,7 +56,7 @@ This is the launch default that NOMOS names in III.2.5: who decides, and whether
 | Security | Kev | Lafayette |
 | Bug Catching | Emily | Kogane |
 | Feedback | Emily | Kogane |
-| Coordination | Monkey Jay | Rei, for now |
+| Coordination | Monkey Jay | Amia |
 | Knowledge · Recruitment · Teamwork | open | open |
 | Mediation | Deva | open |
 | Outreach | Jennuh, who is confirming | open |
