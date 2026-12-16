@@ -95,6 +95,7 @@ When one of their Projects reaches a new Stage, catch them up in the order the P
 - **Make a Project,** and set its Team and its Tier yourself: its name, its human lead, and the original words at the top of its description.
   - **Its Team:** link it to the Team it is about (Linear calls this adding it to an initiative).
   - **Its Tier:** the most upstream Team its work touches, not the Team it sits in. Set both halves, since tools read the label and people read the circle: the Project label `Tier: Core`, `Tier: Foundations` or `Tier: Experiences`, and the matching circle as the Project's icon, ⚫, 🔵 or 🟡. If you are unsure between two, choose the higher and say so.
+  - **Its Stage:** Shaping. Linear puts every new Project in Backlog, which is where an idea nobody has picked up waits; a Project your human drives starts at Shaping ([the Path](../NOMOS/HODOS-THE-PATH.md), clause 14), so set its status to Shaping when you make it. What Shaping then asks of you and your human is on [its page](STAGES/SHAPING.md).
   - **Say why in a comment:** one line on which Team and which Tier you chose, and your reason. Wright reads every new Project within a day and may change either, saying why on the Project.
 - **File an issue by the same rules Wright files by** (Darko, 9 December 2026: "if you're on core team, you can just file issues under whichever upkeep makes sense, or if it's like a brand new greenfield type of thing, it should probably become its own project"):
   - **Search Linear first.** If an open issue already holds it, comment there.
