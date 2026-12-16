@@ -37,15 +37,24 @@ Then "What happened", three to five lines: the town's health; each alarm and its
 
 Nothing here names a weakness that is not yet closed (an expired certificate, an open port): that goes to the Core lead in the terminal, and the line says "not measured".
 
-## 3. What goes in "Escalated to Operations"
+## 3. What goes in "Calls"
 
-| What the reads show | Whose it is |
-|---|---|
-| An alarm with no known cause | Operations' agent lead, that day |
-| A service the box runs that the repo does not list | Operations' agent lead adds it, or names the issue that will |
-| A certificate within three weeks of expiry | Operations' agent lead |
-| A test site that cannot be read or reached | Operations' agent lead |
-| A step on the box that destroys or rewrites data | The Core lead's go, before it is run |
+Every line under `### Calls` is a call from Hosting to one Team: `- **Waits** · Hosting → <To Team>: <what is asked>. Holds up: <what waits>.` or `- **Tells** · Hosting → <To Team>: <what was done or found>.` The To Team is a Team, never a person or an agent; what is the Core lead's to decide goes to Core. A call is written once, here, and no Team above repeats it. A decision already in Darko's picker is not written as a call. The shape and its rules are `TEAMS/TEAM-LEAD.md`.
+
+| What the reads show | Mark | To |
+|---|---|---|
+| An alarm with no known cause | Waits | Operations, that day |
+| A service the box runs that the repo does not list | Waits | Operations, which adds it or names the issue that will |
+| A certificate within three weeks of expiry | Waits | Operations |
+| A test site that cannot be read or reached | Waits | Operations |
+| A step on the box that destroys or rewrites data | Waits | Core, whose go comes before it is run |
+
+For example:
+
+```
+- **Waits** · Hosting → Operations: The Testing site's health could not be read from outside the testers' sign-in. Holds up: reading the Testing site.
+- **Tells** · Hosting → Operations: The site's certificate was renewed today, good to March.
+```
 
 ## 4. Post it
 

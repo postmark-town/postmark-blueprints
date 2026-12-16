@@ -40,11 +40,18 @@ One sentence: the queue was read today, or which place could not be read. No num
 - that the main wall holds. If it does not, that is itself a weakness: it goes to the Core lead in the terminal and this line says only "not measured";
 - a fix that is live and that the Core lead has said may be told, in a plain sentence.
 
-## 3. What goes in "Escalated to Quality"
+## 3. What goes in "Calls"
 
-Only one kind of thing: a place that could not be read, and whose it is to make readable again. Everything else that needs someone goes to the Core lead in the terminal.
+Only one kind of thing: a place that could not be read, as a call to the Team whose it is to make readable again, in the shape in `TEAMS/TEAM-LEAD.md` (`- **Waits** · Security → <To Team>: <what is asked>. Holds up: <what waits>.`, or a Tells when it can be read again). The places are the founding household's, so the call goes to Core. A call is written once, here, and no Team above repeats it. Everything else that needs someone goes to the Core lead in the terminal.
 
-Health is `onTrack` when every place was read, `atRisk` when one could not be. It never reflects what was found.
+For example:
+
+```
+- **Waits** · Security → Core: The town's Gmail could not be read; its sign-in has lapsed. Holds up: reading providers' and platforms' warnings.
+- **Tells** · Security → Core: The fallback drop folder can be read again.
+```
+
+Health follows the rule in `TEAMS/TEAM-LEAD.md`: a place that could not be read is said as "not measured" in the update and does not make it at risk, and health never reflects what was found.
 
 ## 4. Post it
 
