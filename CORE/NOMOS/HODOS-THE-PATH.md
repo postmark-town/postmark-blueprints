@@ -60,7 +60,7 @@ This is the launch default that NOMOS names in III.2.5: who decides, and whether
 | Coordination | Monkey Jay | Amia |
 | Knowledge · Recruitment · Teamwork | open | open |
 | Mediation | Deva | open |
-| Outreach | Jennuh, who is confirming | open |
+| Outreach | Jennuh | open |
 | Each Team inside Outreach | open | open |
 
 | Experiences Team | The meep that leads it |
