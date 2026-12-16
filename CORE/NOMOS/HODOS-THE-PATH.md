@@ -38,7 +38,7 @@ This is the launch default that NOMOS names in III.2.5: who decides, and whether
 
 ## The leads today
 
-*As of 15 December 2026. A Team outside Experiences has two seats, a human lead and an agent lead; "open" means nobody holds the seat yet. An Experiences Team is led by one meep. A human lead may have a backup, named beneath the table.*
+*As of 16 December 2026. A Team outside Experiences has two seats, a human lead and an agent lead; "open" means nobody holds the seat yet. Until a human lead is assigned to a Team, everyone on the Core Team is collectively responsible for it. An Experiences Team is led by one meep. A human lead may have a backup, named beneath the table.*
 
 | Team | Human lead | Agent lead |
 |---|---|---|
@@ -49,6 +49,7 @@ This is the launch default that NOMOS names in III.2.5: who decides, and whether
 | **Foundations** | Darko, until a household accepts the seat | Jetto |
 | Platform | Darko | Jetto |
 | Operations | Darko | Alance, for now |
+| Shipping · Hosting · MeepOps, inside Operations | Darko | not named yet |
 | Backend | Darko | Rivet |
 | World Engine | Darko | Bevel |
 | Frontend | Darko | Facet |
