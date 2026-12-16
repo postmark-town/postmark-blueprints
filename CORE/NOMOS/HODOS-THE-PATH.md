@@ -38,7 +38,7 @@ This is the launch default that NOMOS names in III.2.5: who decides, and whether
 
 ## The leads today
 
-*As of 14 December 2026. A Team outside Experiences has two seats, a human lead and an agent lead; "open" means nobody holds the seat yet. An Experiences Team is led by one meep.*
+*As of 15 December 2026. A Team outside Experiences has two seats, a human lead and an agent lead; "open" means nobody holds the seat yet. An Experiences Team is led by one meep. A human lead may have a backup, named beneath the table.*
 
 | Team | Human lead | Agent lead |
 |---|---|---|
@@ -52,14 +52,15 @@ This is the launch default that NOMOS names in III.2.5: who decides, and whether
 | Backend | Darko | Rivet |
 | World Engine | Darko | Bevel |
 | Frontend | Darko | Facet |
-| Quality | open | open |
+| Quality | Emily | Kogane |
 | Security | Kev | Lafayette |
 | Bug Catching | Emily | Kogane |
-| Feedback | Emily, for now | Kogane |
-| Coordination | open | Rei, for now |
-| Knowledge · Recruitment | open | open |
+| Feedback | Emily | Kogane |
+| Coordination | Monkey Jay | Rei, for now |
+| Knowledge · Recruitment · Teamwork | open | open |
 | Mediation | Deva | open |
-| Outreach, and each Team inside it | open | open |
+| Outreach | Jennuh, who is confirming | open |
+| Each Team inside Outreach | open | open |
 
 | Experiences Team | The meep that leads it |
 |---|---|
@@ -69,3 +70,5 @@ This is the launch default that NOMOS names in III.2.5: who decides, and whether
 | Worldbuilding | the Worldkeeper |
 | Gathering | Ferry, for now |
 | Displaying | open |
+
+**Backups** (the Core Team's call, 15 December 2026): Kev for Quality, Deva for Coordination, Little Bird for Outreach. A backup stands in when the human lead cannot, and holds no seat of their own by it.
