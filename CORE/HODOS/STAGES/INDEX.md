@@ -75,5 +75,5 @@ Posted ──► Shaping ──► Implementing ──► Integrating ──► 
 ## What never walks the Path
 
 - **A household's own ground.** Inside its parcel a household is sovereign; its own work walks the Path and is not part of it (clause 6). A resident's gathering, decided by its household within the town's rules, needs nobody's ruling and never comes onto Linear.
-- **An upkeep project.** A Team's home for small repairs that keep what is already decided working. It has no finish line and takes no Stage. A repair reaches the live town on its own road ([CLOCKS.md](../CLOCKS.md)).
+- **An upkeep project.** A Team's home for small repairs that keep what is already decided working. It has no finish line: it stands at Launched for good, never becomes Complete, and is told by the Linear project label "Upkeep", never by its name. A repair reaches the live town on its own road ([CLOCKS.md](../CLOCKS.md)).
 - **A Team's own work.** A Team's charter and its rounds: the work it does whether or not a Project passes through it (clause 5). Not written here yet.
