@@ -40,16 +40,25 @@ The usual numbers: Queued plus Building of three slots; In Review; merged since 
 
 A security matter, or an issue held back from the shared page, is never named: say "one waits for the Core lead's look" and no more.
 
-## 3. What goes in "Escalated to Platform"
+## 3. What goes in "Calls"
 
-| What the reads show | Whose it is |
-|---|---|
-| A lead with a free slot and nothing Queued, or holding more than three | Platform's agent lead, who queues |
-| A lead's ask with no answer | Platform's agent lead |
-| A resident's pull request a day old with no word from its lead | That lead; Platform's agent lead rings them |
-| A build In Review that is money, law or a Core text, or cannot be undone | The Core lead's look, on his morning page |
-| The sentinel not OK, a read worker down, a problem on the site's build | Hosting, at once: it does not wait for the update |
-| The newest settlement more than 13 hours old, or the Office serving an older law | Wright, at once: a blocked settlement is TOP PRIORITY |
+Every line under `### Calls` is a call from the Team writing (Backend, World Engine or Frontend) to one Team: `- **Waits** · <the Team writing> → <To Team>: <what is asked>. Holds up: <what waits>.` or `- **Tells** · <the Team writing> → <To Team>: <what was done or found>.` The To Team is a Team, never a person or an agent; what is the Core lead's to decide goes to Core. A call is written once, here, and no Team above repeats it. A decision already in Darko's picker is not written as a call. The shape and its rules are `TEAMS/TEAM-LEAD.md`.
+
+| What the reads show | Mark | To |
+|---|---|---|
+| A lead with a free slot and nothing Queued, or holding more than three | Waits | Platform, which queues |
+| A lead's ask with no answer | Waits | Platform |
+| A resident's pull request a day old with no word from its lead | Waits | Platform, which rings that lead |
+| A build In Review that is money, law or a Core text, or cannot be undone | Waits | Core, for its look on his morning page |
+| The sentinel not OK, a read worker down, a problem on the site's build | Waits | Hosting, at once: it does not wait for the update |
+| The newest settlement more than 13 hours old, or the Office serving an older law | Waits | Core, at once: a blocked settlement is TOP PRIORITY |
+
+For example:
+
+```
+- **Waits** · World Engine → Platform: All three of World Engine's build slots are free and nothing is queued, with two issues in Ready. Holds up: two Ready issues.
+- **Tells** · Backend → Platform: The main-thread fix for refused says is merged and on this week's train.
+```
 
 Queuing, merging, unblocking a settlement and the launch-day steps are acts. They stay with whoever holds them.
 

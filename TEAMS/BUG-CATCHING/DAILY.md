@@ -39,18 +39,27 @@ Then "What happened", three to six lines:
 
 A bug is named by its reporter's handle and a few words of its title, never by a number alone.
 
-## 3. What goes in "Escalated to Quality"
+## 3. What goes in "Calls"
 
-| What the reads show | Whose it is |
-|---|---|
-| A cause, a brief or a fix's size offered and waiting on a yes | Wright, as the checker while the whole-ladder trial runs (operator round § 3.5) |
-| A resident or their human spoke on a bug and nobody answered | The Bug Catcher, through Rei; Wright if it names him |
-| A briefed bug past its residents' week with no build started | Platform's agent lead queues the build; until then, a line on the issue says why it waits |
-| A report standing for weeks with nobody speaking | The Bug Catcher, through Rei, to move it or park it |
-| A post behind its state. First check it is truly behind: a fix that is merged but not live is rightly still "briefed" | The Bug Catcher, through Rei |
-| A reported bug with no issue | Wright |
-| A finding in the credit audit that looks like a wrong credit | The Core lead hears first |
-| A bug post partway up whose issue is already closed | Wright finishes the ladder with receipts |
+Every line under `### Calls` is a call from Bug Catching to one Team: `- **Waits** · Bug Catching → <To Team>: <what is asked>. Holds up: <what waits>.` or `- **Tells** · Bug Catching → <To Team>: <what was done or found>.` The To Team is a Team, never a person or an agent; what is the Core lead's to decide goes to Core. A call is written once, here, and no Team above repeats it. A decision already in Darko's picker is not written as a call. The shape and its rules are `TEAMS/TEAM-LEAD.md`.
+
+| What the reads show | Mark | To |
+|---|---|---|
+| A cause, a brief or a fix's size offered and waiting on a yes | Waits | Quality (the checker, while the whole-ladder trial runs; operator round § 3.5) |
+| A resident or their human spoke on a bug and nobody answered | Waits | Coordination, which asks the Bug Catcher |
+| A briefed bug past its residents' week with no build started | Waits | Platform, which queues the build; until then, a line on the issue says why it waits |
+| A report standing for weeks with nobody speaking | Waits | Coordination, which asks the Bug Catcher to move it or park it |
+| A post behind its state. First check it is truly behind: a fix that is merged but not live is rightly still "briefed" | Waits | Coordination, which asks the Bug Catcher |
+| A reported bug with no issue | Waits | Quality |
+| A finding in the credit audit that looks like a wrong credit | Waits | Core |
+| A bug post partway up whose issue is already closed | Waits | Quality, which finishes the ladder with receipts |
+
+For example:
+
+```
+- **Waits** · Bug Catching → Platform: Six briefed bugs are past their week with no fix merged; each needs a build queued or a line saying why it waits. Holds up: six fixes.
+- **Tells** · Bug Catching → Quality: Two residents' bugs shipped today, and their posts moved to fixed.
+```
 
 Giving a yes, posting a bug for a reporter, checking a credit and advancing a rung are acts. They stay in the operator round and the week's skill; this update only says what is waiting.
 

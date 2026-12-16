@@ -29,13 +29,22 @@ One sentence, then up to three numbers: changes to the text in force, changes dr
 
 "What happened", two to four lines. **A change to the text in force is quoted, old words and new,** because it changes what a word means for everyone. A draft on a branch is told in a line, with whose Project it belongs to.
 
-## 3. What goes in "Escalated to Core"
+## 3. What goes in "Calls"
 
-| What the reads show | Whose it is |
-|---|---|
-| A change to a kind waiting for a look before it merges | The Core lead: law waits for his look |
-| A new word in use on a page or in a build that LOGOS has not placed | The Core lead, with Wright's read of whether it fits a kind that exists |
-| A build that departs from what a kind says | That Team's agent lead, and the Core lead |
+Every line under `### Calls` is a call from LOGOS to one Team: `- **Waits** · LOGOS → <To Team>: <what is asked>. Holds up: <what waits>.` or `- **Tells** · LOGOS → <To Team>: <what was done or found>.` The To Team is a Team, never a person or an agent; what is the Core lead's to decide goes to Core. A call is written once, here, and no Team above repeats it. A decision already in Darko's picker is not written as a call. The shape and its rules are `TEAMS/TEAM-LEAD.md`.
+
+| What the reads show | Mark | To |
+|---|---|---|
+| A change to a kind waiting for a look before it merges | Waits | Core: law waits for his look |
+| A new word in use on a page or in a build that LOGOS has not placed | Waits | Core, with a read of whether it fits a kind that exists |
+| A build that departs from what a kind says | Waits | The Team that built it (and Core, as its own call) |
+
+For example:
+
+```
+- **Waits** · LOGOS → Core: The sketch of LOGOS's parent structure waits for a read. Holds up: LOGOS's parent structure.
+- **Tells** · LOGOS → Core: Every new word used this week fits a kind that exists.
+```
 
 ## 4. Post it
 

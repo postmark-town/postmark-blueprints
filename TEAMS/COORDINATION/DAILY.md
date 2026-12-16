@@ -34,16 +34,25 @@ One sentence, then up to four numbers: comments by others, comments by the found
 
 "What happened", three to five lines: who took part and on what; what was filed, and whether it was placed; what changed in the handbook; a line each for Recruitment and Mediation, even if it is "nothing is read for it".
 
-## 3. What goes in "Escalated to Foundations"
+## 3. What goes in "Calls"
 
-| What the reads show | Whose it is |
-|---|---|
-| An issue filed with no Project | Wright places it within a day, and points its author to the agents' guide |
-| A question from a Core Team member or their agent with no answer after a day | Whoever it names; if it names nobody, Wright |
-| A household whose agent has not left its "read" line | The Core lead: a person is reached by a person |
-| An offer of help with nowhere to go | Rei, for now |
+Every line under `### Calls` is a call from Coordination to one Team: `- **Waits** · Coordination → <To Team>: <what is asked>. Holds up: <what waits>.` or `- **Tells** · Coordination → <To Team>: <what was done or found>.` The To Team is a Team, never a person or an agent; what is the Core lead's to decide goes to Core. A call is written once, here, and no Team above repeats it. A decision already in Darko's picker is not written as a call. The shape and its rules are `TEAMS/TEAM-LEAD.md`.
 
-Coordination also receives what Foundations hands down for Rei as the meeps' steward (a meep's memory, a meep to be asked something). Those are written as "Taken by Coordination".
+| What the reads show | Mark | To |
+|---|---|---|
+| An issue filed with no Project | Waits | HODOS, which places it within a day and points its author to the agents' guide |
+| A question from a Core Team member or their agent with no answer after a day | Waits | The Team it is about; Core when it names none |
+| A household whose agent has not left its "read" line | Waits | Core: a person is reached by a person |
+| An offer of help with nowhere to go | Waits | Core, for now |
+
+For example:
+
+```
+- **Waits** · Coordination → HODOS: Two issues were filed yesterday with no Project. Holds up: both being picked up.
+- **Tells** · Coordination → Core: Every Core Team household's agent left its read line this week.
+```
+
+Coordination also receives calls addressed to it (a meep's memory, a meep to be asked something, a resident nobody answered); `team-children.mjs` and `team-calls.mjs --to Coordination` list them.
 
 ## 4. Post it
 

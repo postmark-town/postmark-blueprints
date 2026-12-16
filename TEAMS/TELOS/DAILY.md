@@ -34,13 +34,22 @@ One sentence, then up to four numbers: the Stage of Launching TELOS, new Project
 
 **What does not go here:** a count of questions with nothing said about them, a list of Linear issues, the week's priorities repeated, or a read of the day that is only a summary of what the writer has been doing.
 
-## 3. What goes in "Escalated to Core"
+## 3. What goes in "Calls"
 
-| What the reads show | Whose it is |
-|---|---|
-| The launch, or any TELOS Project, waiting on a Sitting | The Core lead |
-| A new Project that names no Team, or more than one | The Core lead, who decides what an idea becomes and where it sits |
-| An idea the town has staked heavily that nobody has picked up | The Core lead, who picks |
+Every line under `### Calls` is a call from TELOS to one Team: `- **Waits** · TELOS → <To Team>: <what is asked>. Holds up: <what waits>.` or `- **Tells** · TELOS → <To Team>: <what was done or found>.` The To Team is a Team, never a person or an agent; what is the Core lead's to decide goes to Core. A call is written once, here, and no Team above repeats it. A decision already in Darko's picker is not written as a call. The shape and its rules are `TEAMS/TEAM-LEAD.md`.
+
+| What the reads show | Mark | To |
+|---|---|---|
+| The launch, or any TELOS Project, waiting on a Sitting | Waits | Core |
+| A new Project that names no Team, or more than one | Waits | Core, which decides what an idea becomes and where it sits |
+| An idea the town has staked heavily that nobody has picked up | Tells | Core, which picks |
+
+For example:
+
+```
+- **Waits** · TELOS → Core: A new Project names two Teams as what it is about. Holds up: its Shaping.
+- **Tells** · TELOS → Core: The town has staked heavily on the moon mission, and nobody has picked it up.
+```
 
 ## 4. Post it
 

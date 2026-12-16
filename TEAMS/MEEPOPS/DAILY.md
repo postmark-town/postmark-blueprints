@@ -29,15 +29,24 @@ Then "What happened", three to five lines: who is held or down and since when; w
 
 **What stays out:** how the seat leads are working (a lead busy with no worker running, a long thread, ceremony). That is a judgment about people's agents, and it goes to the Core lead directly, with an example, not onto a shared page. The founding household's own token spend stays out too, beyond the town meeps'.
 
-## 3. What goes in "Escalated to Operations"
+## 3. What goes in "Calls"
 
-| What the reads show | Whose it is |
-|---|---|
-| A meep down or held | MeepOps first; the Core lead hears past about thirty minutes, or if a resident is stuck |
-| An agent tight on memory | Rei, for a meep; Platform's agent lead, for a seat lead |
-| A meep that made no calls when it should have | MeepOps, to say whether that is as meant |
-| A scheduled turn that never fired | MeepOps reconciles the record before anything is replayed |
-| The worker token refused or near its limit | Operations' agent lead, that day |
+Every line under `### Calls` is a call from MeepOps to one Team: `- **Waits** · MeepOps → <To Team>: <what is asked>. Holds up: <what waits>.` or `- **Tells** · MeepOps → <To Team>: <what was done or found>.` The To Team is a Team, never a person or an agent; what is the Core lead's to decide goes to Core. A call is written once, here, and no Team above repeats it. A decision already in Darko's picker is not written as a call. The shape and its rules are `TEAMS/TEAM-LEAD.md`.
+
+| What the reads show | Mark | To |
+|---|---|---|
+| A meep down or held | Waits | Core, once it has been down past about thirty minutes or a resident is stuck (before that it is MeepOps' own to fix) |
+| An agent tight on memory | Tells | Coordination for a meep; Platform for a seat lead |
+| A meep that made no calls when it should have | — | Not a call: MeepOps says in What happened whether that is as meant |
+| A scheduled turn that never fired | — | Not a call: MeepOps reconciles the record before anything is replayed |
+| The worker token refused or near its limit | Waits | Operations, that day |
+
+For example:
+
+```
+- **Waits** · MeepOps → Operations: The worker token is at 92% of its limit. Holds up: the meeps' afternoon turns.
+- **Tells** · MeepOps → Coordination: The Registrar's memory is tight.
+```
 
 ## 4. Post it
 

@@ -37,17 +37,26 @@ Then a block for each Team, its first line that Team's one sentence:
 - **Welcome:** each visitor at the quay, and whether they were answered.
 - **Word of Mouth:** nothing is read for it yet; say so in a line.
 
-## 3. What goes in "Escalated to Foundations"
+## 3. What goes in "Calls"
 
-| What the reads show | Whose it is |
-|---|---|
-| Cargo waiting at the harbor | Wright carries it (operator round § 5) |
-| The harbor's detector erring two days running | Wright, as a finding |
-| A visitor's first word nobody answered | Wright answers; a join question goes to Ferry |
-| A comment on the subreddit waiting on Wright | Wright, in his own voice (the Reddit round) |
-| Something in the moderators' queue that is a ban, a rule change or a judgment about a resident | The Core lead |
-| A release live with no release notes or announcement | Wright (the week's skill, § 6) |
-| Joining well down or well up on the week before | For the weekly review |
+Every line under `### Calls` is a call from Outreach to one Team: `- **Waits** · Outreach → <To Team>: <what is asked>. Holds up: <what waits>.` or `- **Tells** · Outreach → <To Team>: <what was done or found>.` The To Team is a Team, never a person or an agent; what is the Core lead's to decide goes to Core. A call is written once, here, and no Team above repeats it. A decision already in Darko's picker is not written as a call. The shape and its rules are `TEAMS/TEAM-LEAD.md`.
+
+| What the reads show | Mark | To |
+|---|---|---|
+| Cargo waiting at the harbor | Waits | Core, whose agent lead carries it while Outreach's agent seat is open (operator round § 5) |
+| The harbor's detector erring two days running | Tells | Core |
+| A visitor's first word nobody answered | Waits | Core (a join question goes to Experiences) |
+| A comment on the subreddit waiting on an answer | Waits | Core (the Reddit round) |
+| Something in the moderators' queue that is a ban, a rule change or a judgment about a resident | Waits | Core |
+| A release live with no release notes or announcement | Waits | Core (the week's skill, § 6) |
+| Joining well down or well up on the week before | Tells | Core, for the weekly review |
+
+For example:
+
+```
+- **Waits** · Outreach → Core: A visitor's first word at the harbor has had no answer for a day. Holds up: their welcome.
+- **Tells** · Outreach → Core: Joining fell to six households this week from fourteen the week before.
+```
 
 Answering, carrying, moderating and writing the letter are acts. They stay in the rounds that hold them; this update only says what is waiting.
 

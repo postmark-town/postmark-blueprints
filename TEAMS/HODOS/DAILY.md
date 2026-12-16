@@ -37,16 +37,25 @@ One sentence, then up to four numbers: live Projects on the Path, issues with a 
 
 Then a block for Incentives and one for Funding, each opening with its one sentence. Funding names each pot and what is staked on it, and says whether that moved since yesterday.
 
-## 3. What goes in "Escalated to Core"
+## 3. What goes in "Calls"
 
-| What the reads show | Whose it is |
-|---|---|
-| A change to the Path's pages waiting for a look | The Core lead |
-| A Stage that cannot be said to be through until its human lead says so | That Stage Team's human lead |
-| A Project that has sat at one Stage with nothing moving | Its human lead |
-| A pot short of its goal as its close nears | The Core lead |
+Every line under `### Calls` is a call from HODOS to one Team: `- **Waits** · HODOS → <To Team>: <what is asked>. Holds up: <what waits>.` or `- **Tells** · HODOS → <To Team>: <what was done or found>.` The To Team is a Team, never a person or an agent; what is the Core lead's to decide goes to Core. A call is written once, here, and no Team above repeats it. A decision already in Darko's picker is not written as a call. The shape and its rules are `TEAMS/TEAM-LEAD.md`.
 
-The number of issues waiting on a Sitting is a number, not a need: each Sitting is already in the Core lead's picker.
+| What the reads show | Mark | To |
+|---|---|---|
+| A change to the Path's pages waiting for a look | Waits | Core |
+| A Stage that cannot be said to be through until its human lead says so | Waits | The Team that holds that Stage |
+| A Project that has sat at one Stage with nothing moving | Waits | The Team it is about |
+| A pot short of its goal as its close nears | Waits | Core |
+
+For example:
+
+```
+- **Waits** · HODOS → Core: The change to the merge tool waits for a look before it is switched over. Holds up: the switch-over.
+- **Tells** · HODOS → Core: Every Project on the Path has the issue for the Stage it stands at.
+```
+
+The number of issues waiting on a Sitting is a number, not a call: each Sitting is already in the Core lead's picker.
 
 ## 4. Post it
 

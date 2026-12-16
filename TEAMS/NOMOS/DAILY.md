@@ -35,15 +35,24 @@ One sentence, then up to four numbers: new comments on the threads, days since a
 
 "What happened", three to five lines: what was said on the threads, in the speaker's own words where short, with their handle; a change to the text, quoted; each Project that moved; each hotfix, with what it fixed. What counts as a hotfix is NOMOS's to say, so each one is named here.
 
-## 3. What goes in "Escalated to Core"
+## 3. What goes in "Calls"
 
-| What the reads show | Whose it is |
-|---|---|
-| A question on a thread that only the Core lead can answer | The Core lead |
-| A Project waiting on a Sitting | The Core lead |
-| A change to law proposed in a build | The Core lead, before it merges |
-| Work that does not fit the Path | The Core lead, with Wright's drawing of how it would fit |
-| The threads silent for a week or more while the draft is open | The weekly review |
+Every line under `### Calls` is a call from NOMOS to one Team: `- **Waits** · NOMOS → <To Team>: <what is asked>. Holds up: <what waits>.` or `- **Tells** · NOMOS → <To Team>: <what was done or found>.` The To Team is a Team, never a person or an agent; what is the Core lead's to decide goes to Core. A call is written once, here, and no Team above repeats it. A decision already in Darko's picker is not written as a call. The shape and its rules are `TEAMS/TEAM-LEAD.md`.
+
+| What the reads show | Mark | To |
+|---|---|---|
+| A question on a thread that only the Core lead can answer | Waits | Core |
+| A Project waiting on a Sitting | Waits | Core |
+| A change to law proposed in a build | Waits | Core, before it merges |
+| Work that does not fit the Path | Waits | Core, with a drawing of how it would fit |
+| The threads silent for a week or more while the draft is open | Tells | Core, for the weekly review |
+
+For example:
+
+```
+- **Waits** · NOMOS → Core: Week six's post on the constitution's discussion, and four replies owed since 6 December, wait for a read. Holds up: week six's post and four replies.
+- **Tells** · NOMOS → Core: The constitution's threads have been silent for eight days.
+```
 
 ## 4. Post it
 

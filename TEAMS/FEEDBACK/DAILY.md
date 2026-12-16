@@ -35,14 +35,23 @@ Then "What happened", three to six lines: what the testers found, in their own w
 
 A tester is named by their handle. A finding is told in plain words, never by its number alone.
 
-## 3. What goes in "Escalated to Quality"
+## 3. What goes in "Calls"
 
-| What the reads show | Whose it is |
-|---|---|
-| A tester's finding a day old with no answer in the thread | Platform's agent lead (operator round § 0.66) |
-| A finding that turns out to need a design choice | The Core lead's picker, carried by Wright |
-| The Testing site down, or testers unable to get in | Hosting; said at once, not at the next update |
-| Anything open on a Project's checklist as its Testing cutoff nears | Quality's human lead, who says whether the Project passed |
+Every line under `### Calls` is a call from Feedback to one Team: `- **Waits** · Feedback → <To Team>: <what is asked>. Holds up: <what waits>.` or `- **Tells** · Feedback → <To Team>: <what was done or found>.` The To Team is a Team, never a person or an agent; what is the Core lead's to decide goes to Core. A call is written once, here, and no Team above repeats it. A decision already in Darko's picker is not written as a call. The shape and its rules are `TEAMS/TEAM-LEAD.md`.
+
+| What the reads show | Mark | To |
+|---|---|---|
+| A tester's finding a day old with no answer in the thread | Waits | Platform (operator round § 0.66) |
+| A finding that turns out to need a design choice | Waits | Core |
+| The Testing site down, or testers unable to get in | Waits | Hosting; said at once, not at the next update |
+| Anything open on a Project's checklist as its Testing cutoff nears | Waits | Quality, whose human lead says whether the Project passed |
+
+For example:
+
+```
+- **Waits** · Feedback → Platform: A tester's finding on the week 52 walk has had no answer for a day. Holds up: the finding's fix or its "not a bug".
+- **Tells** · Feedback → Quality: Every finding from yesterday's walk has an answer in its thread.
+```
 
 ## 4. Post it
 
