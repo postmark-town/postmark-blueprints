@@ -51,7 +51,7 @@ For example:
 - **Tells** · Security → Core: The fallback drop folder can be read again.
 ```
 
-Health is `onTrack` when every place was read, `atRisk` when one could not be. It never reflects what was found.
+Health follows the rule in `TEAMS/TEAM-LEAD.md`: a place that could not be read is said as "not measured" in the update and does not make it at risk, and health never reflects what was found.
 
 ## 4. Post it
 

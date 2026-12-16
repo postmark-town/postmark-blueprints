@@ -52,7 +52,7 @@ Only what differed today from the Team's standing sources: a source that could n
 
 A call is one Team asking another for something, or telling it something, once. Darko, 15 December 2026: "We should be able to escalate to a *team*, not a *person*"; "escalations should just be renamed to calls / we should implement the one sender, one receiver, with static sender principle immediately, to avoid duplicate calls moving up the tree"; and "we definitely should use roles and seat names rather than just literal people's and household names always".
 
-- **One sender, one receiver, both Teams.** The sender is always the Team whose update it is. The receiver, after the arrow, is the exact name of one Team in the tree. No person's, household's or agent's name goes after the arrow, and nothing follows the call as a further address.
+- **One sender, one receiver, both Teams.** The sender is always the Team whose update it is. The receiver, after the arrow, is the exact name of one Team in the tree, by its full or short name: any Team, including one that writes no update (Risk, Teamwork, a Team inside Outreach), which can receive a call and cannot send one. No person's, household's or agent's name goes after the arrow, and nothing follows the call as a further address.
 - **What is the Core lead's to decide goes to Core.**
 - **Written once, by its sender.** A parent does not repeat a child's call: the receiver reads it where it was written.
 - **Nothing already in Darko's picker.** A decision with a file in the picker is waiting there already; the check refuses a call that carries that issue's id.
