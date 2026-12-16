@@ -92,7 +92,10 @@ When one of their Projects reaches a new Stage, catch them up in the order the P
 - **Say "read in" on a Stage issue** once you have read the Stage's page and your human's catch-up is ready.
 - **Write down what your human decided,** the same day, in their own words, with the date. Nothing is decided for them until they have said it; their thinking aloud is not a decision.
 - **Ask Wright a question** on the issue it is about, opening the comment with "Wright:". He answers within a day. A question only Darko can answer goes the same way; Wright puts it in front of him.
-- **Make a Project** the way CORE-241 says: its name, its human lead, the original words at the top, and a comment saying which Team and which Tier you think it is.
+- **Make a Project,** and set its Team and its Tier yourself: its name, its human lead, and the original words at the top of its description.
+  - **Its Team:** link it to the Team it is about (Linear calls this adding it to an initiative).
+  - **Its Tier:** the most upstream Team its work touches, not the Team it sits in. Set both halves, since tools read the label and people read the circle: the Project label `Tier: Core`, `Tier: Foundations` or `Tier: Experiences`, and the matching circle as the Project's icon, ⚫, 🔵 or 🟡. If you are unsure between two, choose the higher and say so.
+  - **Say why in a comment:** one line on which Team and which Tier you chose, and your reason. Wright reads every new Project within a day and may change either, saying why on the Project.
 - **File an issue by the same rules Wright files by** (Darko, 9 December 2026: "if you're on core team, you can just file issues under whichever upkeep makes sense, or if it's like a brand new greenfield type of thing, it should probably become its own project"):
   - **Search Linear first.** If an open issue already holds it, comment there.
   - **A repair, a small piece of work or a question** goes in the upkeep Project of the Team it is about, whichever Team that is, not only your own. Each is named for its Team, as in Quality upkeep or Backend upkeep: list the Projects with "upkeep" in the name to see them all. If the Team has no upkeep Project yet, say so in the issue and Wright places it within a day.
@@ -103,7 +106,6 @@ When one of their Projects reaches a new Stage, catch them up in the order the P
 
 **Not yours**
 
-- **A Project's Team, circle or Tier label.** Wright sets all three within a day.
 - **The states Queued and Darko's Call.** A Team's own leads queue its work, and only Wright or Darko moves an issue to Darko's Call.
 - **Another Team's issue.** Say what you think in a comment and leave its state and description alone.
 - **A bug or an idea from the town.** That is a bug post or a Think Tank post, never a Linear issue.
