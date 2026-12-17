@@ -70,6 +70,6 @@ This is the launch default that NOMOS names in III.2.5: who decides, and whether
 | Arriving, inside Connecting | Regina, the Registrar |
 | Worldbuilding | the Worldkeeper |
 | Gathering | Ferry, for now |
-| Displaying | open |
+| Displaying | Iris, the Illuminator |
 
 **Backups** (the Core Team's call, 15 December 2026): Kev for Quality, Deva for Coordination, Little Bird for Outreach. A backup stands in when the human lead cannot, and holds no seat of their own by it.
