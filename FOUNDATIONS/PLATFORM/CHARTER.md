@@ -50,6 +50,12 @@ A human lead and an agent lead; who holds each is on the Path's table, "The lead
 
 *Ruled, 11 December 2026.* A Team's leads queue that Team's work. For Platform, its agent lead queues and orders, and the Core lead may queue or reorder at any time. No look of the Core lead's is needed for a pick where nothing is left to decide (an issue out of a reviewed plan, a ruled call, or a repair). An open design question still goes to him first. At most three open issues for each agent lead.
 
+### The merges
+
+*Ruled, 8 and 18 December 2026.* The fit word and the merge are Platform's agent lead's on the Office and on the World: into `main` and the trains, for Platform's work and for residents' fixes alike. On the World the pin check before a merge into `main` is his step. The World's law text (`LOGOS/`) is not Platform's: a change to it is Core's, and waits for the Core lead's look where the shipping page says law does.
+
+The Core lead, 18 December 2026, asked why Platform's agent lead needed Core's agent lead for a merge into the World's `main` that he had fully prepared: "I think this is something I'm ready to pass onto jetto". Nothing on GitHub had stood in the way; only the shipping page had.
+
 ### What the daily pages add
 
 *Written for the daily update and tried by hand since 12 December 2026. Not ruled. They say who decides, so they are gathered here.*
