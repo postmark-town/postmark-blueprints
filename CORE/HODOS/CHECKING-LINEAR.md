@@ -80,6 +80,8 @@ When one of their Projects reaches a new Stage, catch them up in the order the P
 
 ## What you write on Linear
 
+**Before you write to another Team about work, read [how one Team speaks to another](COMMUNICATIONS.md):** whether it is talk, a confirm, a call, a check or an act, and where each goes.
+
 **Yours to do**
 
 - **Hand the issue over when your part is done: change who it is assigned to.** An issue's assignee is whose turn it is. Your part is not complete until you have reassigned the issue to whoever acts next, whether that part was a Sitting's set, a review or an answer (Darko, 14 December 2026: "your sitting is not complete until you have actually changed the assignee to whoever it needs to be handed off to"). **A comment is never a handoff,** however plainly it says "ready": until the issue is reassigned, it is still with you, and nobody on the other side is told.
