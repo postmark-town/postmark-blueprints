@@ -1,0 +1,46 @@
+# Hosting: charter (a first gathering)
+
+> **A draft on the Project's branch (Launching NOMOS).** Gathered on 17 December 2026 from what is already written about Hosting, so that it can be read in one place. Little is written about who decides. Each part says where it came from and whether the Core lead ruled it.
+
+Hosting is a Team inside [Operations](../CHARTER.md), under [Platform](../../CHARTER.md). It has no launch Project and no charter of its own; Platform's ruled charter covers it.
+
+## What Hosting is for
+
+*Its one line on Linear, quoted on Launching Platform's Shaping issue (CORE-251), "no charter":* the machines the town runs on: the box, dev and the Testing machine, services and timers, backups, certificates, capacity and cost.
+
+*Hosting's daily page, written for the daily update, tried by hand since 12 December 2026, not ruled:* "the box the town runs on, its domains, and the test sites." "The town down is TOP PRIORITY. It is said and worked the moment it is seen, never held for this update."
+
+## NOMOS: the outline
+
+- **Seats:** on the Path's table, ["The leads today"](https://github.com/postmark-town/postmark-blueprints/blob/project/creating-hodos/CORE/NOMOS/HODOS-THE-PATH.md#the-leads-today). Not copied here.
+- **What it decides:** nothing is written for Hosting alone.
+- **Ruled lines that bear on it,** in Platform's charter (9 December 2026): "A step on the box that rolls back cleanly. Told to the Core lead after." "A change to the release clocks or the Testing site. Told to Quality, whose testing week leans on them."
+- **From Operations' unreviewed copy:** "Anything that costs money is Funding's." "Anything about keys or access is Security's."
+
+## HODOS: the fill
+
+*Hosting's daily page, written for the daily update, tried by hand since 12 December 2026, not ruled.*
+
+- **It reads:** the town's health probes; how long the Office has been up, and its read workers; whether the Testing site answers; the mechanical round's checks on the town's machine. "For each alarm, read why before writing it down."
+- **Nothing on it names a weakness that is not yet closed;** that goes to the Core lead privately, and the line says "not measured".
+- **It sends:** to Operations, an alarm with no known cause, a service the machine runs that the repository does not list, a certificate near expiry, a test site that cannot be read; to Core, "A step on the box that destroys or rewrites data … whose go comes before it is run".
+- Other Teams send to Hosting, at once: the health probes not OK, a read worker down, a problem on the site's build (the building Teams' page); the Testing site down, or testers unable to get in (Feedback's page).
+
+*How the work was run on 12 December 2026 (the founding household's own tally of its rounds; it ages):* fifteen parts tagged to Hosting. Platform's agent lead's mechanical round reads the machine's checks twice a day; Core's agent lead acts on each alarm, and on launch day runs the checks of what differs between the repository and the machine.
+
+## How it is told
+
+Coordination's part: the shape of Hosting's daily and weekly updates. Drafts on Launching Coordination's branch.
+
+## Tested against the calls of 17 December 2026
+
+From [Hosting's cases](who-decides-cases.md).
+
+| The call | What is gathered above | Result |
+|---|---|---|
+| A one-time browser install on a town machine, so a weekly speed check can run (WLD-226) | Platform's ruled line: "A step on the box that rolls back cleanly. Told to the Core lead after." Nothing for Hosting alone. | Answered at Platform's level, silent at Hosting's. Sent to the Core lead anyway. The case reads it as Hosting's, decided, then said; read, not ruled. |
+
+## Not settled
+
+- **An owner's hands.** The case notes that today every install on a machine waits for the founding household's yes as the machine's owner. "Whether that stays is not a Team's question."
+- **The line between the two box rules.** Platform's ruled charter (a step that rolls back cleanly: decide it, then say it) and Hosting's daily page (a step that destroys or rewrites data: the Core lead's go first) leave a step that does neither unplaced. Platform's own daily page sends "a go on the box" to the Core lead (noted on [Platform's charter](../../CHARTER.md)).
