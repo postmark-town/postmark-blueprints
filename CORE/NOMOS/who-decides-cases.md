@@ -24,6 +24,10 @@ One case each time a decision is sent to someone, or sent on by them. It goes in
 
 Nothing about security or a person's private matters is written here.
 
+## Ruled for every Team
+
+- **An owner's hands.** Asking for an owner's hands is not asking for a decision. An act that an agent's own safety rules keep for its human (a download, a new account or key, a sign-in, a payment) needs that human's yes as the owner. The Team still decides whether it is wanted. (Darko, 17 December 2026: "all yeses", to this line as proposed.)
+
 ## The Teams with cases so far
 
 - [Backend (under Platform)](../../FOUNDATIONS/PLATFORM/BACKEND/who-decides-cases.md)

@@ -13,7 +13,11 @@ MeepOps is a Team inside [Operations](../CHARTER.md), under [Platform](../../CHA
 ## NOMOS: the outline
 
 - **Seats:** on the Path's table, ["The leads today"](https://github.com/postmark-town/postmark-blueprints/blob/project/creating-hodos/CORE/NOMOS/HODOS-THE-PATH.md#the-leads-today). Not copied here.
-- **What it decides:** nothing is written for MeepOps alone. Operations' unreviewed copy has "How the meeps are run and looked after" decided alone, and "A change to a meep goes through" the meeps' steward.
+- **What it decides.** *Ruled. Darko, 17 December 2026: "yes I agree that the 4 from batch one belong with the teams you mentioned", and, to the lines as proposed, "all yeses".*
+  - **Decide it:** whether a fault that everything recovered from is looked into.
+  - **Decide it, then say it:** what is done first when a meep is stuck or down, a restart of the meeps' server included. The meeps' steward is told before a turn is cut, and the Core lead after.
+  - A meep's runtime fault is MeepOps' to fix without the meeps' steward, because it is not a change to the meep. (The wording is Platform's agent lead's.)
+- **Before these, nothing was written for MeepOps alone.** Operations' unreviewed copy has "How the meeps are run and looked after" decided alone, and "A change to a meep goes through" the meeps' steward.
 - **Ruled line that bears on it,** in Platform's charter (9 December 2026): "How Platform runs itself: who the agent leads are, how work is briefed, staffed and reviewed, its tools and checks", decide it.
 
 ## HODOS: the fill
@@ -36,11 +40,10 @@ From [MeepOps' cases](who-decides-cases.md).
 
 | The call | What is gathered above | Result |
 |---|---|---|
-| Whether to find the cause of one crash of the founding household's desktop (POS-1581) | Platform's ruled "How Platform runs itself", decide it. The daily page: a fault is MeepOps' own to fix until it has lasted about thirty minutes or a resident is stuck. | Answered for the decision ("leave it unless it happens again" is MeepOps' alone). Silent on an owner's administrator hands, which the crash file would need. |
+| Whether to find the cause of one crash of the founding household's desktop (POS-1581) | Platform's ruled "How Platform runs itself", decide it. The daily page: a fault is MeepOps' own to fix until it has lasted about thirty minutes or a resident is stuck. | **Ruled on 17 December 2026:** MeepOps' to decide. Reading the crash file needs an owner's administrator hands, which is an ask for hands and not for a decision. |
 
-Not yet set beside it (named on [Platform's charter](../../CHARTER.md)): restarting the server the meeps run on to free a stuck meep, answered only by Operations' unreviewed "what is done first when something is down".
+Not yet set beside it (named on [Platform's charter](../../CHARTER.md)): restarting the server the meeps run on to free a stuck meep. It is now a ruled line above.
 
 ## Not settled
 
-- **An owner's hands.** Reading a crash file, an install, an access change: asking for them is not asking for a decision, and no line says so.
 - **Down and stuck.** Thirty minutes is the daily page's line, not a ruled one.

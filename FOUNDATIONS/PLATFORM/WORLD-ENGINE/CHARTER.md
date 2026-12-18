@@ -18,6 +18,18 @@ A human lead and an agent lead; on the Path's table, ["The leads today"](https:/
 
 ### What World Engine does with a decision
 
+*Ruled. Darko, 17 December 2026: "yes I agree that the 4 from batch one belong with the teams you mentioned", and, to the lines as proposed, "all yeses".*
+
+**Decide it, then say it:**
+
+- A repair that makes an earlier check refuse what a later check already refuses. Said to NOMOS when it is live, since a resident hears the no sooner.
+
+**When a fix is a rule** (the wording is Platform's agent lead's, offered the same evening): refusing earlier what a later check already refuses is a repair. Refusing what nothing refused before is a rule, and is NOMOS's.
+
+**Hand it on:**
+
+- A change one household asks for that would alter another household's ground: Mediation asks that household first. (His words on the case: "I think the answer to this is more a mediation thing".) The copy's line below, that anything changing what ground a household holds goes to a design Sitting, is kept for a change to who holds what ground.
+
 *Copied on 9 December 2026 from the page Postmark, Done Together. Never reviewed; the Core lead said on 14 December 2026 that these copies are stale. Written under the colours' older meaning. Kept so nothing is lost.*
 
 **Decided alone:**
@@ -58,11 +70,10 @@ From [World Engine's cases](who-decides-cases.md).
 
 | The call | What is gathered above | Result |
 |---|---|---|
-| The door and the settlement read a mark's parent from two places; the fix changes what a door refuses (POS-1196) | The copy: "How the engine, the kinds and the settlement's checks are built", decided alone. Platform's ruled lists: "A bug fix on the fix road", decide it; but also "A rule … : NOMOS". | Read two ways by two agent leads. The case reads it as World Engine's, decided, then said to NOMOS; read, not ruled. No page gives a test for "touches Core". |
+| The door and the settlement read a mark's parent from two places; the fix changes what a door refuses (POS-1196) | The copy: "How the engine, the kinds and the settlement's checks are built", decided alone. Platform's ruled lists: "A bug fix on the fix road", decide it; but also "A rule … : NOMOS". | Read two ways by two agent leads. **Ruled on 17 December 2026:** World Engine's, decided, then said to NOMOS; the line and the test for when a fix is a rule are now in the lists above. |
 | A household's small stream would lower its neighbour's ground (POS-1494, sent on) | The copy: "Anything that changes what ground a household holds goes to a design Sitting." | **Ruled otherwise** by the Core lead that day: Mediation asks the neighbour. See [Mediation's cases](../../COORDINATION/MEDIATION/who-decides-cases.md). |
 
 ## Not settled
 
-- **When a fix is a rule.** Nothing says how World Engine's agent lead tells a repair from a change to what the town allows.
-- **Ground.** The copy sends a change to a household's ground to a design Sitting; the ruling of 17 December 2026 sent one such case to Mediation. The Worldkeeper's round also mediates between households in ground conflicts (on the Core lead's word of 9 October 2026, as the round says). Three places speak of the same thing.
+- **Ground.** The copy sends a change to a household's ground to a design Sitting; the ruling of 17 December 2026 sent one such case to Mediation. The Worldkeeper's round also mediates between households in ground conflicts (on the Core lead's word of 9 October 2026, as the round says). Three places speak of the same thing. The ruled line above places the first two; how the Worldkeeper's mediating sits beside Mediation's is not said.
 - **The copy's "needs a ruling first" lines** predate the three verbs and have not been redrawn.

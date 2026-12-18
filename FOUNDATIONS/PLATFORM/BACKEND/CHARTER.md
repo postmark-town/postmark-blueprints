@@ -18,6 +18,12 @@ A human lead and an agent lead; on the Path's table, ["The leads today"](https:/
 
 ### What Backend does with a decision
 
+*Ruled. Darko, 17 December 2026: "yes I agree that the 4 from batch one belong with the teams you mentioned", and, to the lines as proposed, "all yeses".*
+
+**Decide it, then say it:**
+
+- A change that only helps the office see itself (a name on a connection, a line in a log), with no resident data in it and undone by a reload. Said to Platform.
+
 *Copied on 9 December 2026 from the page Postmark, Done Together. Never reviewed; the Core lead said on 14 December 2026 that these copies are stale. Written under the colours' older meaning ("decided alone" and "needs a ruling first"), not the three verbs. Kept so nothing is lost.*
 
 **Decided alone:**
@@ -55,7 +61,7 @@ From [Backend's cases](who-decides-cases.md).
 
 | The call | What is gathered above | Result |
 |---|---|---|
-| Naming which part of the office holds a database connection idle (POS-1098) | The unreviewed copy: "How the office, its doors and the store are built and tested", decided alone. Platform's ruled lists: "How Platform runs itself … its tools and checks", decide it. | Already answered, by the copy and by Platform's ruled lists. Sent to the Core lead anyway. The case reads it as Backend's agent lead's, decided, then said to Platform; read, not ruled. |
+| Naming which part of the office holds a database connection idle (POS-1098) | The unreviewed copy: "How the office, its doors and the store are built and tested", decided alone. Platform's ruled lists: "How Platform runs itself … its tools and checks", decide it. | Already answered, by the copy and by Platform's ruled lists. Sent to the Core lead anyway. **Ruled on 17 December 2026:** Backend's, decided, then said to Platform; the line is now in the lists above. |
 
 ## Not settled
 
