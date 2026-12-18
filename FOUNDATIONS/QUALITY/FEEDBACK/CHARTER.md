@@ -18,6 +18,12 @@ On the Path's table, ["The leads today"](https://github.com/postmark-town/postma
 
 ### What Feedback does with a decision
 
+*Ruled. Darko, 17 December 2026, on a call about the Testing site having nowhere to store pictures (POS-1374), to the read that it was Quality's to decide and to this line as proposed: "5 agreed".*
+
+**Decide it:**
+
+- What the Testing site must be able to do for a week's checklist to be walked. Asked of Platform to build, and of the owner where it needs an owner's hands.
+
 *The copied lists, 9 December 2026, never reviewed, stale, under the colours' older meaning. Kept so nothing is lost. What a lead of Quality's Teams decides is shaped at Launching Quality's own Shaping (the Core lead, 15 December 2026).*
 
 - **Decided alone:** how a week of testing is run: the checklist, who tries what, where findings go; whether a finding blocks the release.
