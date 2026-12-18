@@ -65,7 +65,7 @@ Addressed to Platform's agent lead, and settled by it:
 Carried up, not settled by Platform:
 
 - a build in review that is money, law or a Core text, or cannot be undone: to Core, for its look;
-- a go on the box: to the Core lead. (**This differs from the ruled line above,** where a step on the box that rolls back cleanly is decided, then said.)
+- ~~a go on the box: to the Core lead~~ **Struck on 17 December 2026** (Darko: "all yeses"): the ruled line above holds, and a step on the box that rolls back cleanly is decided, then said. A step that destroys or rewrites data keeps the Core lead's go first.
 - the newest settlement more than 13 hours old, or the Office serving an older law: to Core, at once;
 - the sentinel not OK, a read worker down, a problem on the site's build: to Hosting, at once.
 
@@ -106,11 +106,11 @@ Each call that reached the Core lead that day, set beside the ruled lists above.
 
 | The call | What the charter already says | Result |
 |---|---|---|
-| Name which part of the office holds a connection idle (Backend, POS-1098) | "How Platform runs itself … its tools and checks": decide it. The log setting is "a step on the box that rolls back cleanly": decide it, then say it. | Already answered. Asked anyway. |
-| A one-time, removable install on a town machine (Hosting, WLD-226) | "A step on the box that rolls back cleanly. Told to the Core lead after." | Already answered. Asked anyway. |
-| Whether to look for the cause of one crash (MeepOps, POS-1581) | "How Platform runs itself": decide it. | Answered for the decision. Silent on an owner's administrator hands. |
-| Restart the server the meeps run on, to free a stuck meep (MeepOps) | Operations' unreviewed list: "what is done first when something is down", decided alone. | Answered only by an unreviewed line. Asked anyway. |
-| Make the door refuse what the settlement already refuses (World Engine, POS-1196) | "A bug fix on the fix road, merged on review": decide it. But also "a rule … : NOMOS". | Read two ways by two agent leads. No test says when a fix is a rule. |
+| Name which part of the office holds a connection idle (Backend, POS-1098) | "How Platform runs itself … its tools and checks": decide it. The log setting is "a step on the box that rolls back cleanly": decide it, then say it. | Already answered. Asked anyway. **Ruled on 17 December 2026: Backend's.** |
+| A one-time, removable install on a town machine (Hosting, WLD-226) | "A step on the box that rolls back cleanly. Told to the Core lead after." | Already answered. Asked anyway. **Ruled on 17 December 2026: Hosting's;** the download still needs the machine's owner's yes. |
+| Whether to look for the cause of one crash (MeepOps, POS-1581) | "How Platform runs itself": decide it. | **Ruled on 17 December 2026: MeepOps'.** An owner's hands are an ask for hands, not for a decision. |
+| Restart the server the meeps run on, to free a stuck meep (MeepOps) | Operations' unreviewed list: "what is done first when something is down", decided alone. | **Ruled on 17 December 2026:** MeepOps decides what is done first when a meep is stuck or down, then says it. |
+| Make the door refuse what the settlement already refuses (World Engine, POS-1196) | "A bug fix on the fix road, merged on review": decide it. But also "a rule … : NOMOS". | **Ruled on 17 December 2026: World Engine's,** with a test for when a fix is a rule (in [World Engine's charter](WORLD-ENGINE/CHARTER.md)). |
 | A household's stream would lower a neighbour's ground (World Engine, POS-1494) | World Engine's unreviewed list sends "anything that changes what ground a household holds" to a design Sitting. | **Ruled otherwise** by the Core lead that day: Mediation asks the neighbour. See [Mediation's cases](../COORDINATION/MEDIATION/who-decides-cases.md). |
 | Who holds a release's Testing Stage (POS-1428) | "What a tester must walk: Quality." "A change to … the Testing site. Told to Quality." | Agrees with the split Platform's agent lead proposed. Open. |
 
@@ -119,7 +119,5 @@ Not yet set beside it: Platform's agent lead's session not hearing its Discord r
 ## Not settled
 
 - **Four of these calls were already answered by a ruled line, and were asked anyway.** The charter lived on a Linear issue, not where an agent lead reads before deciding.
-- **When a fix is a rule.** Nothing says how an agent lead tells a repair from a change to what the town allows.
-- **An owner's hands.** Administrator rights on a machine, an install, an access change: asking for them is not asking for a decision, and no line says so.
 - **Inside Platform.** What the agent lead of a Team under Platform decides without Platform's agent lead, or without its human lead, is written only in the unreviewed lists.
-- **The two box lines disagree** (the ruled charter, and the daily page).
+- **Ruled on 17 December 2026, and written into the Teams' own charters:** when a fix is a rule ([World Engine](WORLD-ENGINE/CHARTER.md)); an owner's hands ([the front page](../../CORE/NOMOS/who-decides-cases.md)); the two box lines ([Hosting](OPERATIONS/HOSTING/CHARTER.md)). The daily pages on Launching Coordination's branch have not been changed to match.

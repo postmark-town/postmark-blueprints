@@ -6,4 +6,4 @@
 - Sent to: the Core lead. Should go to: Hosting, asked by World Engine.
 - Which: Hosting decides it, then says it.
 - If crossed: one package on one machine, removed with one command. Soft.
-- By whose word: read, not ruled. **Open beneath it:** today every install on a machine waits for the founding household's yes as the machine's owner. Whether that stays is not a Team's question.
+- By whose word: **ruled.** Darko, 17 December 2026: "yes I agree that the 4 from batch one belong with the teams you mentioned", and, to the lines as proposed, "all yeses". The download itself still needs the machine's owner's yes: an owner's hands, not a decision.
