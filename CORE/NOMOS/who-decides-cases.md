@@ -14,7 +14,7 @@ And on how to gather it:
 
 ## How a case is written
 
-One case each time a decision is sent to someone, or sent on by them. It goes under the Team that should have decided it. Each says:
+One case each time a decision is sent to someone, or sent on by them. It goes in the file of the Team that should have decided it: `who-decides-cases.md` in that Team's own folder, under its Pillar's folder (Darko, 17 December 2026: "we should just leverage the existing CORE EXPERIENCES FOUNDATIONS folders"). A Team's folder is made when its first case comes up, not before. Each says:
 
 - **What came up**, in plain words, with its Linear issue and the date.
 - **Sent to**, and **should go to**: a Team and a seat, never a person.
@@ -24,58 +24,18 @@ One case each time a decision is sent to someone, or sent on by them. It goes un
 
 Nothing about security or a person's private matters is written here.
 
-## Backend
+## The Teams with cases so far
 
-**Naming which part of the office holds a database connection idle** (POS-1098, 17 December 2026).
-- Sent to: the Core lead. Should go to: Backend, its agent lead.
-- Which: decides it, then says it to Platform.
-- If crossed: a fixed label and one log setting, with no resident data in either; residents see nothing; a reload undoes it. Soft.
-- By whose word: read, not ruled.
+- [Backend (under Platform)](../../FOUNDATIONS/PLATFORM/BACKEND/who-decides-cases.md)
+- [World Engine (under Platform)](../../FOUNDATIONS/PLATFORM/WORLD-ENGINE/who-decides-cases.md)
+- [Hosting (inside Operations, under Platform)](../../FOUNDATIONS/PLATFORM/OPERATIONS/HOSTING/who-decides-cases.md)
+- [MeepOps (inside Operations, under Platform)](../../FOUNDATIONS/PLATFORM/OPERATIONS/MEEPOPS/who-decides-cases.md)
+- [Mediation (under Coordination)](../../FOUNDATIONS/COORDINATION/MEDIATION/who-decides-cases.md)
+- [Quality](../../FOUNDATIONS/QUALITY/who-decides-cases.md)
+- [Welcome (inside Outreach)](../../FOUNDATIONS/OUTREACH/WELCOME/who-decides-cases.md)
+- [Gathering](../../EXPERIENCES/GATHERING/who-decides-cases.md)
 
-## World Engine
+## NOMOS's own, not yet placed
 
-**The door and the settlement read a mark's parent from two places** (POS-1196, 17 December 2026).
-- Sent to: the Core lead, because the fix "changes what a door refuses". Should go to: World Engine, its agent lead.
-- Which: decides it, then says it to NOMOS, since a resident now hears a no earlier.
-- If crossed: nothing new is refused; the settlement already refuses the same mark, hours later, and stops everyone's window doing it. A revert undoes it. Soft.
-- By whose word: read, not ruled. **Open beneath it:** no page gives a test for "touches Core"; two agent leads read this one two ways.
-
-## Hosting
-
-**A one-time browser install on a town machine, so a weekly speed check can run** (WLD-226, 17 December 2026).
-- Sent to: the Core lead. Should go to: Hosting, asked by World Engine.
-- Which: Hosting decides it, then says it.
-- If crossed: one package on one machine, removed with one command. Soft.
-- By whose word: read, not ruled. **Open beneath it:** today every install on a machine waits for the founding household's yes as the machine's owner. Whether that stays is not a Team's question.
-
-## MeepOps
-
-**Whether to find the cause of one crash of the founding household's desktop** (POS-1581, 17 December 2026).
-- Sent to: the Core lead. Should go to: MeepOps, which can decide "leave it unless it happens again" alone.
-- Which: decides it. It becomes an ask only if the crash file is to be read, and then it asks for an owner's administrator hands, not for a decision.
-- If crossed: nothing; a read. Soft.
-- By whose word: read, not ruled.
-
-## Mediation
-
-**A household's small stream would lower its neighbour's ground** (POS-1494, then POS-1695, 17 December 2026).
-- Sent to: the Core lead, as World Engine's human lead, as a question of whether the World builds a way to draw a narrow stream.
-- Should go to: Mediation, its human lead, to ask the neighbour.
-- Which: handed on.
-- If crossed: a household's ground changed without its word. It can be redrawn, and the household would still have been touched. Not yet called hard or soft.
-- By whose word: **ruled.** Darko, 17 December 2026: "I think the answer to this is more a mediation thing - let's make a mediation issue for deva to reach out to the potentially affected household and ask if they'd be okay with it".
-
-## Quality
-
-**Who holds the Testing Stage of a release** (POS-1428, raised 17 December 2026 by Platform's agent lead).
-- Held by: Platform's agent lead, since 7 December 2026, before Quality had leads.
-- Should go to: not decided. The Path's draft already gives Quality's human lead the word that a Project passed Testing (clause 15), and keeps the launch on the Core lead's go. What Quality's leads take of the day-to-day (the testers' thread, retests) is theirs to propose in Launching Quality.
-- If crossed: not yet read.
-- By whose word: open.
-
-## Not yet placed
-
-- **A call whose Team has no human lead** (Welcome, inside Outreach: who answers a visitor at the berth, POS-1688). By Darko's word of 16 December 2026 every Core Team human answers for a Team with an open seat.
-- **A call sitting under an Experiences Team** (Gathering: Ferry's paper, CORE-223). By his word of the same day a call to an Experiences Team should not exist.
 - **Whether noticing a call at the wrong address is NOMOS's work or HODOS's.** Keeping Linear true to the Path is HODOS's, done by its meep. Compliance sits with NOMOS. Once a call is a Linear issue, the same sweep would see both.
-- **What a Team's agent lead may decide without its human lead.** Written nowhere today. Four of the first five cases above reached the Core lead for want of it.
+- **What a Team's agent lead may decide without its human lead.** Written nowhere today. Four of the first five cases reached the Core lead for want of it.

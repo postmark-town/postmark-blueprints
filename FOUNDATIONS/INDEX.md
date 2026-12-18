@@ -2,4 +2,12 @@
 
 *What keeps the town sound and running: Platform, Coordination, Quality and Outreach.*
 
-Nothing is kept here yet.
+Each Team's folder is made when something of its own is first kept here.
+
+- [`PLATFORM/BACKEND/who-decides-cases.md`](PLATFORM/BACKEND/who-decides-cases.md): Backend, under Platform: who decides, the cases so far (a draft record, Launching NOMOS).
+- [`PLATFORM/WORLD-ENGINE/who-decides-cases.md`](PLATFORM/WORLD-ENGINE/who-decides-cases.md): World Engine, under Platform: who decides, the cases so far (a draft record, Launching NOMOS).
+- [`PLATFORM/OPERATIONS/HOSTING/who-decides-cases.md`](PLATFORM/OPERATIONS/HOSTING/who-decides-cases.md): Hosting, inside Operations, under Platform: who decides, the cases so far (a draft record, Launching NOMOS).
+- [`PLATFORM/OPERATIONS/MEEPOPS/who-decides-cases.md`](PLATFORM/OPERATIONS/MEEPOPS/who-decides-cases.md): MeepOps, inside Operations, under Platform: who decides, the cases so far (a draft record, Launching NOMOS).
+- [`COORDINATION/MEDIATION/who-decides-cases.md`](COORDINATION/MEDIATION/who-decides-cases.md): Mediation, under Coordination: who decides, the cases so far (a draft record, Launching NOMOS).
+- [`QUALITY/who-decides-cases.md`](QUALITY/who-decides-cases.md): Quality: who decides, the cases so far (a draft record, Launching NOMOS).
+- [`OUTREACH/WELCOME/who-decides-cases.md`](OUTREACH/WELCOME/who-decides-cases.md): Welcome, inside Outreach: who decides, the cases so far (a draft record, Launching NOMOS).
