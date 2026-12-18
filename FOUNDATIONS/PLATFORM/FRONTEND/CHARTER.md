@@ -18,6 +18,12 @@ A human lead and an agent lead; on the Path's table, ["The leads today"](https:/
 
 ### What Frontend does with a decision
 
+*Ruled. Darko, 17 December 2026, on a call about where a small panel sits on a phone (UI-88), to the read that it was Frontend's and to this line as proposed: "3 agreed".*
+
+**Decide it, then say it:**
+
+- Layout where a design already seen cannot be met as worded, such as at a phone's width. Said with a picture on the week's ship page.
+
 *Copied on 9 December 2026 from the page Postmark, Done Together. Never reviewed; the Core lead said on 14 December 2026 that these copies are stale. Written under the colours' older meaning. Kept so nothing is lost.*
 
 **Decided alone:**
