@@ -67,3 +67,10 @@ Coordination's part: the shape of TELOS's daily update, where it is posted and w
 - **The ruled charter's link to Why Postmark** points at its old address (`NOMOS/WHY-POSTMARK.md`); it now lives in this folder.
 - **Launching TELOS's other Lenses.** Its Shaping issue says only the TELOS and NOMOS Lenses were held on 9 December 2026, as a backfill; HODOS and LOGOS "are added here when they are".
 - **Who picks.** The Path's draft gives the picking up of ideas, and what one becomes, to the founding household (clauses 7 and 8), and HODOS's ruled charter holds both. TELOS's ruled charter holds "what it does next, and in what order". Where one ends and the other begins is not written.
+
+## Ruled on 17 December 2026 (the town's paper)
+
+*Darko, 17 December 2026, on two calls about Ferry's Daily becoming the town's paper (CORE-223): "I think it's a telos thing because it's a surface that represents our town"; "I'm fine with votes being on ferry's daily"; and, to the lines as proposed, "Lines are good".*
+
+- **The paper's Project sits under TELOS,** at the Core Tier. It was under Gathering until that evening.
+- **Hand it on:** anything the paper prints that could steer an open vote: NOMOS. (Proposed under Gathering, before he placed the paper here.) NOMOS's answer for a vote's running count, the same evening: it may be printed.

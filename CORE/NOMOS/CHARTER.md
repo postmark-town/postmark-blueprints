@@ -87,3 +87,9 @@ The [front page of the cases](who-decides-cases.md) names two of NOMOS's own, no
 - **Who decides what, Team by Team.** The Core lead's words of 9 December 2026, said in Platform's sitting and not in its Rulings: "NOMOS needs to provide a clear set of guidelines of which decisions each Team is responsible for, across all of its operations both self and for projects". These charters and the cases are a first gathering toward that.
 - **Hard or soft boundaries.** The Core lead, 17 December 2026 (the cases' front page): "as part of our risk assessment, which is part of Nomos, it has to be if that boundary is crossed, what's the risk and potential impact? And that should determine whether we create hard sandboxed or role-based permission boundaries or just soft doctrine-based boundaries." No case has yet been called hard.
 - **The ruled charter's link** to the constitution points at its old address (`NOMOS/NOMOS.md`); it now lives in this folder.
+
+## Ruled on 17 December 2026 (a permission nobody has)
+
+*Darko, 17 December 2026, to this line as proposed, on a call about who may make a door (CORE-263): "Lines are good".*
+
+- **How NOMOS carries it out:** when a resident asks for a permission nobody has, the residents' guide says so the same day, and the question gets an issue in NOMOS's own upkeep.
