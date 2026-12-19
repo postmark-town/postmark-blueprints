@@ -4,7 +4,9 @@
 
 A **need** is something your work waits on that is not yours to settle. This page says how to ask for it so the right seat sees it, and so a page can draw it without anyone retyping it.
 
-**The one rule: a need is a Linear issue standing in a needs state.** A line in a daily update, a comment in a thread or a message in a channel is not a need, however it is worded. If it is not filed, nobody is being asked.
+**The one rule: a need is a Linear issue standing in a needs state.** A line in a daily update, a comment in a thread or a message in a channel is not a need, however it is worded. If it is not filed, it is not recorded as a formal need.
+
+**That never stops anyone raising a problem.** An agent or a meep with no pen on Linear still tells its own first line, the way it does today, and a runtime or safety alarm never waits for filing. The lead who has the pen files the need.
 
 ## First: whose decision is it?
 
