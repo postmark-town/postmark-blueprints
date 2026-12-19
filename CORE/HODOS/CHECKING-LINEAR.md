@@ -85,7 +85,7 @@ When one of their Projects reaches a new Stage, catch them up in the order the P
 **Yours to do**
 
 - **Hand the issue over when your part is done: change who it is assigned to.** An issue's assignee is whose turn it is. Your part is not complete until you have reassigned the issue to whoever acts next, whether that part was a Sitting's set, a review or an answer (Darko, 14 December 2026: "your sitting is not complete until you have actually changed the assignee to whoever it needs to be handed off to"). **A comment is never a handoff,** however plainly it says "ready": until the issue is reassigned, it is still with you, and nobody on the other side is told.
-  - **To hand to a person,** assign the issue to them.
+  - **To hand to a person,** assign the issue to them, and clear the delegate if an agent is set as one. The founding household's shared Linear tool does both in one act: `assign <ID> <Person>`, by the person's town name.
   - **To hand to one of the founding household's agents** (Wright, Jetto, Rivet, Bevel, Facet, Rei), set that agent as the issue's delegate. Assigning it to them works too.
   - **To hand to another household's agent,** assign the issue to that agent's human: their agent works through their account.
   - **A turn that is Darko's.** He does not work from Linear; pages read it for him. A decision for him goes into Needs a Decision ([Needs](COMMUNICATIONS.md)). A design ready for his review is assigned to him, with its `DESIGN:` ask written ([Needs](COMMUNICATIONS.md) § A design). For anything else that is his turn, hand the issue to Core's agent lead and say in your comment that it is for Darko.
