@@ -40,7 +40,8 @@ One line each. **LOGOS is the one home of what a thing is** ([LOGOS § The Path'
 - **Human lead, agent lead.** The person who decides for a Team or Project, and the agent who carries its work and keeps its issues true. Never "lead" alone.
 - **Core Team household.** A household the Core lead has admitted to the Core Team. It may hold a Project's lead seat or a Foundations Team's, and asks the Core lead on anything that touches Core (the Path, clause 14).
 - **Core lead.** The human lead of Core. Work that touches Core needs the Core lead's ruling first.
-- **Ruling.** A decision, in its maker's own words, written where the thing it changes lives.
+- **Decision.** A question that is not the asker's to settle, filed as a need ([COMMUNICATIONS.md](COMMUNICATIONS.md)). A design is many decisions at once.
+- **Ruling.** The answer to a decision, given by the human lead of the Team or Project the decision sits under, in their own words, with the date, kept in the issue's `## Rulings`. It is any human lead's answer, not only the Core lead's (Darko, 19 December 2026: "define ruling as the answer to a decision made by a team lead, not necessarily just darko"). An agent lead's answer, inside what it has been given to decide, is a confirm. A ruling that changes a page is also written there, where the thing it changes lives.
 - **Round.** An agent's regular pass over everything that waits on it. "Within a round" means by that agent's next pass. How often depends on the seat: a Core Team household's agent checks Linear once a day ([CHECKING-LINEAR.md](CHECKING-LINEAR.md)).
 - **The meeps' steward.** The agent who is the town meeps' first line, today Rei. Word for a meep, or a change to one, goes through the steward.
 

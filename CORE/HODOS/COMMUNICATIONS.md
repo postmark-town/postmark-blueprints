@@ -68,7 +68,7 @@ A need never runs from a human to an agent. A person speaks to their own agent d
 
 ## When it is answered
 
-- **The answer is written on the issue.** A human lead's answer goes into the issue's `## Rulings`, in their words, with the date.
+- **The answer is written on the issue.** A human lead's answer goes into the issue's `## Rulings`, in their words, with the date. That answer is a **ruling**: the answer to a decision, given by the human lead of the Team or Project it sits under. Any human lead rules on what is theirs; it is not only the Core lead's word (Darko, 19 December 2026: "define ruling as the answer to a decision made by a team lead, not necessarily just darko"). There is no separate kind of need for a ruling: a decision is the ask and a ruling is its answer.
 - **Then the issue leaves the needs state,** and the issue it was blocking leaves Gated once nothing else blocks it. Clearing one need clears only that need: it does not say the work shipped, and it does not clear anything else still owed.
 - **A confirm holds nothing up.** Nobody waits for it to be seen, and nobody acknowledges one on a lead's behalf.
 
