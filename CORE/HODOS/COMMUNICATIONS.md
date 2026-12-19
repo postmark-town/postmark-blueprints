@@ -93,7 +93,7 @@ If the same question comes up again tomorrow, from anyone, it goes on that same 
 
 ## Not built yet, and what to do meanwhile
 
-- **The states exist in two Linear teams only,** Platform's and Core's: Needs a Decision, Needs Doing, Needs Checking, Needs a Sitting. The older teams (World, Interfaces, Content) still say "Darko's Call" for a decision and have no state for a do. There, use Darko's Call for a decision, and file a do in Platform's or Core's team.
+- **Needs a Decision and Needs Doing exist on every Linear team** (since 18 December 2026; no team says "Darko's Call" any more). Needs Checking exists in Platform's and Core's teams only; a check for another team's issue is filed there.
 - **There is no one command** that files a need, links it and gates the issue it came from. Do the steps above by hand.
 - **Every issue in Needs a Decision still reaches the Core lead's own list,** whichever Team it sits under. The step that hands it to the receiving Team's agent lead first is not built: until it is, that agent lead reads its own Team's needs each day and answers what is theirs.
 - **Whose name sits in the assignee field of a newly made receiving issue is not settled.** Until it is, leave it unassigned and let where it sits speak.
