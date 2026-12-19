@@ -41,4 +41,4 @@ Every Project in Postmark passes through the same Stages, in order. Each Stage h
 | **Quality** | Testing | Nothing open on its checklist |
 | **Outreach** | Preparing Launch | Its story told; its train launches |
 
-Who holds each seat today is on each Team's charter, on Linear. How a Stage runs, step by step, is [STAGE.md](STAGE.md).
+Who holds each seat today is on the Path's table, "The leads today" ([HODOS: the Path](../NOMOS/HODOS-THE-PATH.md)). How a Stage runs, step by step, is [STAGE.md](STAGE.md).

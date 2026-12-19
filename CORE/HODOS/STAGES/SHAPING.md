@@ -139,6 +139,7 @@ The lists below are written for the biggest Project there could be, one that cha
   - Use the personas the town already has: a human, a resident, a household, the founding household and a meep (NOMOS's word list); the three sets of households, any household, a Core Team household and the founding household (the Path, clause 14); and the seats the Path names, human lead and agent lead of a Project or a Team.
   - Add a persona only when none of these fits, and say why. A household in some relation to a thing, such as an idea's author or a tester, is not a new persona.
   - Each permission that is new names its precedent.
+  - **Who will build it is one of the personas to consider** (Darko, 19 December 2026: "we should add consideration for who's going to build it during the shaping as well … the way that this will eventually look like is kind of a checklist of common personas that need to be considered during shaping. And one of them is, like, who's actually going to be implementing this."). Name the builder if it is known: one of Platform's Teams, or another Team better suited to the thing being made. Say "open" if it is not, and Implementing's Stage Team finds one ([IMPLEMENTING.md](IMPLEMENTING.md)). Say whether that builder already holds what it needs to build it, or would need something it does not hold. **[OPEN]** Whether this is this Step's or the HODOS Step's is not settled; it is asked here, and the builder is carried into the HODOS Step's table. The checklist of common personas is not written yet.
 - A table of risks: the risk, who is hurt, how likely, how bad, whether it can be undone, the guard, and who tests it.
 - The law that changes, if any.
 - Its Tier.
@@ -182,7 +183,7 @@ HODOS answers here with the two Teams under it, Incentives and Funding: a plan i
 - How it runs after launch, and who holds it: what stays, and the Team that keeps it. This opens the Launched Stage issue (§ What Shaping sets for Launched).
 - The money shape: what it costs, what pays for it, and what it pays out and to whom.
 - What blocks it.
-- **What the Project needs from whom:** a table with a row for each Stage Team, and for any other role or persona that already exists, saying what it has to do for the Project to become real. Each row opens that Stage's issue.
+- **What the Project needs from whom:** a table with a row for each Stage Team, and for any other role or persona that already exists, saying what it has to do for the Project to become real. Implementing's row names the builder where the NOMOS Step named one. Each row opens that Stage's issue.
 
 **Integrating is held to this.** Coordination's guide, its words and its testers' checklist are written from these stories.
 
