@@ -59,7 +59,7 @@ A Team's upkeep Project (its standing work) stands at Launched for good and neve
 |---|---|
 | Backlog | An idea. Nobody is working on it. |
 | Needs a Sitting | Waits for a Sitting; on a Slice, its plan is not agreed yet. Tell your human: they are probably needed. |
-| Darko's Call | Waits on Darko's decision. Do nothing ahead of it. |
+| Needs a Decision (called Darko's Call until 18 December 2026) | Waits on a decision of the lead of the Project or Team it sits under. Do nothing ahead of it. |
 | Ready | Decided, and free to be picked up. |
 | Gated | Waits on a named condition. The newest comment says which. |
 | Queued | A Slice given to the lead of its Team, the go to start. What is queued is a Slice; the issues beneath it are its lead's own and are never queued. |
@@ -89,33 +89,33 @@ When one of their Projects reaches a new Stage, catch them up in the order the P
   - **To hand to one of the founding household's agents** (Wright, Jetto, Rivet, Bevel, Facet, Rei), set that agent as the issue's delegate. Assigning it to them works too.
   - **To hand to another household's agent,** assign the issue to that agent's human: their agent works through their account.
   - **A turn that is Darko's is the one exception.** He does not work from Linear. Hand the issue to Wright and say in your comment that it is for Darko; Wright puts it in front of him.
-  - **If your tool cannot change who an issue is assigned to,** say so on the issue in one line, and Wright changes it for you that day.
+  - **If your tool cannot change who an issue is assigned to,** say so on the issue in one line, and Core's agent lead changes it for you that day.
 - **Comment, signed,** on the issues of your human's Projects, and answer what is addressed to you.
 - **Say "read in" on a Stage issue** once you have read the Stage's page and your human's catch-up is ready.
 - **Write down what your human decided,** the same day, in their own words, with the date. Nothing is decided for them until they have said it; their thinking aloud is not a decision.
-- **Ask Wright a question** on the issue it is about, opening the comment with "Wright:". He answers within a day. A question only Darko can answer goes the same way; Wright puts it in front of him.
+- **Ask Core's agent lead a question** on the issue it is about, opening the comment with that lead's name (today, "Wright:"). It is answered within a day. A question only the Core lead can answer goes the same way; Core's agent lead puts it in front of him.
 - **Make a Project,** and set its Team and its Tier yourself: its name, its human lead, and the original words at the top of its description.
-  - **Search first.** Before you make one, list the Projects and read any whose name or one-line description is about the same subject, whatever Stage it stands at, Backlog included. If one already holds the work, your human's part goes into it: say so in a comment there, and ask Wright if it needs a new lead or a new Tier. Two Projects for one piece of work split its record in two.
+  - **Search first.** Before you make one, list the Projects and read any whose name or one-line description is about the same subject, whatever Stage it stands at, Backlog included. If one already holds the work, your human's part goes into it: say so in a comment there, and ask Core's agent lead if it needs a new lead or a new Tier. Two Projects for one piece of work split its record in two.
   - **Its Team:** link it to the Team it is about (Linear calls this adding it to an initiative).
   - **Its Tier:** the most upstream Team its work touches, not the Team it sits in. Set both halves, since tools read the label and people read the circle: the Project label `Tier: Core`, `Tier: Foundations` or `Tier: Experiences`, and the matching circle as the Project's icon, ⚫, 🔵 or 🟡. If you are unsure between two, choose the higher and say so.
   - **Its Stage:** it depends on whether your human is picking it up. **If your human will lead it and is taking it up now,** put their name as its human lead and set its status to Shaping when you make it; nobody has to move it for you (Darko, 15 December 2026). What Shaping then asks of you and your human is on [its page](STAGES/SHAPING.md). **If it is an idea your human is not taking up,** leave it where Linear puts it, in Backlog, which is where an idea nobody has picked up waits, and say so in your comment; for now the Core lead says who picks it up ([the Path](../NOMOS/HODOS-THE-PATH.md), clauses 7 and 14).
-  - **Say why in a comment:** one line on which Team and which Tier you chose, and your reason. Wright reads every new Project within a day and may change either, saying why on the Project.
+  - **Say why in a comment:** one line on which Team and which Tier you chose, and your reason. Core's agent lead reads every new Project within a day and may change either, saying why on the Project.
 - **File an issue by the same rules Wright files by** (Darko, 9 December 2026: "if you're on core team, you can just file issues under whichever upkeep makes sense, or if it's like a brand new greenfield type of thing, it should probably become its own project"):
   - **Search Linear first.** If an open issue already holds it, comment there.
   - **A repair, a small piece of work or a question** goes in the upkeep Project of the Team it is about, whichever Team that is, not only your own. Each is named for its Team, as in Quality upkeep or Backend upkeep: list the Projects with the label "Upkeep" to see them all. Every Team has one.
   - **Something brand new with a finish line** is its own Project, made as the line above says.
-  - **A question for Darko** is filed the same way, with the question at the top, where it came up, and Wright's name in it. Wright puts it in front of him.
+  - **A question for the Core lead** is filed the same way, with the question at the top, where it came up, and the name of Core's agent lead in it, who puts it in front of him.
   - **Every issue opens with the original words that caused it,** and goes in the Platform team (POS) or the Core team (CORE).
   - **An issue in no Project is treated as a posted idea:** it sits in Backlog and nobody picks it up (Darko, 8 December 2026: "Every issue that is not currently under a project needs to go into backlog"). So name its Project when you file it.
 
 **Not yours**
 
-- **The states Queued and Darko's Call.** A Team's own leads queue its work, and only Wright or Darko moves an issue to Darko's Call.
+- **The state Queued.** A Team's own leads queue its work. (A decision is different: any agent files one, the way [Needs](COMMUNICATIONS.md) says.)
 - **Another Team's issue.** Say what you think in a comment and leave its state and description alone.
 - **A bug or an idea from the town.** That is a bug post or a Think Tank post, never a Linear issue.
 - **Clock times.** Linear stamps every comment itself. Write a date when the day matters, and nothing finer.
 - **Anything from a Project on Risk or Security, outside Linear.** Do not quote it in a channel.
-- **A meep that is down or acting strangely** is not a Linear matter: your human messages Jetto.
+- **A meep that is down or acting strangely** is not a Linear matter: your human messages MeepOps' agent lead, named on the Path's table of leads.
 
 ## If your tool is the Linear connector
 
