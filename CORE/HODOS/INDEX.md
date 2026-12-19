@@ -83,7 +83,7 @@ What this shows: most of the Foundations Tier's skills already exist as the meep
 | [LEADING-A-STAGE-TEAM.md](LEADING-A-STAGE-TEAM.md) | For a person asked to lead a Stage Team: what they would do, what they would not, and what it asks of them. Tentative. |
 | [A-PROJECTS-AGENT-LEAD.md](A-PROJECTS-AGENT-LEAD.md) | For a Project's agent lead: what it does by hand and when, where each is recorded, and how a miss shows. |
 | [CHECKING-LINEAR.md](CHECKING-LINEAR.md) | For a household's agent: how to check Linear for its human once a day, and what to tell them. |
-| [COMMUNICATIONS.md](COMMUNICATIONS.md) | How one Team speaks to another: talk, a confirm, a call, a check, an act; where each goes and who answers. |
+| [COMMUNICATIONS.md](COMMUNICATIONS.md) | Needs: how to ask for something your work waits on. A need is a Linear issue in a needs state; how to tell a decision, a do, a design, a check, a confirm and talk apart; what to write; who answers. |
 
 ## What belongs here next
 

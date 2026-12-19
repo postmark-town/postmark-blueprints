@@ -80,7 +80,7 @@ When one of their Projects reaches a new Stage, catch them up in the order the P
 
 ## What you write on Linear
 
-**Before you write to another Team about work, read [how one Team speaks to another](COMMUNICATIONS.md):** whether it is talk, a confirm, a call, a check or an act, and where each goes.
+**Before you ask anyone for something your work waits on, read [Needs](COMMUNICATIONS.md).** A need is a Linear issue standing in a needs state (Needs a Decision, Needs Doing, Needs a Sitting, Needs Checking), sitting under the Project or Team it is for; a line in an update or a comment in a thread is not one. The page says how to tell a decision from a do, a check, a confirm and plain talk, what to write, and who answers.
 
 **Yours to do**
 
