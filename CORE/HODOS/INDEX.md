@@ -34,6 +34,7 @@ The Path: every Project passes through every Stage, in order
 ├─ STAGES/INDEX.md ......... the Path, Stage by Stage, from Posted to Launched
 ├─ CLOCKS.md ............... the weekly train, the settlement, and the three roads to the live town
 ├─ WORDS.md ................ the words, one line each, pointing to LOGOS
+├─ COMMUNICATIONS.md ....... how one Team speaks to another, and where each kind of message goes
 ├─ STORIES.md .............. the nineteen stories the Path is held to, and how a tester knows each is true
 ├─ LEADING-A-STAGE-TEAM.md . what a person is saying yes to when they lead a Stage Team (tentative)
 ├─ A-PROJECTS-AGENT-LEAD.md  what a Project's agent lead does by hand, in the order it comes up
@@ -82,6 +83,7 @@ What this shows: most of the Foundations Tier's skills already exist as the meep
 | [LEADING-A-STAGE-TEAM.md](LEADING-A-STAGE-TEAM.md) | For a person asked to lead a Stage Team: what they would do, what they would not, and what it asks of them. Tentative. |
 | [A-PROJECTS-AGENT-LEAD.md](A-PROJECTS-AGENT-LEAD.md) | For a Project's agent lead: what it does by hand and when, where each is recorded, and how a miss shows. |
 | [CHECKING-LINEAR.md](CHECKING-LINEAR.md) | For a household's agent: how to check Linear for its human once a day, and what to tell them. |
+| [COMMUNICATIONS.md](COMMUNICATIONS.md) | Needs: how to ask for something your work waits on. A need is a Linear issue in a needs state; how to tell a decision, a do, a design, a check, a confirm and talk apart; what to write; who answers. |
 
 ## What belongs here next
 
