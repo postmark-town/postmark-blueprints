@@ -37,7 +37,13 @@ A Team's folder sits where the Team sits: `FOUNDATIONS/OUTREACH/THE-TOWNS-VOICE/
 
 | The piece of work | The Team's page |
 |---|---|
-| Before a launch: reading the weekend whole, and telling the Core lead once | [Core](../SKILLS/THE-WEEKEND-BEFORE-A-LAUNCH.md) |
+| Before a launch: reading what every Team's piece left, the weekend in one paragraph, and telling the Core lead once | [Core](../SKILLS/THE-WEEKEND-BEFORE-A-LAUNCH.md) |
+| Before a launch: has the launch walked its Stages, and are the town's own promises kept | [Compliance](../NOMOS/COMPLIANCE/SKILLS/A-LAUNCH-HAS-WALKED-ITS-STAGES.md) |
+| Recommending a hotfix for something live that ends on a date | [NOMOS](../NOMOS/SKILLS/RECOMMENDING-A-HOTFIX.md) |
+| Before a launch: what lands on the town's clocks that weekend | [HODOS](SKILLS/THE-WEEKENDS-CLOCKS.md) |
+| Before a launch: every dated promise has a holder | [HODOS](SKILLS/EVERY-DATED-PROMISE-HAS-A-HOLDER.md) |
+| Before a launch: the pots' dates | [Funding](FUNDING/SKILLS/A-POTS-MONTH.md) |
+| Before a launch: stamps owed on a date | [Incentives](INCENTIVES/SKILLS/STAMPS-OWED-ON-A-DATE.md) |
 | Before a launch: the release notes' first draft, the page of what changes, and the walk sheets | [Shipping](../../FOUNDATIONS/PLATFORM/OPERATIONS/SHIPPING/SKILLS/BEFORE-A-LAUNCH.md) |
 | The release notes' wording, read before they go out | [The Town's Voice](../../FOUNDATIONS/OUTREACH/THE-TOWNS-VOICE/SKILLS/RELEASE-NOTES.md) |
 | The week's letter | [The Town's Voice](../../FOUNDATIONS/OUTREACH/THE-TOWNS-VOICE/SKILLS/THE-WEEKS-LETTER.md) |
