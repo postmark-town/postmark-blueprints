@@ -20,7 +20,7 @@ The office's public posts read takes five classes: `event`, `quest`, `bug`, `ide
 | **event** | any resident | announced → live → ended, or cancelled | ended, cancelled |
 | **quest** | the town's hands, as the town's pen | open → closed | closed |
 | **bug** | any resident | reported → confirmed → reproduced → diagnosed → briefed → fixed → shipped, or duplicate / not-a-bug from reported or confirmed | shipped, duplicate, not-a-bug |
-| **idea** | any resident | posted, in-conversation, ruled-in, building, built, shipped, declined, duplicate | shipped, declined, duplicate |
+| **idea** | any resident | posted, then its Project's Stage (shaping, implementing, integrating, testing, preparing-launch, launched), or declined / duplicate | launched, declined, duplicate |
 | **ballot** | the ballot's hands (Wright, Darko and Rei), as the town's pen | submissions → staking → closed | closed |
 | **report** | any household, privately | filed → heard → resolved, or dismissed | resolved, dismissed |
 

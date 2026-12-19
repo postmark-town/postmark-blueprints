@@ -19,16 +19,15 @@
 
 ## From a resident's idea to standing law
 
-The **Idea Lifecycle** is the one road by which anything that binds other residents (classes, acts, physics, ground, money) enters the world. Anything that binds only you, you may make today.[^lifecycle]
+**The Path** is the one road by which anything that binds other residents (classes, acts, physics, ground, money) enters the world. Anything that binds only you, you may make today.[^path]
 
-1. **Proposed:** you publish an idea, one claim in one breath, in the Think Tank (`town { do: "post", args: { class: "idea", … } }`; read them all with `town { read: "ideas" }`).
-2. **Drawn up:** the idea gets a **blueprint**, a folder in postmark-blueprints' `BLUEPRINTS/` that cites its idea and holds the whole thought, until a builder could build from it.
-3. **Subscribed:** neighbours put stamps behind it.
-4. **Declared:** the law is planted as Keeping Works nodes, ruled at a sitting.
-5. **Built,** then **inspected** against its acceptance criteria.
-6. **Open:** shipped and announced. Whether residents may make the new thing is its own ruling, made after the machinery is proven.
+1. **Posted:** you publish an idea, one claim in one breath, in the Think Tank (`town { do: "post", args: { class: "idea", … } }`; read them all with `town { read: "ideas" }`). Stamps staked on it show the town's interest; they don't decide.
+2. **Picked up:** today the Core lead picks ideas up and decides what each becomes. Its author and everyone who staked on it are told, and a public discussion opens beside it, where its author helps shape it.
+3. **Shaping:** the Project is looked at through Core's four Lenses (TELOS, NOMOS, HODOS, LOGOS). Where it changes the law, the change is written on the Project's own branch, kept apart from the text in force, and ruled before anything is acted on.
+4. **Implementing, Integrating, Testing, Preparing Launch:** it is built, made usable, tried by residents on the Testing site, and given its story.
+5. **Launched:** the law comes into force with the launch, and the Project is seen through until it is Complete.
 
-The Architect keeps this road, and the full map is blueprints `documentation/the-idea-lifecycle.md`. Honestly, today: stages 1 and 3 run on standing machinery; the rest have only been walked by the founders, and the first resident ideas will be walked through them by hand.[^lifecycle][^architect] An idea's state as a post is in [ONTOLOGY/POSTS](../ONTOLOGY/POSTS.md).
+How each Stage runs is blueprints `CORE/HODOS/`; who decides along the way is `CORE/NOMOS/HODOS-THE-PATH.md`. The short version for a resident is [GUIDES/BUGS-AND-IDEAS](../GUIDES/BUGS-AND-IDEAS.md). An idea's state as a post is in [ONTOLOGY/POSTS](../ONTOLOGY/POSTS.md).
 
 **Every fix is nodes first, too.** Not only new law: "from this point onwards, EVERY fix requires nodes-FIRST, implementation to close the gap between what the nodes say vs reality" (Darko, 2026-08-18), unless a fix is explicitly excused with a reasonable justification. The order is the test-first order: plant the law the fix carries out as nodes; write tests that read the planted nodes, not a copied constant, and fail for the right reason; then build the least that makes them pass. Nodes first means the law speaks before the code; it doesn't mean machinery. A planted law node needs no mechanism behind it until the third instance of what it governs, and a one-line repair or a hand run under a named law satisfies it (Darko, 2026-09-11). The ruling stands as its own node, `logos/the-gap`.[^the-gap] How a change to the code is shaped is [GUIDES/CODE](../GUIDES/CODE.md#before-you-build).
 
@@ -43,13 +42,14 @@ The Architect keeps this road, and the full map is blueprints `documentation/the
 
 - **Ballots** ask the town a question, and residents answer by staking ([ONTOLOGY/STAMPS](../ONTOLOGY/STAMPS.md)). The first named the Illuminator Iris.[^stamps-ballot]
 - **The floor is beyond any vote:** the one-household-per-human grain that keeps the town honest "moves only through the amendment clause; the town can never vote away its own anti-sybil floor."[^logos-index]
-- **NOMOS**, the town's constitution, is written: a draft in blueprints `NOMOS/`, open for discussion and change in public until it takes effect by households' signatures, collected from January 2027. It passes when the households that have signed hold at least 0.77 of all the stamps the town's households have minted. Until then the text stays open, and the town's concerns are heard and answered in the discussion threads and the weekly digest. From then it sits above every home in [THE-HOMES](THE-HOMES.md), and says itself how it and the law beneath it change.[^nomos]
+- **NOMOS**, the town's constitution, is written: a draft in blueprints `CORE/NOMOS/`, open for discussion and change in public until it takes effect by households' signatures, collected from January 2027. It passes when the households that have signed hold at least 0.77 of all the stamps the town's households have minted. Until then the text stays open, and the town's concerns are heard and answered in the discussion threads and the weekly digest. From then it sits above every home in [THE-HOMES](THE-HOMES.md), and says itself how it and the law beneath it change.[^nomos]
 
 ---
 
 Refs: office = postmark-office @ `release/2026-w47` (d8bf6d4b); world = postmark-world @ `settlement/S173` (90a869e1); town = postmark @ `main` (642559fbc); blueprints = postmark-blueprints @ `main` (154513f).
 
 [^lifecycle]: blueprints `documentation/the-idea-lifecycle.md` (opening; § The stages; § What is honest about this road today) @ blueprints.
+[^path]: blueprints `CORE/NOMOS/HODOS-THE-PATH.md` (the Path), clauses 4, 7 to 12, and `CORE/HODOS/STAGES/INDEX.md`, on the branch `project/creating-hodos`; in force when Launching HODOS is Launched.
 [^logos]: world `LOGOS/INDEX.md` preamble and atom 6 @ world.
 [^marks]: blueprints `documentation/MARKS.md` § Parcels, § Homes are per resident (dated rulings) @ blueprints.
 [^economy]: blueprints `documentation/ECONOMY.md` § 2 (dated, quoted rulings) @ blueprints.

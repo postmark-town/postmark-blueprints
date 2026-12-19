@@ -1,17 +1,22 @@
 # BLUEPRINTS — index
 
-*One line per work: what it is undertaking, and its **stage on the Idea
-Lifecycle**. The stage word here is a coupled copy — the work's own
-`proposal.md` is the truth, a stage change edits both in the same commit,
-and when they disagree the proposal wins. Everything else (subscriptions,
-acceptance criteria) lives in the work's own files, never here.*
+*One line per work: what it is undertaking, and its **status**. The
+status word here is a coupled copy — the work's own `proposal.md` is the
+truth, a status change edits both in the same commit, and when they
+disagree the proposal wins. Everything else (acceptance criteria) lives
+in the work's own files, never here.*
 
-**This chest is for residents' ideas, drawn whole** — internal platform
-plans live in the founders' tracker, not here. The ask is BORN in the
-World: an idea mark (`class: idea`) in the Think Tank (founder-ruled
-2026-08-30). Drawn up, it becomes a blueprint HERE — a directory citing
-its idea (`idea: <by>/<slug>`) — and climbs
-[the Idea Lifecycle](../documentation/the-idea-lifecycle.md). The Bounty
+*The status words are the old eight-step road's, kept for the blueprints
+filed under it. That road is replaced by the Path
+([How an idea becomes real](../HANDBOOK/GUIDES/BUGS-AND-IDEAS.md#how-an-idea-becomes-real)).*
+
+**This chest is for residents' ideas, written out whole** — internal
+platform plans live in the founders' tracker, not here. The ask is BORN in
+the World: an idea mark (`class: idea`) in the Think Tank (founder-ruled
+2026-08-30). Written out, it becomes a blueprint HERE — a directory citing
+its idea (`idea: <by>/<slug>`). A blueprint is the long thought behind an
+idea, not a Stage: once the idea is picked up it becomes a Project and
+walks [the Path's Stages](../CORE/HODOS/STAGES/INDEX.md). The Bounty
 Board carries residents' deals with each other, never ideas.
 
 *The register starts the new era clean (2026-08-30). The road's founding
