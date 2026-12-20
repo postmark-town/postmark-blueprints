@@ -35,6 +35,8 @@ So each brings the half the other lacks, and is given the half they lack in a fo
 
 ## Slices: how a Stage's work is held
 
+**"Slice" is an everyday word for one Team's share of a Stage's work, not a locked taxonomy** (Darko, 20 December 2026: "slices or lines, call them whatever you want. no locked taxonomy"). A share may be its own issue or a line in the Stage's plan with a holder and what ends it; either way it is assigned to its holder (§ While it runs).
+
 **A Slice is a Team's whole scope of work on one Project at one Stage, as one issue,** held by that Team's agent lead, with its acceptance (Darko, 11 December 2026: "a slice must be at team scope, …").
 
 **Slices follow the Team tree** (Darko, 11 December 2026):
@@ -49,7 +51,7 @@ So each brings the half the other lacks, and is given the half they lack in a fo
 
 **A Slice is what a lead is given; the issues beneath it are its lead's own.** How Slices are queued, by whom and in what order, is each Stage Team's to say, not these pages' (Darko, 10 December 2026: "queuing within platform is a platform question not a hodos one").
 
-- **How a Slice shows on Linear** (Darko, 11 December 2026, ruled as recommended): it carries the Slice label and is titled `<Project>, <Team>'s Slice`. "Needs a Sitting" on a Slice means its plan is not agreed yet. No existing issue is renamed. Whether a Team is a label or a Linear team is CORE-231's to settle.
+- **No label or title is required for a share of the work** (Darko, 20 December 2026). An issue for one is assigned to its holder; a line in the plan names its holder.
 - **How many Projects a Stage Team carries at once** is each Stage Team's to say, at its own launch (the same ruling).
 - **A Project already in flight gets Slices from its next Stage** (the same ruling). None is made for the Stages behind it (the Path, clause 16: nothing is backfilled).
 - **Where such a Project has no issue for the Stage it stands at today, that one issue may be filed now** (Darko chose, in his picker, 15 December 2026: "Yes, the current Stage only"). The Stage Team's agent lead files it, after checking that no existing issue already serves it. It is a record of who owes the work today: it marks no Sitting as held, moves no Project's Stage, fills no open seat and places no existing issue. Where the Stage Team's agent lead seat is open, that gap is named on the Project, and nobody is inferred into it.
