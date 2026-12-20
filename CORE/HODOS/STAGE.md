@@ -127,7 +127,7 @@ Before any question is asked, each human is shown two pictures, the teaching mat
 | Stage | Stage Team (its Slice is the Stage issue) | The Teams a Project is split among (a Slice each) | What it hands on (its acceptance) |
 |---|---|---|---|
 | [Shaping](STAGES/SHAPING.md) | Core | TELOS, NOMOS, HODOS, LOGOS: the four Lenses, a Step each | The Project's brief (the four Lenses' hand-ons); the law it changes written apart; a Stage issue for each Stage ahead; the Project placed; its author told |
-| [Implementing](STAGES/IMPLEMENTING.md) | Platform | Backend, World Engine, Frontend, Operations | Every build done: merged into the Project's branch |
+| [Implementing](STAGES/IMPLEMENTING.md) | Most often Platform: the Team that best knows the build, chosen at Shaping | Backend, World Engine, Frontend, Operations | Every build done: merged into the Project's branch |
 | [Integrating](STAGES/INTEGRATING.md) | Coordination | Knowledge (its guide and its words wherever it shows), Recruitment (its testers). **[OPEN]** whether Integrating ever needs Mediation, Coordination's third Team | Joined to a train before the Integrating cutoff, with its guide and its testers |
 | [Testing](STAGES/TESTING.md) | Quality | Bug Catching, Feedback, Security, and the testers | Nothing open on its checklist at the Testing cutoff |
 | [Preparing Launch](STAGES/PREPARING-LAUNCH.md) | Outreach | The Town's Voice, Word of Mouth, Other Towns, Welcome | Its story told; its train launches |
