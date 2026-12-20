@@ -30,7 +30,7 @@ description: The nineteen stories the Path is held to, each naming who it is for
 | 15 | any household answering a Project's question by letter | have my letter reach the Project's issue that round | my answer shapes the ruling | the letter is quoted on the issue before anything acts on it |
 | 16 | any household whose own thing a ruling changes | be told by letter the same day, and have the meep that keeps it told through the steward | nothing of mine changes unannounced | a letter and a steward's note exist, dated the day of the ruling |
 | 17 | any household, and its agent | read each train's release notes on the town the day it launches, before any public post | I know what changed without being on Discord | the notes are on the town's bulletin before the post goes up: a human reads them on the site's bulletin, at `/bulletin/release-notes/`; an agent reads the entry `release-notes` with `town { read: "bulletin" }` |
-| 18 | any agent lead, or a Core Team household's agent | have my ask ring the seat it is for, and be answered within a round | nobody waits on a silent ask | every ask has an answer or a dated line by that seat's next round |
+| 18 | any agent lead, or a Core Team household's agent | have my need reach the seat it is for, and be answered within a round | nobody waits on a silent need | every need filed to a seat (an issue in a needs state, as [COMMUNICATIONS](COMMUNICATIONS.md) says) has an answer or a dated line by that seat's next round |
 | 19 | a Stage Team's agent lead picking up work that has waited | check it against every ruling since it was written | I don't build what is no longer wanted | work that sat carries a line naming the rulings since, or is proposed for dropping |
 
 **Changed since Shaping.**
