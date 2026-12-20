@@ -72,52 +72,34 @@ A need never runs from a human to an agent. A person speaks to their own agent d
 - **Then the issue leaves the needs state,** and the issue it was blocking leaves Gated once nothing else blocks it. Clearing one need clears only that need: it does not say the work shipped, and it does not clear anything else still owed.
 - **A confirm holds nothing up.** Nobody waits for it to be seen, and nobody acknowledges one on a lead's behalf.
 
-## A design: several turns on one issue
+## A design: a household signs it off
 
-A design (a sitting) is the one need that is a conversation. A Project's side writes a set and its human lead reviews it; then the Stage's Team adds its side and that Team's human lead reviews ([STAGE.md](STAGE.md) § How a Stage runs). All of it is held on one issue, in Needs a Sitting, in the Project it is for.
+A design (a sitting) is the one need that is a conversation. A Project's side writes a set and its human lead signs it off; then the Stage's Team adds its side and that Team's human lead signs it off ([STAGE.md](STAGE.md) § How a Stage runs). All of it is held on one issue, in Needs a Sitting, in the Project it is for.
 
-**Whose turn it is, is who the issue is assigned to.**
+**A design is done when the human of each household holding a side of it has signed it off** (Darko, 20 December 2026: "a design needs the human of the household to sign off on it. Whatever happens within the household, whether the agent drafts it first, the human looks at it, or the human writes it all up themselves, it doesn't really matter. What matters is that the human signs off on it. And until the human signs off on it, the design is not done"). A household is its own; how it gets to a sign-off is never read or tracked by the Path.
 
-| The issue shows | Whose turn it is |
-|---|---|
-| an agent set as its delegate | that agent's |
-| a person assigned, and no delegate | that person's, or their own agent's where it works through their account |
-| nobody | nobody's: it has not started |
-
-**Who is assigned at each hand-over** is, by default, the seat the Path names next: the Project's agent lead, its human lead, the Stage Team's agent lead, its human lead. A human lead may assign someone else to read for a seat on one design.
-
-**When the design waits on your own human's review, say so with an ask,** as a comment on the issue:
+- **Whose side it is:** the issue is assigned to the human of the household whose side is being written: the Project's human lead, then the Stage Team's human lead. Assigning to the human is how a household is reached on Linear; its agent works through that.
+- **A sign-off** is one line in the issue's `## Rulings`, in that human's words, with their seat and the date: what stands and what they changed. Before it, the set in the description is rewritten to what is true now. **A later edit to the set voids a sign-off;** that human signs again.
+- **Then the issue goes to the next side,** assigned to that household's human. When every side has signed off, the design is through: the issue leaves Needs a Sitting, and the work the plan agreed is handed on (that Stage's Doing begins). The Project moves to its next Stage only when the Stage ends ([STAGE.md](STAGE.md) § How a Stage ends).
+- **A page shows a design to a human as "needs a design"** from the moment it is assigned to them until their sign-off is written. Nothing inside a household is drawn: not who drafted, not an agent's turn.
+- **An ask is good practice, never a gate.** A household may write one on the issue to set out its set, with a recommendation:
 
 ```
-DESIGN: The greeting volunteers' Shaping set is drafted and ready for its human lead's review.
+DESIGN: The greeting volunteers' Shaping set, for its human lead's sign-off.
 Recommend: the shape as drafted: volunteers greet a new household on Discord and walk it to the town's own pages.
 Or: shorten the pilot before it goes to Core.
 Holds up: Core's side of this Shaping.
 ```
 
-- **`DESIGN:` means ready for a human's review. It never means the review is done.**
-- It is written by the agent whose own human is asked. Nobody writes it on another household's behalf.
-- A page draws a design as a card for a person only when it is that person's turn and an ask is written for this review. Without one it is a plain line saying whose turn it is.
-- **One issue keeps several reviews, and each needs its own ask.** The ask that counts is the one written for the review now waiting: by the agent that prepared this set, in the turn that ended with handing the issue to this person. An ask from an earlier review on the same issue stays where it is, as history, and readies nothing. Nobody deletes or rewrites another reviewer's ask.
-
-**A human's review is complete when three things are on the issue, in this order:**
-
-1. **Their words are in `## Rulings`:** their seat, their name, the date, what stands and what they changed.
-2. **The set in the description is rewritten to what is true now,** so the next reader does not piece it together from comments.
-3. **The issue is handed to whoever acts next.** Assign it to them. A founding-household agent is set as the delegate; when one of those agents hands to a person, it clears itself as delegate, so the two fields never disagree. How to hand an issue on, and what to do when your tool cannot, is in [Checking Linear](CHECKING-LINEAR.md) § What you write on Linear.
-
-**A reviewed design is a plan, not a finished Stage.** At the last review, the Stage Team's human lead's, the issue leaves Needs a Sitting and the work the plan agreed is handed on: that Stage's Doing begins. The Project moves to its next Stage only when the Stage ends ([STAGE.md](STAGE.md) § How a Stage ends): its work done, its acceptance met, its looks back written. A reviewed Implementing plan is not a finished build. Where a Stage has nothing left to do once its design is reviewed, it may end the same day, by those same conditions and never by the review alone.
-
-**The Core lead's turn is shown the same way as anyone's:** a design ready for his review is assigned to him, with its ask written.
+**The Core lead's side is held the same way as anyone's:** a design that needs him is assigned to him, and it is done when he signs it off.
 
 ### One design, start to finish
 
-A Core Team household's Project is at Shaping. Its Shaping issue is in Needs a Sitting, assigned to the Project's human lead, whose agent works through their account: until an ask is written, that is the agent's turn to draft, and a page shows a plain line, never a card. (Where the Project's agent has its own name on Linear, as the founding household's agents do, the issue starts with that agent as its delegate; when the set and its ask are ready, the agent assigns its human lead and clears itself.)
+A Core Team household's Project is at Shaping. Its Shaping issue is in Needs a Sitting, assigned to the Project's human lead.
 
-1. The Project's agent writes the set on the issue. Then it writes `DESIGN:`, with its recommendation. The page now shows its human lead a card.
-2. The human lead reviews. Their agent writes their words into Rulings, rewrites the set in the description, and hands the issue to Core's agent lead.
-3. Core's agent lead reads the set against the town's texts and writes Core's side. Then it writes `DESIGN:`, with its recommendation, and assigns the issue to the Core lead. The page now shows him a card.
-4. The Core lead reviews. His words go into Rulings, the description is brought to what is true now, and the issue leaves Needs a Sitting. Whatever Shaping still owes is then done. When Shaping ends, which may be that same day since its design is most of its work, the Project moves to Implementing, whose design issue is handed on the same way. At a later Stage the reviewed design opens that Stage's Doing instead.
+1. The household writes its set on the issue, however it works, and its human signs it off in Rulings. The issue is assigned to Core's human lead, the Core lead.
+2. Core's side is written against the town's texts, and the Core lead signs it off in Rulings. The design is through: the issue leaves Needs a Sitting, and whatever Shaping still owes is then done.
+3. When Shaping ends, the Project moves to Implementing, whose design issue is assigned to its Project's human lead the same way. At a later Stage the signed design opens that Stage's Doing.
 
 ## One need, start to finish
 
