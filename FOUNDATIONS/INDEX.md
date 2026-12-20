@@ -16,7 +16,7 @@ Each Team's folder is made when something of its own is first kept here.
 - [`COORDINATION/CHARTER.md`](COORDINATION/CHARTER.md): Coordination's charter, a first gathering (a draft, Launching NOMOS).
 - [`COORDINATION/KNOWLEDGE/CHARTER.md`](COORDINATION/KNOWLEDGE/CHARTER.md): Knowledge, under Coordination: its charter, a first gathering (a draft, Launching NOMOS).
 - [`COORDINATION/RECRUITMENT/CHARTER.md`](COORDINATION/RECRUITMENT/CHARTER.md): Recruitment, under Coordination: its charter, a first gathering (a draft, Launching NOMOS).
-- [`COORDINATION/TEAMWORK/CHARTER.md`](COORDINATION/TEAMWORK/CHARTER.md): Teamwork, under Coordination: its charter, a first gathering (a draft, Launching NOMOS).
+- [`COORDINATION/IDEAS/CHARTER.md`](COORDINATION/IDEAS/CHARTER.md): Ideas, under Coordination: its charter, a first gathering (a draft, Launching NOMOS).
 - [`COORDINATION/MEDIATION/CHARTER.md`](COORDINATION/MEDIATION/CHARTER.md): Mediation, under Coordination: its charter, a first gathering, and the calls it was tested against (a draft, Launching NOMOS).
 - [`QUALITY/CHARTER.md`](QUALITY/CHARTER.md): Quality's charter, a first gathering, and the calls it was tested against (a draft, Launching NOMOS).
 - [`QUALITY/BUG-CATCHING/CHARTER.md`](QUALITY/BUG-CATCHING/CHARTER.md): Bug Catching, under Quality: its charter, a first gathering (a draft, Launching NOMOS).

@@ -53,6 +53,7 @@ A human lead and an agent lead; who holds each is on the Path's table, ["The lea
 
 - **Incentives:** to keep stamps grounded in contribution and trust: to see that what the town rewards is what it values, and that credit goes to whoever did the work. [Its charter](INCENTIVES/CHARTER.md).
 - **Funding:** to see that Postmark can pay its way without selling what it is: that the money it needs comes in honestly, is shown openly, and never buys control of the town. [Its charter](FUNDING/CHARTER.md).
+- **Teamwork:** how the Core Team itself works together: from a question to whoever it is for; its weekly call and its summary. Moved here from Coordination on 20 December 2026 (the Core lead: "Teamwork gets removed from Coordination (It's part of HODOS). Coordination gets a new subteam called Ideas, led by the Architect"). [Its charter](TEAMWORK/CHARTER.md).
 
 ## HODOS: the fill
 
