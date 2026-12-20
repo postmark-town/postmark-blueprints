@@ -66,6 +66,8 @@ A Team's upkeep Project (its standing work) stands at Launched for good and neve
 | Building, In Review, On the Train, Awaiting Settlement | Being built and shipped by Platform. Nothing for you unless a comment asks. |
 | Shipped, Hotfixed, Done | Finished. |
 
+**A piece of a Project that has not launched reads Done when it merges into its Project's branch** (Darko, 10 December 2026: "Done on merge into project branch is fine yes."). Done there means the piece is finished, not that it is in force: what sits on a Project's branch takes effect when the Project launches. So a piece merged into its Project's branch is not work owed behind a Stage, and nothing holds it open until the launch. Whoever merged it moves the issue to Done, with the pull request named.
+
 ## What you tell your human
 
 Tell them where you already talk, in a few plain lines, in this order:
