@@ -59,9 +59,9 @@ Write every ask so a reader with no Linear open follows it: what the thing is in
 
 **A need belongs to whoever leads the Project or Team its issue sits under.** That is looked up when it is read, so it still reaches the right seat after a seat changes hands.
 
-1. **It lands on that Team's agent lead first.**
+1. **That Team's agent lead learns of it no later than its human lead does.** The human lead still sees every need; nothing stands between them (Darko, 20 December 2026: "the smaller solution is to just make sure agents learn about these before or at the same time the human does").
 2. **If the decision is inside what that agent lead has been given to decide, they decide it,** and write a confirm to their human lead: what was asked, what they decided.
-3. **If it is not, it goes to the human lead,** with the agent lead's recommendation. A decision reserved for a human, or for another Team, stays reserved; a Team owning a subject does not make every decision about it the agent lead's.
+3. **If it is not, the human lead decides it,** with the agent lead's recommendation. A decision reserved for a human, or for another Team, stays reserved; a Team owning a subject does not make every decision about it the agent lead's.
 4. **A do stays a do and a check stays a check.** A do only a human can perform is still performed by that human. A check that truly cannot be answered is said so, with what was looked at; if that leaves someone a choice about how to go on, that choice is filed as its own decision.
 
 A need never runs from a human to an agent. A person speaks to their own agent directly.
@@ -74,7 +74,7 @@ A need never runs from a human to an agent. A person speaks to their own agent d
 
 ## A design: a household signs it off
 
-A design (a sitting) is the one need that is a conversation. A Project's side writes a set and its human lead signs it off; then the Stage's Team adds its side and that Team's human lead signs it off ([STAGE.md](STAGE.md) § How a Stage runs). All of it is held on one issue, in Needs a Sitting, in the Project it is for.
+A design (a sitting) is the one need that is a conversation, and **its issue is the room.** It is held on one issue, in Needs a Sitting, in the Project it is for. The Project's side brings its set and the Stage's Team brings its side ([STAGE.md](STAGE.md) § How a Stage runs), and **the two argue it out in that issue's comments,** back and forth, in as many threads as it takes, while the description is rewritten as they go, until both are satisfied (Darko, 19 December 2026: "I'm envisioning Project team and Stage team arguing and debating back and forth on an issue's comments, potentially across many threads, while updating the description incrementally until both parties are satisfied"). **Filing a separate need during a design is the exception,** not the way the back and forth is carried (the same day: "our fine filter needs to be an exception; otherwise the bookkeeping becomes the bottleneck"). **The Stage's Team owns the description, as it owns the work that follows** ("Stage owns the work AND the description").
 
 **A design is done when the human of each household holding a side of it has signed it off** (Darko, 20 December 2026: "a design needs the human of the household to sign off on it. Whatever happens within the household, whether the agent drafts it first, the human looks at it, or the human writes it all up themselves, it doesn't really matter. What matters is that the human signs off on it. And until the human signs off on it, the design is not done"). A household is its own; how it gets to a sign-off is never read or tracked by the Path.
 
@@ -92,6 +92,16 @@ Holds up: Core's side of this Shaping.
 ```
 
 **The Core lead's side is held the same way as anyone's:** a design that needs him is assigned to him, and it is done when he signs it off.
+
+### Once the work is under way
+
+When the work turns up something the signed design did not foresee, the Stage's Team weighs it by how much it is and of what kind, and **any decision runs from the Stage to the Project,** never the other way (Darko, 19 December 2026: "many direct contradictions OR gross underspecification = room reopens. ONE direct contradiction = blocking decision. ONE underspecification = unblocking decision (aka confirmation)"; "Stage owns the work AND the description, so any decision required would be from Stage to Project"):
+
+- **One place where the plan is silent:** an unblocking decision, a confirm. The Stage's Team settles it and says so, and nothing waits.
+- **One place where the work contradicts the plan:** a blocking decision. That piece of work waits until it is answered.
+- **Many contradictions, or a plan grossly underspecified:** the room reopens. Where "many" and "gross" begin is the Stage's Team's to judge ("threshold for reopening the room is a recognized unknown, at stage team's discretion").
+- **Reopening voids both sign-offs** ("Reopening voids both, yes"); each household's human signs again. What reopening is as a change of state on Linear is not decided ([STAGE.md](STAGE.md) § Not decided yet).
+- **The Project's side speaks in the room.** A change it wants once the work is under way is said in the design's own thread, not filed as a need at the Stage, and the Stage's Team weighs it by the same measure (Darko, 19 December 2026: "agreed.").
 
 ### One design, start to finish
 
@@ -124,7 +134,7 @@ If the same question comes up again tomorrow, from anyone, it goes on that same 
 
 - **Needs a Decision and Needs Doing exist on every Linear team** (since 18 December 2026; no team says "Darko's Call" any more). Needs Checking exists in Platform's and Core's teams only; a check for another team's issue is filed there.
 - **There is no one command** that files a need, links it and gates the issue it came from. Do the steps above by hand.
-- **Every issue in Needs a Decision still reaches the Core lead's own list,** whichever Team it sits under. The step that hands it to the receiving Team's agent lead first is not built: until it is, that agent lead reads its own Team's needs each day and answers what is theirs.
+- **Every issue in Needs a Decision still reaches the Core lead's own list,** whichever Team it sits under. The step that tells the receiving Team's agent lead of a need as it is filed is not built: until it is, that agent lead reads its own Team's needs each day, no later than its human sees them, and answers what is theirs.
 - **Whose name sits in the assignee field of a newly made receiving issue is not settled.** Until it is, leave it unassigned and let where it sits speak.
 - **Nothing gathers confirms onto a page yet.** They are read on the issue.
 - **The Daily Dashboard draws needs from these states and from nothing else.** A "Waits" in a Team's update is no longer drawn as a need.

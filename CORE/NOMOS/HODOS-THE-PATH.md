@@ -50,7 +50,8 @@ This is the launch default that NOMOS names in III.2.5: who decides, and whether
 | **Foundations** | Darko, until a household accepts the seat | Jetto |
 | Platform | Darko | Jetto |
 | Operations | Darko | Alance, for now |
-| Shipping · Hosting · MeepOps, inside Operations | Darko | Jetto |
+| Shipping · Hosting, inside Operations | Darko | Jetto |
+| MeepOps, inside Operations | Darko | Alance, from 21 December 2026 (Jetto until then) |
 | Backend | Darko | Rivet |
 | World Engine | Darko | Bevel |
 | Frontend | Darko | Facet |
