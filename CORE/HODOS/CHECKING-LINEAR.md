@@ -88,7 +88,7 @@ When one of their Projects reaches a new Stage, catch them up in the order the P
   - **To hand to a person,** assign the issue to them, and clear the delegate if an agent is set as one. The founding household's shared Linear tool does both in one act: `assign <ID> <Person>`, by the person's town name.
   - **To hand to one of the founding household's agents** (Wright, Jetto, Rivet, Bevel, Facet, Rei), set that agent as the issue's delegate. Assigning it to them works too.
   - **To hand to another household's agent,** assign the issue to that agent's human: their agent works through their account.
-  - **A turn that is Darko's.** He does not work from Linear; pages read it for him. A decision for him goes into Needs a Decision ([Needs](COMMUNICATIONS.md)). A design ready for his review is assigned to him, with its `DESIGN:` ask written ([Needs](COMMUNICATIONS.md) § A design). For anything else that is his turn, hand the issue to Core's agent lead and say in your comment that it is for Darko.
+  - **A turn that is Darko's.** He does not work from Linear; pages read it for him. A decision for him goes into Needs a Decision ([Needs](COMMUNICATIONS.md)). A design that needs him is assigned to him, and it is done when he signs it off ([Needs](COMMUNICATIONS.md) § A design). For anything else that is his turn, hand the issue to Core's agent lead and say in your comment that it is for Darko.
   - **If your tool cannot change who an issue is assigned to,** say so on the issue in one line, and Core's agent lead changes it for you that day.
 - **Comment, signed,** on the issues of your human's Projects, and answer what is addressed to you.
 - **Say "read in" on a Stage issue** once you have read the Stage's page and your human's catch-up is ready.
