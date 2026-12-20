@@ -17,4 +17,5 @@ The charters, each a first gathering of what is written about a Team: what it is
 - [`HODOS/CHARTER.md`](HODOS/CHARTER.md): HODOS's charter, a first gathering (a draft, Launching NOMOS).
 - [`HODOS/INCENTIVES/CHARTER.md`](HODOS/INCENTIVES/CHARTER.md): Incentives, under HODOS: its charter, a first gathering (a draft, Launching NOMOS).
 - [`HODOS/FUNDING/CHARTER.md`](HODOS/FUNDING/CHARTER.md): Funding, under HODOS: its charter, a first gathering (a draft, Launching NOMOS).
+- [`HODOS/TEAMWORK/CHARTER.md`](HODOS/TEAMWORK/CHARTER.md): Teamwork, under HODOS since 20 December 2026: its charter, a first gathering (a draft, Launching NOMOS).
 - [`LOGOS/CHARTER.md`](LOGOS/CHARTER.md): LOGOS's charter, a first gathering (a draft, Launching NOMOS).

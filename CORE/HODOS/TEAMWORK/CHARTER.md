@@ -2,7 +2,7 @@
 
 > **A draft on the Project's branch (Launching NOMOS).** Gathered on 17 December 2026 from what is already written about Teamwork, so that it can be read in one place. Little is written. Each part says where it came from and whether the Core lead ruled it.
 
-Teamwork is a body of work under [Coordination](../CHARTER.md), named by the Core lead on 15 December 2026. Whether it is a Team with seats of its own, or Coordination's own work, is not decided. It is on the Path's table as a Team.
+Teamwork is a Team inside [HODOS](../CHARTER.md). The Core lead named it on 15 December 2026, under Coordination, and moved it to HODOS on 20 December 2026: "Teamwork gets removed from Coordination (It's part of HODOS). Coordination gets a new subteam called Ideas, led by the Architect". On Linear it is a Team inside HODOS, with its upkeep at Core Tier. What was ruled for it under Coordination, below, moved with it.
 
 ## What Teamwork is for
 
@@ -30,9 +30,9 @@ For Launching Coordination's Shaping to figure out, under Teamwork (the same rul
 
 ## How it is told
 
-Inside Coordination's daily update, which does not yet name Teamwork. Drafts on Launching Coordination's branch.
+Inside HODOS's daily update, which does not yet name Teamwork. Drafts on Launching Coordination's branch.
 
 ## Not settled
 
-- **Whether Teamwork is a Team** (above). The Team tree used by the founding household's tools, the copied charter and Coordination's daily page list three Teams under Coordination; the Path's table lists Teamwork as a fourth.
+- **Whether Teamwork has seats of its own** or is HODOS's own work: on Linear it is a Team inside HODOS, and both seats are open.
 - Nothing else is written yet.

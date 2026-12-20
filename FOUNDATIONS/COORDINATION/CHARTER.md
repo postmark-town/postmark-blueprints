@@ -14,6 +14,8 @@ How the parts are split (NOMOS is the outline, HODOS the fill, and how it is tol
 
 Coordination keeps the town's routes for getting what was decided, and the right people, to the work. Its routes: Knowledge, from a decision to the page people and agents read; Recruitment, from a job that needs doing to someone willing to do it; Mediation, from a disagreement to someone who will hear it; and Teamwork, from a question to whoever it is for.
 
+*Since 20 December 2026 (the Core lead: "Teamwork gets removed from Coordination (It's part of HODOS). Coordination gets a new subteam called Ideas, led by the Architect"): Teamwork is HODOS's, and Coordination's fourth route is Ideas, from an idea a household posts to its being taken up.*
+
 *The Core lead, 9 December 2026, said in the mini-sitting, not ruled:* "Coordination was a bit blurry as it is essentially how HODOS is enacted. so a lot of its questions actually belong to HODOS first, and should be focused on transmission of knowledge and interpersonal/interagent coordination, not the underlying decisions on strategic improvement." And of the weekly call: "I think the precise responsiibility would be to provide the agendas and summaries and transcripts as directed and needed for the team."
 
 *The copied charter's Aim, 9 December 2026, never reviewed, stale:* to keep the whole town organized and working together, not only the Core Team: to notice what has to be done by hand again and again, so that it can be built into the town; and to see that no one carrying responsibility carries it alone. (Noticing what is done by hand was ruled HODOS's the same day, CORE-249/done-by-hand: "Coordination would be responsible for enact whatever is decided".)
@@ -38,7 +40,7 @@ A human lead and an agent lead; on the Path's table, ["The leads today"](https:/
 
 - **Knowledge:** from a decision to the page people and agents read. [Its charter](KNOWLEDGE/CHARTER.md).
 - **Recruitment:** from a job that needs doing to someone willing to do it. [Its charter](RECRUITMENT/CHARTER.md).
-- **Teamwork:** from a question to whoever it is for. [Its charter](TEAMWORK/CHARTER.md).
+- **Ideas:** from an idea a household posts to its being taken up. [Its charter](IDEAS/CHARTER.md).
 - **Mediation:** from a disagreement to someone who will hear it. [Its charter](MEDIATION/CHARTER.md).
 
 ## HODOS: the fill
@@ -73,7 +75,6 @@ This is Coordination's own part, for every Team: the shape of each Team's update
 ## Not settled
 
 - **Everything a lead of Coordination decides** (the ruling of 15 December 2026, above).
-- **Teamwork.** Named as a fourth body of work on 15 December 2026; "whether Teamwork becomes a Team with seats of its own or stays Coordination's own work" is this Project's Shaping. The copied charter and Coordination's daily page list three Teams; the Path's table lists four.
 - **Who holds Coordination's agent seat.** The Path's draft Integrating page names its holder in one place; the Path's table, as of 16 December 2026, names a different holder.
 - **How Mediation runs today** is "thin in the record" (CORE-252, 15 December 2026).
 - **The pending gate.** Launching Coordination's Shaping issue says its charter mini-sitting "is not held now", because "Coordination is very dependent on how HODOS shapes up" (Darko, 9 December 2026).
