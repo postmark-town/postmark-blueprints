@@ -34,7 +34,7 @@ Posted ──► Shaping ──► Implementing ──► Integrating ──► 
 - **Its page.** [SHAPING.md](SHAPING.md): its five Steps (one for each Lens, with its questions and what it hands on, then the Doing, the four items above).
 - **Its Tier.** A Project's Tier is the most upstream Team its work touches (Darko, 7 December 2026). A Project whose Shaping touches nothing in Core is a Foundations Tier Project, and its Shaping is a few lines.
 
-## Implementing (Platform)
+## Implementing (most often Platform: the Team that best knows the build, chosen at Shaping)
 
 - **What happens.** What does not exist yet gets built, on the Project's own branch in each repository it touches.
 - **Who does it.** Platform: Backend, World Engine, Frontend and Operations.

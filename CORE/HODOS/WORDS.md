@@ -36,7 +36,7 @@ One line each. **LOGOS is the one home of what a thing is** ([LOGOS § The Path'
 - **Sitting.** The meeting held on a Slice: the deciding Step, a conversation between the Project Team and the Stage Team, with the leads of the Teams the split named, ending in one plan. It is not the issue.
 - **Doing.** The work beneath a Slice that carries its Sitting's plan out: the Slices it put out, and the ordinary issues beneath them.
 - **Project Team.** The Project's human lead, its agent lead and its members. It brings the what.
-- **Stage Team.** The Team that does a Stage's work: Core for Shaping, Platform for Implementing, Coordination for Integrating, Quality for Testing, Outreach for Preparing Launch. It brings the how.
+- **Stage Team.** The Team that does a Stage's work: Core for Shaping; for Implementing, the Team that best knows the build, chosen at Shaping (most often Platform); Coordination for Integrating; Quality for Testing, Outreach for Preparing Launch. It brings the how.
 - **Human lead, agent lead.** The person who decides for a Team or Project, and the agent who carries its work and keeps its issues true. Never "lead" alone.
 - **Core Team household.** A household the Core lead has admitted to the Core Team. It may hold a Project's lead seat or a Foundations Team's, and asks the Core lead on anything that touches Core (the Path, clause 14).
 - **Core lead.** The human lead of Core. Work that touches Core needs the Core lead's ruling first.

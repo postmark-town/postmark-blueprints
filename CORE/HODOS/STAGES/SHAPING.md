@@ -35,8 +35,8 @@ In Darko's words of 10 December 2026.
 |---|---|---|---|
 | 1. The TELOS Step | The storyteller | The purpose and the proof | Preparing Launch (Outreach) |
 | 2. The NOMOS Step | The risk analyst and the lawyer | The roles and personas and what each may do, and the risk analysis | Testing (Quality) |
-| 3. The HODOS Step | The product owner | The stories for those personas and their acceptance; what the Project needs from each Stage Team; and the money shape | Integrating (Coordination) |
-| 4. The LOGOS Step | The architect | The architecture review: every new word from the Steps before, fitted, changed or made | Implementing (Platform) |
+| 3. The HODOS Step | The product owner | The stories for those personas and their acceptance; what the Project needs from each Stage Team; which Team is its Implementing Stage Team; and the money shape | Integrating (Coordination) |
+| 4. The LOGOS Step | The architect | The architecture review: every new word from the Steps before, fitted, changed or made | Implementing (its chosen Stage Team) |
 | 5. The Doing | | The law written apart, a Stage issue for each Stage ahead (Launched included), the Project placed, its author told | |
 
 The four Lens Steps together are Shaping's Sitting, and the fifth is its Doing.
@@ -175,7 +175,7 @@ HODOS answers here with the two Teams under it, Incentives and Funding: a plan i
 13. How is it paid for? Which pot, gift or budget carries its build and its running cost, and what happens to it if that runs short? This is Funding's question.
 14. How is the work incentivized? What moves a household to pick up a piece of it and see it through: a quest, a stage that pays, credit? Who is credited, and for what work? This is Incentives' question.
 15. Does it change the town's money shape: what is minted, priced or paid, or what a stamp can do? If so, say the new shape. It is decided here (Darko, 9 December 2026: "the money shape is decided there as part of its funding and incentives responsibilities for shaping").
-16. For each Stage ahead: what does this Project need that Stage Team, and each role in it, to do? These are the Project's dependencies on the Stage Teams. Say also what that Stage will still have to decide.
+16. For each Stage ahead: what does this Project need that Stage Team, and each role in it, to do? These are the Project's dependencies on the Stage Teams. Say also what that Stage will still have to decide. **And which Team is this Project's Implementing Stage Team:** the one that best understands what is being built, most often Platform (Darko, 19 December 2026: "the Implementing stage should be owned by whichever Team has the best understanding of the build's domain. That tends to be Platform in the majority of cases, but it could be Security, like in Household Safety's case. Therefore, one of the questions Shaping needs to answer (HODOS step) is which Team will be Implementing Stage Team for the project").
 
 **It hands on: the stories and their acceptance.**
 - A table by persona: the story, and how it is known to be true.
@@ -220,7 +220,7 @@ HODOS answers here with the two Teams under it, Incentives and Funding: a plan i
 - The records it reaches.
 - The law text, written apart on the Project's branch.
 
-**Implementing is held to this.** Platform's table of what it touches starts from these kinds.
+**Implementing is held to this.** Its Stage Team's table of what it touches starts from these kinds.
 
 ---
 
