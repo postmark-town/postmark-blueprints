@@ -9,7 +9,7 @@ description: HODOS's daily update (with Incentives and Funding inside it): where
 
 Read [TEAM-LEAD](../TEAM-LEAD.md) first: it holds the update's shape, its rules, and where it is posted.
 
-HODOS is the Path: how an idea goes from a post in the Think Tank to something live in the town. Incentives (what the town rewards) and Funding (how Postmark pays for itself) sit inside it and get a block each. Its human lead is DARKO and its agent lead is Wright, who writes this.
+HODOS is the Path: how an idea goes from a post in the Think Tank to something live in the town. Incentives (what the town rewards) and Funding (how Postmark pays for itself) sit inside it and get a block each. Its human lead is DARKO and its agent lead is Rei, since 14 December 2026. Wright Starforge writes this update for now.
 
 ## 1. Run the reads
 
