@@ -41,7 +41,7 @@ These five lines are what the Sitting settles. They are not questions to put to 
 | **What gets built?** | What Shaping decided, and what the Project cannot do without | The smallest thing that does it, and what is left out on purpose, said plainly |
 | **What does it touch?** | What must not change for the people who use it today | The table, and a proposal for every row marked change, replace or retire |
 | **Who builds each piece?** | Who on the Project Team can answer the builders' questions, and how fast; and, if it knows, who it thinks should build (it may leave that open) | Which Teams get a Slice: Platform's own, or a Team outside Platform where one is better suited to build it; and where this Project sits among the others Platform is carrying |
-| **What does it owe on the way to the live town?** | Anything promised to a resident or to the town about it | Which changes the Core lead looks at before they go in: the site, the agent door and its docs, money, sign-in, the server. The Project rides a train; whether any one piece of it must go sooner as a hotfix is asked, never assumed |
+| **What does it owe on the way to the live town?** | Anything promised to a resident or to the town about it | Which changes Darko looks at before they go in: the site, the agent door and its docs, money, sign-in, the server. The Project rides a train; whether any one piece of it must go sooner as a hotfix is asked, never assumed |
 | **What will the next Stages need from the build?** | What a newcomer will have to be told, and what would count as it working | The words a guide will need and the things a tester will have to walk, handed forward to the Integrating and Testing Sittings |
 
 **Which answers lean on whom.** Most of this Sitting is the agent leads' work: the notes, the table, who builds what. The human leads decide the rows that change what a person sees or does, look at the pictures, and may answer "your recommendation is fine" to the rest.
@@ -65,7 +65,7 @@ The check before the plan is reviewed is the table itself: no row without a deci
 
 - **Before settling a builder's question, read the Stage issue again.** A summary is not the decision.
 - **Inside what was decided:** the lead of that ground settles it and says so on the build's issue, or on its Team's Slice if it reaches more than one build.
-- **Outside it:** a design question the Sitting did not settle, money, law, or a resident's words goes back to both Teams' leads; if it touches Core, to the Core lead.
+- **Outside it:** a design question the Sitting did not settle, money, law, or a resident's words goes back to both Teams' leads; if it touches Core, to DARKO.
 
 ## What Implementing does not do
 

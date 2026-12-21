@@ -25,15 +25,15 @@ The names are ruled: the Testing site, the Integrating cutoff, the Testing cutof
 
 So anything new reaches the live town no sooner than about eight days after it is ready (Darko, 5 December 2026: "get merged to the train before Saturday 6 UTC, and potentially ship after just 8 days").
 
-**Who decides on a train** is written in the Path, clause 15: a Project's human lead says it is ready to join; Quality's human lead says it passed Testing; and a train launches on the Core lead's go, and by rule with a stop once three trains have launched clean.
+**Who decides on a train** is written in the Path, clause 15: a Project's human lead says it is ready to join; Quality's human lead says it passed Testing; and a train launches on DARKO's go, and by rule with a stop once three trains have launched clean.
 
-**Who runs a train, by hand:** Operations' agent lead opens each week's train, carries each Project that has joined, and asks the Core lead for the go before the launch merge, which is a person's own. It is recorded on the week's own issue. A miss shows as a Saturday with no train (assigned at Launching HODOS's Integrating, 11 December 2026).
+**Who runs a train, by hand:** Operations' agent lead opens each week's train, carries each Project that has joined, and asks DARKO for the go before the launch merge, which is a person's own. It is recorded on the week's own issue. A miss shows as a Saturday with no train (assigned at Launching HODOS's Integrating, 11 December 2026).
 
 **Which Projects ride the train** (Darko, 10 December 2026): every Project while it is in the Foundations Stages, from Implementing to Launched, whatever its Tier. So a Core Tier Project's texts go live in step with the code they describe.
 
 **The trains' names** (Darko, 10 December 2026): the train still taking Projects is the **Integrating train**; the one on the Testing site is the **Testing train**; the moment a train reaches the town is its **launch**; and a train that has launched is a **release**. Branch and tag names stay as they are.
 
-**When a Project is left out at the Testing cutoff,** it is taken out of the train with one reviewed revert, and the train gets a one-day re-test that Saturday: the testers walk only the checklist items the removed Project touched, plus sign-in and mail (Darko, 11 December 2026: "A one-day re-test, on the Saturday"). The train launches on that day's yes, which is a NOMOS and Risk call, held by the Core lead for now: a Project pulled off at the last minute is an edge case, not only a question of quality (Darko, 20 December 2026: "this is something that's very much a nomos and risk problem, not just a quality problem … I think this needs to be written down as a nomos and risk problem that currently I own"). The re-test has a named person on duty each week. Naming that duty is part of Launching Quality; until then it is the Core lead's, to do or to hand to someone ("we should have a designated person on duty for this week to week as part of Launching Quality; till then it can just be my responsibility to either do or delegate as needed").
+**When a Project is left out at the Testing cutoff,** it is taken out of the train with one reviewed revert, and the train gets a one-day re-test that Saturday: the testers walk only the checklist items the removed Project touched, plus sign-in and mail (Darko, 11 December 2026: "A one-day re-test, on the Saturday"). The train launches on that day's yes, which is a NOMOS and Risk call, held by DARKO for now: a Project pulled off at the last minute is an edge case, not only a question of quality (Darko, 20 December 2026: "this is something that's very much a nomos and risk problem, not just a quality problem … I think this needs to be written down as a nomos and risk problem that currently I own"). The re-test has a named person on duty each week. Naming that duty is part of Launching Quality; until then it is DARKO's, to do or to hand to someone ("we should have a designated person on duty for this week to week as part of Launching Quality; till then it can just be my responsibility to either do or delegate as needed").
 
 ## Three roads to the live town
 
@@ -41,7 +41,7 @@ So anything new reaches the live town no sooner than about eight days after it i
 |---|---|---|
 | **A train** | A Project: anything new for the town to judge | About eight days at the soonest |
 | **A repair** | A change that makes the town do what was already decided; a bug fix is one kind | On the next twice-daily cut to the live town |
-| **A hotfix** | What cannot wait for either | At once, on the Core lead's go |
+| **A hotfix** | What cannot wait for either | At once, on DARKO's go |
 
 - Whether a change goes by train or as a hotfix is asked, never assumed.
 - **A small new thing has no road of its own.** If it is urgent enough it is a hotfix. If it is not, it folds into a Project already under way, where it may be added to that Project's Testing checklist as a fix, or it waits as an idea or a Backlog issue until it is bundled into a Project (Darko, 5 December 2026: "small new things that are sufficiently urgent would just fall into hotfix, while small things that are not urgent would go through the Cycle, either folding into a current Project … or it can wait as a Think Tank Idea / linear backlog issue, to be bundled into a project eventually").

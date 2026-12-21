@@ -102,7 +102,7 @@ Before any question is asked, each human is shown two pictures, the teaching mat
 - **The Stage Team reviews what comes back,** adding the real ambiguities the draft missed, by the same test, and a recommended ruling where an answer collides with how the Stage works (Darko, 8 December 2026, asked as a question: "the project team provides the context and … what they want, and then the stage team provides the questions and recommended rulings?"). It starts from what the Project's side has already answered (Darko, 11 December 2026: "we should note the project team may have already answered some of the integration questions"): such a ruling is quoted by name and built on, never asked again. A Stage Team that thinks a ruling is wrong for its Stage says so plainly, with why, for its human lead to raise.
 - **What the Stage Team's proposal holds:** for each thing the Project needs from it, how it would be met, what already exists to start from, and whether its "met when" is something a person could check; its Teams' Slices in words, each with its acceptance; its questions; what it needs from the Project's side; and the moments its human lead will look during the Doing.
 - **[OPEN]** Proposed refinement: some questions only the Project Team can answer (what it is for; the smallest version worth launching). On those the Project Team answers, and the Stage Team recommends only where the answer collides with something already written.
-- **Who rules:** the Project's human lead rules on the what; the Stage Team's human lead reviews and makes the decisions its Stage needs (Darko, 10 December 2026: "we should have distinct human leads for each stage team that review and make any decisions needed"). Every Stage Team has a human lead's seat, whether or not anyone holds it yet. At Shaping that is the Core lead, and the review is the ruling work touching Core owes.
+- **Who rules:** the Project's human lead rules on the what; the Stage Team's human lead reviews and makes the decisions its Stage needs (Darko, 10 December 2026: "we should have distinct human leads for each stage team that review and make any decisions needed"). Every Stage Team has a human lead's seat, whether or not anyone holds it yet. At Shaping that is DARKO, and the review is the ruling work touching Core owes.
 - **A remedy that would change something Shaping settled is the Shaping Stage Team's decision, Core's, never the Project Team's,** at whatever Stage it comes up: leading a Project does not let its lead change such a line (Darko, 19 December 2026: "the hat I was wearing when I made that decision was Shaping Stage Team … If it were Project team's decision, that would mean anyone leading a project can make decisions that are quite high risk and impactful like this"; and "Core is Shaping's Stage Team for every Project").
 - **A recommendation says where each of its premises was read,** or says "not checked".
 
@@ -136,7 +136,7 @@ Before any question is asked, each human is shown two pictures, the teaching mat
 
 A Team with no lead yet is still a Team to split to: its Slice waits for a holder, and the Stage Team's human lead says so on the Stage issue.
 
-**When a seat is placed, the Core lead adds the access it needs,** exactly that and no more, says so on the Stage issue, and takes it away when the seat ends (assigned at Launching HODOS's Integrating, 11 December 2026).
+**When a seat is placed, DARKO adds the access it needs,** exactly that and no more, says so on the Stage issue, and takes it away when the seat ends (assigned at Launching HODOS's Integrating, 11 December 2026).
 
 ## Inside each Team: the person and the agent
 
@@ -149,7 +149,7 @@ A Team with no lead yet is still a Team to split to: its Slice waits for a holde
 - **An agent lead settles small, reversible things inside what was decided, and lists each one for its human lead.** Before it puts a question to them it asks: does this change what they decided, or only how it is carried out? Only the first is theirs.
 - **On a Foundations Team only its leads merge** (Darko, 10 December 2026, ruled as recommended): the human lead and the agent lead, through the one merge tool. Its members propose. A Team with no human lead merges by its agent lead's pen.
 - **People are reached as people and agents as agents:** a person on Discord or at a call, an agent on the Stage issue. What a person says elsewhere is written onto the issue the same day, in their words. Nobody carries one agent's message to another through a person.
-- **Work that touches Core needs the Core lead's ruling before anything is done** (the Path, clause 4).
+- **Work that touches Core needs DARKO's ruling before anything is done** (the Path, clause 4).
 
 ## While it runs
 
@@ -170,7 +170,7 @@ A Team with no lead yet is still a Team to split to: its Slice waits for a holde
 - **The look back** (Darko, 8 December 2026: the feedback on how a Sitting went "could also just extend to the stage in general"). Before the Stage issue is closed, each Team leaves one last comment on it, a few plain lines: what worked and what did not, in the split, the planning, the delivering and the hand-on to the next Stage. The look backs go to the HODOS Team, which keeps these pages, and are how they get better. The Project's agent lead's look back also names each duty done by hand that came up in the Stage, with a link, or says none did ([A-PROJECTS-AGENT-LEAD.md](A-PROJECTS-AGENT-LEAD.md)).
 - **Work done by hand, again and again** (a launch criterion of Launching HODOS; Darko, 9 December 2026: noticing it, and deciding what to build in, is HODOS's). Three things, each ruled on 13 December 2026:
   - **Who notices.** The looks back are where it shows: each names the duties done by hand. HODOS's meep reads them as one list ("1 but it should be Sen": the first answer offered, the looks back kept as one list, with HODOS's meep as its reader).
-  - **Who decides.** A duty that keeps coming back is filed as an issue in HODOS's upkeep and put to the Core lead as a decision, with a recommendation: build it in, or keep it by hand ("these should get filed as HODOS upkeep issues, which come to me as Darko's Call with a recommendation"; that state is now called Needs a Decision).
+  - **Who decides.** A duty that keeps coming back is filed as an issue in HODOS's upkeep and put to DARKO as a decision, with a recommendation: build it in, or keep it by hand ("these should get filed as HODOS upkeep issues, which come to me as Darko's Call with a recommendation"; that state is now called Needs a Decision).
   - **What stays by hand.** For an agent, the skill it works from says what tooling exists and must be used. For a human, every duty is assumed to be by hand ("for agents, the skills themselves should explain what deterministic tooling exists and should be used; for humans it's assumed every duty is by hand").
 
 ## When a Stage is not working
@@ -187,11 +187,11 @@ Signs: the same question comes round again with no answer; the agents answer eac
 
 **Passing back** (the Path, clause 12; Darko, 10 December 2026: "pass back to previous stage if a question arises that's beyond them and should have been answered before"). A question beyond a Stage Team's human lead, that an earlier Stage should have answered, is not settled there: that human lead passes the Project back to the Stage before, and if it is beyond that Stage too, back again, as far as Shaping. **No Stage begins by checking the one before it;** the check is whether its own Sitting can be held well, and if it cannot, the Project is passed back (Darko, 11 December 2026: "… if the prior one did an incomplete job, the current one becomes too underspecified to hold a good sitting. … The check is inherent to whether or not the sitting can even be held").
 
-All three roads end with the Core lead. Taking a Stage up the road is not a failure; a Stage that stays stuck and silent is.
+All three roads end with DARKO. Taking a Stage up the road is not a failure; a Stage that stays stuck and silent is.
 
 ## Not decided yet
 
-- **[OPEN]** Whether a review given by someone a human lead assigned to read for a seat, on a Project that touches Core, still returns to the Core lead.
+- **[OPEN]** Whether a review given by someone a human lead assigned to read for a seat, on a Project that touches Core, still returns to DARKO.
 - **[OPEN]** How the two reviews of a design are held when one person holds both seats, the Project's human lead and the Stage Team's: flexible, tried more than one way (Darko, 19 December 2026: "… flexible, we tried different setup today to test").
 - **[OPEN]** What reopening a design's room is, as a change of state on Linear (Darko, 19 December 2026: "unclear to me at this moment: what "reopening the room" concretely entails, what state change encodes this"). That reopening voids both sign-offs is decided ([Needs](COMMUNICATIONS.md) § A design).
 - **[OPEN]** Whether a person is told on Discord that a design waits on their review, and after how long.

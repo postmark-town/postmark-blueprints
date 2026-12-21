@@ -37,7 +37,7 @@ A Team's folder sits where the Team sits: `FOUNDATIONS/OUTREACH/THE-TOWNS-VOICE/
 
 | The piece of work | The Team's page |
 |---|---|
-| Before a launch: reading what every Team's piece left, the weekend in one paragraph, and telling the Core lead once | [Core](../SKILLS/THE-WEEKEND-BEFORE-A-LAUNCH.md) |
+| Before a launch: reading what every Team's piece left, the weekend in one paragraph, and telling DARKO once | [Core](../SKILLS/THE-WEEKEND-BEFORE-A-LAUNCH.md) |
 | Before a launch: has the launch walked its Stages, and are the town's own promises kept | [Compliance](../NOMOS/COMPLIANCE/SKILLS/A-LAUNCH-HAS-WALKED-ITS-STAGES.md) |
 | Recommending a hotfix for something live that ends on a date | [NOMOS](../NOMOS/SKILLS/RECOMMENDING-A-HOTFIX.md) |
 | Before a launch: what lands on the town's clocks that weekend | [HODOS](SKILLS/THE-WEEKENDS-CLOCKS.md) |

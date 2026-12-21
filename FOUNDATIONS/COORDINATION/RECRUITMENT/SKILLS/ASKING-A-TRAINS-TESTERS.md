@@ -25,12 +25,12 @@ A train is walked on the Testing site by households, the week before it launches
 
 1. **Each household it asks is asked by name,** as a person or a household, never as a list. Nobody is assumed to be free: a yes is a yes for that week only.
 2. **Nobody is asked without the walk sheets in hand.**
-3. **What still nobody can cover is said,** to the Core lead, so he can decide who walks it or whether it is left unwalked.
+3. **What still nobody can cover is said,** to DARKO, so he can decide who walks it or whether it is left unwalked.
 
 ## What it hands on
 
 - To Quality: who said yes, and to what.
-- To the Core lead: what is not covered.
+- To DARKO: what is not covered.
 
 ## What it rests on
 

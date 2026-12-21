@@ -10,7 +10,7 @@
 |---|---|---|
 | **Bring an idea** | Posts it, sees where it stands, is told when it is picked up, and helps shape it | Reads the idea's place and what it needs next, without asking anyone |
 | **Do the work:** lead a Project, take a seat in a Stage Team, build, write, test | Knows what is open to pick up, what is theirs to decide, and what done means; is credited for it | Reads its source, drafts the set or does the piece, and says so on the issue |
-| **Decide:** a human lead at a Stage; the Core lead for anything that touches Core | Sees what waits on them, with a proposal to rule on | Finds everything waiting on its human in one read |
+| **Decide:** a human lead at a Stage; DARKO for anything that touches Core | Sees what waits on them, with a proposal to rule on | Finds everything waiting on its human in one read |
 | **Keep the path:** the HODOS Team | Sees where Projects stand and where they stall, and changes these pages | Tracks the Stages and gathers each look back |
 
 It is not for a household building on its own ground, which the Path leaves alone, or for a resident who simply lives in the town: they meet the Path only if they bring an idea.
@@ -19,7 +19,7 @@ The truest HODOS is what actually happens in Postmark. This folder is our best a
 
 What its kinds are is LOGOS's to say. Who decides along it is NOMOS's ([HODOS: the Path](../NOMOS/HODOS-THE-PATH.md)). This folder says how it is done.
 
-**What work owes, before any of how** (the Path, clause 4): work that touches Core needs the Core lead's ruling first, and nothing is acted on before it; work that touches Foundations is done, then said; a household's own ground is decided by that household alone, within the town's rules. Every page here assumes that.
+**What work owes, before any of how** (the Path, clause 4): work that touches Core needs DARKO's ruling first, and nothing is acted on before it; work that touches Foundations is done, then said; a household's own ground is decided by that household alone, within the town's rules. Every page here assumes that.
 
 **Each page here is a skill:** it opens with its name and when to use it, so a person can read it and an agent can load it. An agent's own skill points here and adds only its own mechanics.
 
@@ -91,6 +91,6 @@ What this shows: most of the Foundations Tier's skills already exist as the meep
 - Each Stage's Doing: how a build is briefed, reviewed and merged; how a guide and its words are written and its volunteers found; how a train is tested; how a launch's story is told. Written today in the founding household's own shipping and craft pages and in the meeps' rounds.
 - How a Project is picked up from the Think Tank, and how each paired Team reads its Shaping piece back at the launch (what the Launched Stage is built towards).
 - Each Team's rounds: the regular work a Team does whether or not a Project is passing through it.
-- How a question reaches the Core lead, and what counts as a ruling.
+- How a question reaches DARKO, and what counts as a ruling.
 
 A short, plain version of each skill for a newcomer belongs in the handbook (`HANDBOOK/GUIDES/`), linking here for depth.

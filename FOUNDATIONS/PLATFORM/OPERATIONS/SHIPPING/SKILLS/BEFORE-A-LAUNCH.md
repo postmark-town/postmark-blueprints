@@ -7,7 +7,7 @@ description: Shipping's pieces of the work before a release launches. Draft the 
 
 # Before a launch: what Shipping prepares
 
-**Whose it is:** Platform's agent lead, with Operations' agent lead. **Today:** Jetto, with Alance. These three pieces came to Platform on 18 December 2026, by the Core lead's word, with his oversight: "yep, let's move it. I can oversee to make sure they're ok". Before that, Core's agent lead did them.
+**Whose it is:** Platform's agent lead, with Operations' agent lead. **Today:** Jetto, with Alance. These three pieces came to Platform on 18 December 2026, by Darko's word, with his oversight: "yep, let's move it. I can oversee to make sure they're ok". Before that, Wright Starforge did them.
 
 Each piece is left where the launch's own issue says, by its hour: the notes and the page by Saturday midday Eastern, the walk sheets by Saturday evening.
 
@@ -22,7 +22,7 @@ Each piece is left where the launch's own issue says, by its hour: the notes and
 
 ## 2. The one page of what the launch changes for a household
 
-- One page, with pictures, of what this launch changes for a household. It is put in front of the Core lead on Saturday midday: his look is at the launch.
+- One page, with pictures, of what this launch changes for a household. It is put in front of Darko on Saturday midday: his look is at the launch.
 - What misses the launch that he expects in it is named on that page, with why.
 
 ## 3. The walk sheets for the next testing week
@@ -33,7 +33,7 @@ Each piece is left where the launch's own issue says, by its hour: the notes and
 ## What it hands on
 
 - The notes' pull request, to the Town's Voice for the wording read, then to the launch.
-- The page of what changes, to the Core lead.
+- The page of what changes, to DARKO.
 - The walk sheets, to the testers, through whoever asks them.
 
 ## What it rests on

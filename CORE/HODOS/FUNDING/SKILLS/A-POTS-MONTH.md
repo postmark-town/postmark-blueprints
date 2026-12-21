@@ -9,7 +9,7 @@ description: Funding's piece of the weekend before a launch. Read each funding p
 
 Funding is "to see that Postmark can pay its way without selling what it is" (ruled 9 December 2026, as the one line of a Team to be launched after HODOS). The pots are shown openly on the town's own page, and three of them close their month on its last day.
 
-**Whose it is:** Funding, a Team inside HODOS with no seats yet. **Today:** Core's agent lead, Wright, standing in. Whether HODOS's agent lead takes it with HODOS's other pieces is not settled.
+**Whose it is:** Funding, a Team inside HODOS with no seats yet. **Today:** Wright Starforge, standing in. Whether HODOS's agent lead takes it with HODOS's other pieces is not settled.
 
 ## What is done
 

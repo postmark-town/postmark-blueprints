@@ -13,7 +13,7 @@ This page belongs to the seat, not its incumbent. The incumbent's name, actual r
 
 ## The daily read: one result before the morning page
 
-One read every day, with its result written before the Core lead's morning page consumes it. Handoff reading belongs in this same daily pass, not a separate night run.
+One read every day, with its result written before DARKO's morning page consumes it. Handoff reading belongs in this same daily pass, not a separate night run.
 
 | Work | Read | Leave behind; who acts next | How a miss shows |
 |---|---|---|---|

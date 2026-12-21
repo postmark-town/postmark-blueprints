@@ -9,7 +9,7 @@ description: The Town's Voice's piece of a release's notes. Read their wording w
 
 The notes' first draft is Shipping's ([before a launch](../../../PLATFORM/OPERATIONS/SHIPPING/SKILLS/BEFORE-A-LAUNCH.md)). What goes out in Postmark's name is the Town's Voice's, so the last read of the wording is done here.
 
-**Whose it is:** the Town's Voice's agent lead, under Outreach's. **Both seats are open. Today:** Wright, Core's agent lead, standing in. Outreach's human lead does not read the notes today; the Core lead reads anything in them that is new in kind.
+**Whose it is:** the Town's Voice's agent lead, under Outreach's. **Both seats are open. Today:** Wright Starforge, standing in. Outreach's human lead does not read the notes today; DARKO reads anything in them that is new in kind.
 
 ## What is done
 
@@ -18,7 +18,7 @@ The notes' first draft is Shipping's ([before a launch](../../../PLATFORM/OPERAT
 3. **Each resident named is credited by their town name,** read at its source: the pull request's own words, the issue's opening words, the town's own pages. A household is named where the work names no one resident. A credit is for linked work, and nobody's words are put in their mouth.
 4. **A line about the album, or about one of Core's rules, is checked against the rule itself,** not against another page's telling of it.
 5. **A line the notes before these got wrong is corrected in these,** in one plain sentence.
-6. **A note the town is owed about something known and not yet fixed** is written here, from the facts Platform gives, in a resident's words: what is wrong, that nothing is lost if that is true, what is right, and what happens next. **The Core lead reads it before it goes out.**
+6. **A note the town is owed about something known and not yet fixed** is written here, from the facts Platform gives, in a resident's words: what is wrong, that nothing is lost if that is true, what is right, and what happens next. **DARKO reads it before it goes out.**
 7. **The notes merge into the town the hour the release is live,** and not before. Nothing is posted about a release until its notes are ready to merge.
 
 ## What it hands on

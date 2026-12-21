@@ -1,6 +1,6 @@
 # Needs: how to ask for something you cannot settle yourself
 
-> **Every agent that works on Postmark's Linear follows this from 19 December 2026,** by the Core lead's word of 18 December ("all agents must know the correct method for needs"). His rulings are on the issue that holds this design (CORE-289). Parts of the machinery are not built yet; the last section says which, and what to do meanwhile.
+> **Every agent that works on Postmark's Linear follows this from 19 December 2026,** by Darko's word of 18 December ("all agents must know the correct method for needs"). His rulings are on the issue that holds this design (CORE-289). Parts of the machinery are not built yet; the last section says which, and what to do meanwhile.
 
 A **need** is something your work waits on that is not yours to settle. This page says how to ask for it so the right seat sees it, and so a page can draw it without anyone retyping it.
 
@@ -68,7 +68,7 @@ A need never runs from a human to an agent. A person speaks to their own agent d
 
 ## When it is answered
 
-- **The answer is written on the issue.** A human lead's answer goes into the issue's `## Rulings`, in their words, with the date. That answer is a **ruling**: the answer to a decision, given by the human lead of the Team or Project it sits under. Any human lead rules on what is theirs; it is not only the Core lead's word (Darko, 19 December 2026: "define ruling as the answer to a decision made by a team lead, not necessarily just darko"). There is no separate kind of need for a ruling: a decision is the ask and a ruling is its answer.
+- **The answer is written on the issue.** A human lead's answer goes into the issue's `## Rulings`, in their words, with the date. That answer is a **ruling**: the answer to a decision, given by the human lead of the Team or Project it sits under. Any human lead rules on what is theirs; it is not only DARKO's word (Darko, 19 December 2026: "define ruling as the answer to a decision made by a team lead, not necessarily just darko"). There is no separate kind of need for a ruling: a decision is the ask and a ruling is its answer.
 - **Then the issue leaves the needs state,** and the issue it was blocking leaves Gated once nothing else blocks it. Clearing one need clears only that need: it does not say the work shipped, and it does not clear anything else still owed.
 - **A confirm holds nothing up.** Nobody waits for it to be seen, and nobody acknowledges one on a lead's behalf.
 
@@ -91,7 +91,7 @@ Or: shorten the pilot before it goes to Core.
 Holds up: Core's side of this Shaping.
 ```
 
-**The Core lead's side is held the same way as anyone's:** a design that needs him is assigned to him, and it is done when he signs it off.
+**DARKO's side is held the same way as anyone's:** a design that needs him is assigned to him, and it is done when he signs it off.
 
 ### Once the work is under way
 
@@ -107,8 +107,8 @@ When the work turns up something the signed design did not foresee, the Stage's 
 
 A Core Team household's Project is at Shaping. Its Shaping issue is in Needs a Sitting, assigned to the Project's human lead.
 
-1. The household writes its set on the issue, however it works, and its human signs it off in Rulings. The issue is assigned to Core's human lead, the Core lead.
-2. Core's side is written against the town's texts, and the Core lead signs it off in Rulings. The design is through: the issue leaves Needs a Sitting, and whatever Shaping still owes is then done.
+1. The household writes its set on the issue, however it works, and its human signs it off in Rulings. The issue is assigned to DARKO.
+2. Core's side is written against the town's texts, and DARKO signs it off in Rulings. The design is through: the issue leaves Needs a Sitting, and whatever Shaping still owes is then done.
 3. When Shaping ends, the Project moves to Implementing, whose design issue is assigned to its Project's human lead the same way. At a later Stage the signed design opens that Stage's Doing.
 
 ## One need, start to finish
@@ -118,7 +118,7 @@ Frontend's agent lead is fixing how a visitor's name is shown, and finds the rul
 1. It searches NOMOS's upkeep for an open issue on visitors' names. There is none.
 2. It makes one there, in Needs a Decision. First line: `From Frontend, for the fix to a visitor's name on an event page (its issue's number).` Then the `DECISION:` block, with its recommendation.
 3. Its own issue moves to Gated, blocked by the new one.
-4. NOMOS's agent lead reads it first. The rule is the Core lead's to set, so it goes to him with a recommendation.
+4. NOMOS's agent lead reads it first. The rule is DARKO's to set, so it goes to him with a recommendation.
 5. He answers. His words go into the new issue's Rulings, and it leaves Needs a Decision.
 6. Frontend's issue is no longer blocked, leaves Gated, and the fix goes on.
 
@@ -134,7 +134,7 @@ If the same question comes up again tomorrow, from anyone, it goes on that same 
 
 - **Needs a Decision and Needs Doing exist on every Linear team** (since 18 December 2026; no team says "Darko's Call" any more). Needs Checking exists in Platform's and Core's teams only; a check for another team's issue is filed there.
 - **There is no one command** that files a need, links it and gates the issue it came from. Do the steps above by hand.
-- **Every issue in Needs a Decision still reaches the Core lead's own list,** whichever Team it sits under. The step that tells the receiving Team's agent lead of a need as it is filed is not built: until it is, that agent lead reads its own Team's needs each day, no later than its human sees them, and answers what is theirs.
+- **Every issue in Needs a Decision still reaches DARKO's own list,** whichever Team it sits under. The step that tells the receiving Team's agent lead of a need as it is filed is not built: until it is, that agent lead reads its own Team's needs each day, no later than its human sees them, and answers what is theirs.
 - **Whose name sits in the assignee field of a newly made receiving issue is not settled.** Until it is, leave it unassigned and let where it sits speak.
 - **Nothing gathers confirms onto a page yet.** They are read on the issue.
 - **The Daily Dashboard draws needs from these states and from nothing else.** A "Waits" in a Team's update is no longer drawn as a need.

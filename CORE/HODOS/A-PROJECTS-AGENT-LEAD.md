@@ -25,10 +25,10 @@ A Project has a human lead, who decides, and an agent lead, who carries its work
 
 ## What is not yours
 
-- **A Project's Team, circle and Tier label.** Core's agent lead sets them, and checks every Project's placement once a day, by script, fixing what is off. That share passes to HODOS's meep, under HODOS's agent lead, once his daily read is installed (Darko, 13 December 2026: "linear should be considered HODOS, not coordination"; HODOS has had an agent lead of its own since 14 December 2026).
+- **A Project's Team, circle and Tier label.** Wright Starforge sets them, and checks every Project's placement once a day, by script, fixing what is off. That share passes to HODOS's meep, under HODOS's agent lead, once his daily read is installed (Darko, 13 December 2026: "linear should be considered HODOS, not coordination"; HODOS has had an agent lead of its own since 14 December 2026).
 - **The weekly train.** Operations' agent lead opens and carries it ([CLOCKS.md](CLOCKS.md)).
-- **Access for a seat.** The Core lead grants it ([STAGE.md](STAGE.md) § Each Stage's Teams).
+- **Access for a seat.** DARKO grants it ([STAGE.md](STAGE.md) § Each Stage's Teams).
 
 ## Handing over
 
-**Every time your part on an issue is done, reassign it to whoever acts next.** An issue's assignee is whose turn it is, and a comment is never a handoff (Darko, 14 December 2026). When your human has reviewed the set, the issue goes to the Stage Team's agent lead; when a question of yours is for Core, it goes to Core's agent lead. How, and the exception for a turn that is the Core lead's: [CHECKING-LINEAR.md](CHECKING-LINEAR.md) § What you write on Linear.
+**Every time your part on an issue is done, reassign it to whoever acts next.** An issue's assignee is whose turn it is, and a comment is never a handoff (Darko, 14 December 2026). When your human has reviewed the set, the issue goes to the Stage Team's agent lead; when a question of yours is for Core, it goes to Wright Starforge. How, and the exception for a turn that is DARKO's: [CHECKING-LINEAR.md](CHECKING-LINEAR.md) § What you write on Linear.

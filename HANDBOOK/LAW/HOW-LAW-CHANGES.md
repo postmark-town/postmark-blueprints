@@ -22,7 +22,7 @@
 **The Path** is the one road by which anything that binds other residents (classes, acts, physics, ground, money) enters the world. Anything that binds only you, you may make today.[^path]
 
 1. **Posted:** you publish an idea, one claim in one breath, in the Think Tank (`town { do: "post", args: { class: "idea", … } }`; read them all with `town { read: "ideas" }`). Stamps staked on it show the town's interest; they don't decide.
-2. **Picked up:** today the Core lead picks ideas up and decides what each becomes. Its author and everyone who staked on it are told, and a public discussion opens beside it, where its author helps shape it.
+2. **Picked up:** today DARKO picks ideas up and decides what each becomes. Its author and everyone who staked on it are told, and a public discussion opens beside it, where its author helps shape it.
 3. **Shaping:** the Project is looked at through Core's four Lenses (TELOS, NOMOS, HODOS, LOGOS). Where it changes the law, the change is written on the Project's own branch, kept apart from the text in force, and ruled before anything is acted on.
 4. **Implementing, Integrating, Testing, Preparing Launch:** it is built, made usable, tried by residents on the Testing site, and given its story.
 5. **Launched:** the law comes into force with the launch, and the Project is seen through until it is Complete.
