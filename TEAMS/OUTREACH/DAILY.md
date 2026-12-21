@@ -39,7 +39,7 @@ Then a block for each Team, its first line that Team's one sentence:
 
 ## 3. What goes in "Calls"
 
-Every line under `### Calls` is a call from Outreach to one Team: `- **Waits** · Outreach → <To Team>: <what is asked>. Holds up: <what waits>.` or `- **Tells** · Outreach → <To Team>: <what was done or found>.` The To Team is a Team, never a person or an agent; what is the Core lead's to decide goes to Core. A call is written once, here, and no Team above repeats it. A decision already in Darko's picker is not written as a call. The shape and its rules are `TEAMS/TEAM-LEAD.md`.
+Every line under `### Calls` is a call from Outreach to one Team: `- **Waits** · Outreach → <To Team>: <what is asked>. Holds up: <what waits>.` or `- **Tells** · Outreach → <To Team>: <what was done or found>.` The To Team is a Team, never a person or an agent; what is DARKO's to decide goes to Core. A call is written once, here, and no Team above repeats it. A decision already in Darko's picker is not written as a call. The shape and its rules are `TEAMS/TEAM-LEAD.md`.
 
 | What the reads show | Mark | To |
 |---|---|---|

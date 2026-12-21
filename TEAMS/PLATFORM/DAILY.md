@@ -40,7 +40,7 @@ Each is written as "Taken by Platform", with what is being done. One still open 
 
 ## 3. What it carries up
 
-What is addressed to the Core lead (a look before merge that is money, law or a Core text; a go on the box), to Wright, or to Rei as the meeps' steward.
+What is addressed to DARKO (a look before merge that is money, law or a Core text; a go on the box), to Wright, or to Rei as the meeps' steward.
 
 ## 4. Write the update
 

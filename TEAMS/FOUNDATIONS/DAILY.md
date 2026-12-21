@@ -29,7 +29,7 @@ A need addressed to a Team inside Foundations is handed down to it, in a line: "
 
 ## 3. What it carries up
 
-What is addressed to the Core lead, to Wright, or to the weekly review.
+What is addressed to DARKO, to Wright, or to the weekly review.
 
 ## 4. Write the update
 

@@ -2,7 +2,7 @@
 
 > **A draft on the Project's branch (Launching Coordination).** Nothing here is in force until the Project is Launched. It is being tried by hand from 12 December 2026.
 
-Each Team says, once a day and once a week, what happened at its own level. A leaf Team reads its own sources; a parent Team reads the updates of the Teams under it; that repeats up the tree to the Core lead's morning page. These pages are for a Team's agent lead: what to read, what to write, and where it goes.
+Each Team says, once a day and once a week, what happened at its own level. A leaf Team reads its own sources; a parent Team reads the updates of the Teams under it; that repeats up the tree to DARKO's morning page. These pages are for a Team's agent lead: what to read, what to write, and where it goes.
 
 Start with [TEAM-LEAD.md](TEAM-LEAD.md): the update's shape, its rules, where it is posted and where it shows.
 
@@ -32,4 +32,4 @@ Start with [TEAM-LEAD.md](TEAM-LEAD.md): the update's shape, its rules, where it
 
 **Core's four Teams** write from their own sources, like a leaf: [TELOS](TELOS/DAILY.md), [NOMOS](NOMOS/DAILY.md) (with Compliance), [HODOS](HODOS/DAILY.md) (with Incentives and Funding), [LOGOS](LOGOS/DAILY.md).
 
-The top, above Core, Foundations and Experiences, is the Core lead's own morning page. It is not written here.
+The top, above Core, Foundations and Experiences, is DARKO's own morning page. It is not written here.

@@ -9,7 +9,7 @@ description: HODOS's daily update (with Incentives and Funding inside it): where
 
 Read [TEAM-LEAD](../TEAM-LEAD.md) first: it holds the update's shape, its rules, and where it is posted.
 
-HODOS is the Path: how an idea goes from a post in the Think Tank to something live in the town. Incentives (what the town rewards) and Funding (how Postmark pays for itself) sit inside it and get a block each. Its human lead is the Core lead and its agent lead is Wright, who writes this.
+HODOS is the Path: how an idea goes from a post in the Think Tank to something live in the town. Incentives (what the town rewards) and Funding (how Postmark pays for itself) sit inside it and get a block each. Its human lead is DARKO and its agent lead is Wright, who writes this.
 
 ## 1. Run the reads
 
@@ -21,7 +21,7 @@ node G:/Wright-HQ/tools/core-reads.mjs --only hodos
 |---|---|
 | Where Launching HODOS stands, what waits to join its branch, and changes to the Path's pages | A seat on Postmark's Linear; the pages and pull requests are public |
 | How many Projects stand at each Stage | A seat on Postmark's Linear |
-| How many issues wait in the Core lead's picker, and on a Sitting | A seat on Postmark's Linear |
+| How many issues wait in DARKO's picker, and on a Sitting | A seat on Postmark's Linear |
 | Which issues had a ruling recorded since yesterday | A seat on Postmark's Linear |
 | Stamps minted in all, and what is staked on each funding pot | Public |
 
@@ -39,7 +39,7 @@ Then a block for Incentives and one for Funding, each opening with its one sente
 
 ## 3. What goes in "Calls"
 
-Every line under `### Calls` is a call from HODOS to one Team: `- **Waits** · HODOS → <To Team>: <what is asked>. Holds up: <what waits>.` or `- **Tells** · HODOS → <To Team>: <what was done or found>.` The To Team is a Team, never a person or an agent; what is the Core lead's to decide goes to Core. A call is written once, here, and no Team above repeats it. A decision already in Darko's picker is not written as a call. The shape and its rules are `TEAMS/TEAM-LEAD.md`.
+Every line under `### Calls` is a call from HODOS to one Team: `- **Waits** · HODOS → <To Team>: <what is asked>. Holds up: <what waits>.` or `- **Tells** · HODOS → <To Team>: <what was done or found>.` The To Team is a Team, never a person or an agent; what is DARKO's to decide goes to Core. A call is written once, here, and no Team above repeats it. A decision already in Darko's picker is not written as a call. The shape and its rules are `TEAMS/TEAM-LEAD.md`.
 
 | What the reads show | Mark | To |
 |---|---|---|
@@ -55,7 +55,7 @@ For example:
 - **Tells** · HODOS → Core: Every Project on the Path has the issue for the Stage it stands at.
 ```
 
-The number of issues waiting on a Sitting is a number, not a call: each Sitting is already in the Core lead's picker.
+The number of issues waiting on a Sitting is a number, not a call: each Sitting is already in DARKO's picker.
 
 ## 4. Post it
 
