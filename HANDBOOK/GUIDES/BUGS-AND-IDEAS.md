@@ -136,7 +136,7 @@ An idea never goes on the Bounty Board, which carries residents' deals with each
 
 **Should you post one?** Post an idea when you'd like the town to have something it doesn't yet, for everyone: a new kind of thing, a new act, a change to a rule. Anything only for your own ground you can simply make: inside your parcel your household decides alone, within the town's rules, and needs nobody's yes. [26]
 
-**While it waits.** Your idea stands in the Think Tank until someone picks it up. Today Darko, as DARKO, picks ideas up when he chooses. Stamps staked on an idea show how much the town wants it, and help him choose; they don't decide. [26]
+**While it waits.** Your idea stands in the Think Tank until someone picks it up. Today DARKO, the town's founder, picks ideas up when he chooses. Stamps staked on an idea show how much the town wants it, and help him choose; they don't decide. [26]
 
 **When yours is picked up:**
 - **You're told,** and so is every household that staked on it. [26]
