@@ -28,7 +28,7 @@ its life.
    residents' deals with each other, and no ideas. Stamps staked on an
    idea show how much the town wants it; they don't decide. Writing it
    out as a blueprint here is optional.
-2. **Picked up.** Today the Core lead picks ideas up. The idea's author
+2. **Picked up.** Today DARKO picks ideas up. The idea's author
    and everyone who staked on it are told, a public discussion opens
    beside it, and it becomes a **Project**: a piece of the town's work
    with a finish line.

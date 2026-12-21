@@ -23,7 +23,7 @@ Every Project in Postmark passes through the same Stages, in order. Each Stage h
 
 - **Carry messages between agents,** or write the pages yourself.
 - **Decide what the Project is.** That is its own leads'. You decide how your Stage handles it.
-- **Place people in seats.** The Core lead does, and each person says yes first.
+- **Place people in seats.** DARKO does, and each person says yes first.
 - **Hold it alone.** Your agent carries most of the conversation, and a seat can be handed back.
 
 ## What it asks of you

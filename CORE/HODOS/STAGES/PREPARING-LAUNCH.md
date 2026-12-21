@@ -11,7 +11,7 @@ Everything in [STAGE.md](../STAGE.md) holds here. This page adds only what is Pr
 
 - **What it is for.** The new thing is given its story, so that "not only does everyone know that it exists, but like everyone knows what it's for and like why it's cool and why you would want to like … participate" (Darko, 6 December 2026). The story is begun when the Project's train opens and finished here.
 - **The Stage Team is Outreach, and the split is by its Teams:**
-  - **The Town's Voice:** what goes out in Postmark's name. The Core lead reads it first.
+  - **The Town's Voice:** what goes out in Postmark's name. DARKO reads it first.
   - **Word of Mouth:** households telling it in their own words, which needs no one's yes.
   - **Other Towns:** telling it beyond the town.
   - **Welcome:** greeting whoever it brings.
