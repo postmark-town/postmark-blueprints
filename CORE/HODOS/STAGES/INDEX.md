@@ -43,8 +43,8 @@ Posted ──► Shaping ──► Implementing ──► Integrating ──► 
 
 ## Integrating (Coordination)
 
-- **What happens.** The Project is made usable by everyone who has to run it or use it: its guide, its words wherever the change shows (the site, the agent door, the handbook), and its testers found. Then it joins a train.
-- **Who does it.** Coordination: Knowledge for the words, Recruitment for the testers.
+- **What happens.** The Project is made usable by everyone who has to run it or use it: its guide, its words wherever the change shows (the site, the agent door, the handbook), and the volunteers it needs found: to test it, to maintain it, and to drive it to Launch and beyond. Then it joins a train.
+- **Who does it.** Coordination: Knowledge for the words, Recruitment for the volunteers, its testers among them.
 - **How it ends.** It has joined a train before that train's Integrating cutoff ([CLOCKS.md](../CLOCKS.md)). A Project that arrives later rides the next train. Coordination's human lead says when a Project is through this Stage (the Path, clause 15).
 - **Its page.** [INTEGRATING.md](INTEGRATING.md), a first cut: what its Sitting must come out knowing, from Launching HODOS's own Integrating Sitting; its Doing is not written yet.
 
