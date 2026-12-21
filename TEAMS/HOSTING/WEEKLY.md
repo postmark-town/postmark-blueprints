@@ -28,7 +28,7 @@ It is built from the week's daily updates, not from the box again. If a day has 
 
 ## 3. What the Team asks to have ruled
 
-At most five questions for the weekly review, each with a recommended answer and one line of why. A question that would name an open weakness is never asked here: it goes to the Core lead in the terminal.
+At most five questions for the weekly review, each with a recommended answer and one line of why. A question that would name an open weakness is never asked here: it goes to DARKO in the terminal.
 
 They go in "Escalated to Operations", each marked `For the weekly review`.
 

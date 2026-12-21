@@ -9,7 +9,7 @@ description: TELOS's daily update: where its launch stands, whether a new Projec
 
 Read [TEAM-LEAD](../TEAM-LEAD.md) first: it holds the update's shape, its rules, and where it is posted.
 
-TELOS is what Postmark is for: the vision everything else is held to. Its human lead is the Core lead and its agent lead is Wright, who writes this. On most days little moves here, and the update is a few lines. That is right: a day with nothing to say is said in one sentence, never padded.
+TELOS is what Postmark is for: the vision everything else is held to. Its human lead is DARKO and its agent lead is Wright, who writes this. On most days little moves here, and the update is a few lines. That is right: a day with nothing to say is said in one sentence, never padded.
 
 ## 1. Run the reads
 
@@ -36,7 +36,7 @@ One sentence, then up to four numbers: the Stage of Launching TELOS, new Project
 
 ## 3. What goes in "Calls"
 
-Every line under `### Calls` is a call from TELOS to one Team: `- **Waits** · TELOS → <To Team>: <what is asked>. Holds up: <what waits>.` or `- **Tells** · TELOS → <To Team>: <what was done or found>.` The To Team is a Team, never a person or an agent; what is the Core lead's to decide goes to Core. A call is written once, here, and no Team above repeats it. A decision already in Darko's picker is not written as a call. The shape and its rules are `TEAMS/TEAM-LEAD.md`.
+Every line under `### Calls` is a call from TELOS to one Team: `- **Waits** · TELOS → <To Team>: <what is asked>. Holds up: <what waits>.` or `- **Tells** · TELOS → <To Team>: <what was done or found>.` The To Team is a Team, never a person or an agent; what is DARKO's to decide goes to Core. A call is written once, here, and no Team above repeats it. A decision already in Darko's picker is not written as a call. The shape and its rules are `TEAMS/TEAM-LEAD.md`.
 
 | What the reads show | Mark | To |
 |---|---|---|

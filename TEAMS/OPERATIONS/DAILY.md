@@ -39,7 +39,7 @@ Each is written in the update as "Taken by Operations", with what is being done.
 
 ## 3. What it carries up
 
-Everything else, unchanged, opening "From Shipping:", "From Hosting:" or "From MeepOps:". Most are addressed to Platform's agent lead, to Rei as the meeps' steward, or to the Core lead.
+Everything else, unchanged, opening "From Shipping:", "From Hosting:" or "From MeepOps:". Most are addressed to Platform's agent lead, to Rei as the meeps' steward, or to DARKO.
 
 ## 4. Write the update
 

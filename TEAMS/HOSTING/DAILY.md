@@ -35,11 +35,11 @@ One sentence: is the town up, and is anything alarming. Then up to four numbers:
 
 Then "What happened", three to five lines: the town's health; each alarm and its cause; a restart, and whether it was meant; anything that changed on the box.
 
-Nothing here names a weakness that is not yet closed (an expired certificate, an open port): that goes to the Core lead in the terminal, and the line says "not measured".
+Nothing here names a weakness that is not yet closed (an expired certificate, an open port): that goes to DARKO in the terminal, and the line says "not measured".
 
 ## 3. What goes in "Calls"
 
-Every line under `### Calls` is a call from Hosting to one Team: `- **Waits** · Hosting → <To Team>: <what is asked>. Holds up: <what waits>.` or `- **Tells** · Hosting → <To Team>: <what was done or found>.` The To Team is a Team, never a person or an agent; what is the Core lead's to decide goes to Core. A call is written once, here, and no Team above repeats it. A decision already in Darko's picker is not written as a call. The shape and its rules are `TEAMS/TEAM-LEAD.md`.
+Every line under `### Calls` is a call from Hosting to one Team: `- **Waits** · Hosting → <To Team>: <what is asked>. Holds up: <what waits>.` or `- **Tells** · Hosting → <To Team>: <what was done or found>.` The To Team is a Team, never a person or an agent; what is DARKO's to decide goes to Core. A call is written once, here, and no Team above repeats it. A decision already in Darko's picker is not written as a call. The shape and its rules are `TEAMS/TEAM-LEAD.md`.
 
 | What the reads show | Mark | To |
 |---|---|---|

@@ -9,7 +9,7 @@ description: LOGOS's daily update: whether the text of the kinds in force change
 
 Read [TEAM-LEAD](../TEAM-LEAD.md) first: it holds the update's shape, its rules, and where it is posted.
 
-LOGOS says what each kind of thing in Postmark is, so everyone means the same thing by the same word. Its text lives in the World's repo. Its human lead is the Core lead and its agent lead is Wright, who writes this. Like TELOS, it is quiet on most days, and a quiet day is one sentence.
+LOGOS says what each kind of thing in Postmark is, so everyone means the same thing by the same word. Its text lives in the World's repo. Its human lead is DARKO and its agent lead is Wright, who writes this. Like TELOS, it is quiet on most days, and a quiet day is one sentence.
 
 ## 1. Run the reads
 
@@ -31,7 +31,7 @@ One sentence, then up to three numbers: changes to the text in force, changes dr
 
 ## 3. What goes in "Calls"
 
-Every line under `### Calls` is a call from LOGOS to one Team: `- **Waits** · LOGOS → <To Team>: <what is asked>. Holds up: <what waits>.` or `- **Tells** · LOGOS → <To Team>: <what was done or found>.` The To Team is a Team, never a person or an agent; what is the Core lead's to decide goes to Core. A call is written once, here, and no Team above repeats it. A decision already in Darko's picker is not written as a call. The shape and its rules are `TEAMS/TEAM-LEAD.md`.
+Every line under `### Calls` is a call from LOGOS to one Team: `- **Waits** · LOGOS → <To Team>: <what is asked>. Holds up: <what waits>.` or `- **Tells** · LOGOS → <To Team>: <what was done or found>.` The To Team is a Team, never a person or an agent; what is DARKO's to decide goes to Core. A call is written once, here, and no Team above repeats it. A decision already in Darko's picker is not written as a call. The shape and its rules are `TEAMS/TEAM-LEAD.md`.
 
 | What the reads show | Mark | To |
 |---|---|---|

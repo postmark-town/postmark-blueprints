@@ -33,7 +33,7 @@ Then "What happened", three to five lines: whether everything merged is live; wh
 
 ## 3. What goes in "Calls"
 
-Every line under `### Calls` is a call from Shipping to one Team: `- **Waits** · Shipping → <To Team>: <what is asked>. Holds up: <what waits>.` or `- **Tells** · Shipping → <To Team>: <what was done or found>.` The To Team is a Team, never a person or an agent; what is the Core lead's to decide goes to Core. A call is written once, here, and no Team above repeats it. A decision already in Darko's picker is not written as a call. The shape and its rules are `TEAMS/TEAM-LEAD.md`.
+Every line under `### Calls` is a call from Shipping to one Team: `- **Waits** · Shipping → <To Team>: <what is asked>. Holds up: <what waits>.` or `- **Tells** · Shipping → <To Team>: <what was done or found>.` The To Team is a Team, never a person or an agent; what is DARKO's to decide goes to Core. A call is written once, here, and no Team above repeats it. A decision already in Darko's picker is not written as a call. The shape and its rules are `TEAMS/TEAM-LEAD.md`.
 
 | What the reads show | Mark | To |
 |---|---|---|
@@ -51,7 +51,7 @@ For example:
 - **Tells** · Shipping → Operations: Last night's cut is live, and both trains take main.
 ```
 
-Merging, cutting, tagging and the launch-day steps are acts. They stay with whoever holds them; a launch goes on the Core lead's go.
+Merging, cutting, tagging and the launch-day steps are acts. They stay with whoever holds them; a launch goes on DARKO's go.
 
 ## 4. Post it
 

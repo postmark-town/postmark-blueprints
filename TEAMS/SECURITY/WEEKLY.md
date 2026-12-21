@@ -20,12 +20,12 @@ Read [TEAM-LEAD](../TEAM-LEAD.md) and [Security's daily page](DAILY.md) first. T
 ## 2. Write the update
 
 - **One sentence:** the queue was read every day, or on which days it was not.
-- **What happened,** in at most four lines: the days read; a Project that changed Stage or sat still all week; a fix that is live and that the Core lead has said may be told.
+- **What happened,** in at most four lines: the days read; a Project that changed Stage or sat still all week; a fix that is live and that DARKO has said may be told.
 - **What last week's update promised,** and whether each thing happened.
 
 ## 3. What the Team asks to have ruled
 
-At most five questions for the weekly review, about the Team's own shape and work (who holds a seat, what a household should be told to do), each with a recommended answer. A question that would reveal a weakness is never asked here: it goes to the Core lead in the terminal.
+At most five questions for the weekly review, about the Team's own shape and work (who holds a seat, what a household should be told to do), each with a recommended answer. A question that would reveal a weakness is never asked here: it goes to DARKO in the terminal.
 
 ## 4. Post it
 

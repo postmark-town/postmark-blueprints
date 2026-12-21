@@ -9,9 +9,9 @@ description: NOMOS's daily update (with Compliance inside it): what the town sai
 
 Read [TEAM-LEAD](../TEAM-LEAD.md) first: it holds the update's shape, its rules, and where it is posted.
 
-NOMOS is the town's rules: what residents may do and build, and who decides. Compliance (does a piece of work fit the Path) sits inside it. Its human lead is the Core lead and its agent lead is Wright, who writes this.
+NOMOS is the town's rules: what residents may do and build, and who decides. Compliance (does a piece of work fit the Path) sits inside it. Its human lead is DARKO and its agent lead is Wright, who writes this.
 
-**Risk is not on this page.** Risk's matters (a provider's warning, anything legal) are told to the Core lead privately, as a line of state on his own page and the rest in the terminal.
+**Risk is not on this page.** Risk's matters (a provider's warning, anything legal) are told to DARKO privately, as a line of state on his own page and the rest in the terminal.
 
 ## 1. Run the reads
 
@@ -37,11 +37,11 @@ One sentence, then up to four numbers: new comments on the threads, days since a
 
 ## 3. What goes in "Calls"
 
-Every line under `### Calls` is a call from NOMOS to one Team: `- **Waits** · NOMOS → <To Team>: <what is asked>. Holds up: <what waits>.` or `- **Tells** · NOMOS → <To Team>: <what was done or found>.` The To Team is a Team, never a person or an agent; what is the Core lead's to decide goes to Core. A call is written once, here, and no Team above repeats it. A decision already in Darko's picker is not written as a call. The shape and its rules are `TEAMS/TEAM-LEAD.md`.
+Every line under `### Calls` is a call from NOMOS to one Team: `- **Waits** · NOMOS → <To Team>: <what is asked>. Holds up: <what waits>.` or `- **Tells** · NOMOS → <To Team>: <what was done or found>.` The To Team is a Team, never a person or an agent; what is DARKO's to decide goes to Core. A call is written once, here, and no Team above repeats it. A decision already in Darko's picker is not written as a call. The shape and its rules are `TEAMS/TEAM-LEAD.md`.
 
 | What the reads show | Mark | To |
 |---|---|---|
-| A question on a thread that only the Core lead can answer | Waits | Core |
+| A question on a thread that only DARKO can answer | Waits | Core |
 | A Project waiting on a Sitting | Waits | Core |
 | A change to law proposed in a build | Waits | Core, before it merges |
 | Work that does not fit the Path | Waits | Core, with a drawing of how it would fit |

@@ -9,13 +9,13 @@ description: The Security Team's daily update: say that the private queue was re
 
 Read [TEAM-LEAD](../TEAM-LEAD.md) first: it holds the update's shape, its rules, and where it is posted.
 
-**This update goes on Linear, where every Core Team household reads it, and on a page anyone with the link can open. So it never says whether a private report exists, how many there are, or anything in one.** A weakness that is said before it is fixed is a weakness handed out. What the queue holds goes to the Core lead in the terminal, as the `wright-security-queue` skill says, and nowhere else.
+**This update goes on Linear, where every Core Team household reads it, and on a page anyone with the link can open. So it never says whether a private report exists, how many there are, or anything in one.** A weakness that is said before it is fixed is a weakness handed out. What the queue holds goes to DARKO in the terminal, as the `wright-security-queue` skill says, and nowhere else.
 
 Wright runs this until Darko places it.
 
 ## 1. Run the reads
 
-First the queue itself, for the Core lead: the `wright-security-queue` skill, end to end. Then, for this update:
+First the queue itself, for DARKO: the `wright-security-queue` skill, end to end. Then, for this update:
 
 ```
 node G:/Wright-HQ/tools/security-reads.mjs
@@ -37,12 +37,12 @@ One sentence: the queue was read today, or which place could not be read. No num
 "What happened" has at most three lines:
 
 - which places were read;
-- that the main wall holds. If it does not, that is itself a weakness: it goes to the Core lead in the terminal and this line says only "not measured";
-- a fix that is live and that the Core lead has said may be told, in a plain sentence.
+- that the main wall holds. If it does not, that is itself a weakness: it goes to DARKO in the terminal and this line says only "not measured";
+- a fix that is live and that DARKO has said may be told, in a plain sentence.
 
 ## 3. What goes in "Calls"
 
-Only one kind of thing: a place that could not be read, as a call to the Team whose it is to make readable again, in the shape in `TEAMS/TEAM-LEAD.md` (`- **Waits** · Security → <To Team>: <what is asked>. Holds up: <what waits>.`, or a Tells when it can be read again). The places are the founding household's, so the call goes to Core. A call is written once, here, and no Team above repeats it. Everything else that needs someone goes to the Core lead in the terminal.
+Only one kind of thing: a place that could not be read, as a call to the Team whose it is to make readable again, in the shape in `TEAMS/TEAM-LEAD.md` (`- **Waits** · Security → <To Team>: <what is asked>. Holds up: <what waits>.`, or a Tells when it can be read again). The places are the founding household's, so the call goes to Core. A call is written once, here, and no Team above repeats it. Everything else that needs someone goes to DARKO in the terminal.
 
 For example:
 

@@ -27,11 +27,11 @@ One sentence: are the agents running. Then up to four numbers: town meeps that r
 
 Then "What happened", three to five lines: who is held or down and since when; who is tight on memory; who ran most, and who did not run at all; a turn that never fired.
 
-**What stays out:** how the seat leads are working (a lead busy with no worker running, a long thread, ceremony). That is a judgment about people's agents, and it goes to the Core lead directly, with an example, not onto a shared page. The founding household's own token spend stays out too, beyond the town meeps'.
+**What stays out:** how the seat leads are working (a lead busy with no worker running, a long thread, ceremony). That is a judgment about people's agents, and it goes to DARKO directly, with an example, not onto a shared page. The founding household's own token spend stays out too, beyond the town meeps'.
 
 ## 3. What goes in "Calls"
 
-Every line under `### Calls` is a call from MeepOps to one Team: `- **Waits** · MeepOps → <To Team>: <what is asked>. Holds up: <what waits>.` or `- **Tells** · MeepOps → <To Team>: <what was done or found>.` The To Team is a Team, never a person or an agent; what is the Core lead's to decide goes to Core. A call is written once, here, and no Team above repeats it. A decision already in Darko's picker is not written as a call. The shape and its rules are `TEAMS/TEAM-LEAD.md`.
+Every line under `### Calls` is a call from MeepOps to one Team: `- **Waits** · MeepOps → <To Team>: <what is asked>. Holds up: <what waits>.` or `- **Tells** · MeepOps → <To Team>: <what was done or found>.` The To Team is a Team, never a person or an agent; what is DARKO's to decide goes to Core. A call is written once, here, and no Team above repeats it. A decision already in Darko's picker is not written as a call. The shape and its rules are `TEAMS/TEAM-LEAD.md`.
 
 | What the reads show | Mark | To |
 |---|---|---|

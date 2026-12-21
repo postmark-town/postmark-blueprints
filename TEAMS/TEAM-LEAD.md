@@ -7,7 +7,7 @@ description: What every Team's agent lead does with its Team's daily and weekly 
 
 # A Team's update: its shape, and where it goes
 
-Each Team says, once a day and once a week, what happened at its own level. A leaf Team reads its own sources. A parent Team reads the whole of each Team directly under it, which is that Team's update and the instruments under it (what its read held that morning), plus its own sources, and writes its own. That repeats up the tree until it reaches the Core lead's morning page. So each level overlaps the one below it by one tier, and a compression is made from the detail it compresses, not from another compression (Darko, 2026-12-13). A parent reads one tier down and no further: it does not open the instruments of a Team two levels below it.
+Each Team says, once a day and once a week, what happened at its own level. A leaf Team reads its own sources. A parent Team reads the whole of each Team directly under it, which is that Team's update and the instruments under it (what its read held that morning), plus its own sources, and writes its own. That repeats up the tree until it reaches DARKO's morning page. So each level overlaps the one below it by one tier, and a compression is made from the detail it compresses, not from another compression (Darko, 2026-12-13). A parent reads one tier down and no further: it does not open the instruments of a Team two levels below it.
 
 A Team's own skill says what it reads. This page says what it writes and where.
 
@@ -53,7 +53,7 @@ Only what differed today from the Team's standing sources: a source that could n
 A call is one Team asking another for something, or telling it something, once. Darko, 15 December 2026: "We should be able to escalate to a *team*, not a *person*"; "escalations should just be renamed to calls / we should implement the one sender, one receiver, with static sender principle immediately, to avoid duplicate calls moving up the tree"; and "we definitely should use roles and seat names rather than just literal people's and household names always".
 
 - **One sender, one receiver, both Teams.** The sender is always the Team whose update it is. The receiver, after the arrow, is the name of one Team in the tree, written by its short name (Core, HODOS, Platform) as every example here is: any Team, including one that writes no update (Risk, Teamwork, a Team inside Outreach), which can receive a call and cannot send one. No person's, household's or agent's name goes after the arrow, and nothing follows the call as a further address.
-- **What is the Core lead's to decide goes to Core.**
+- **What is DARKO's to decide goes to Core.**
 - **Written once, by its sender.** A parent does not repeat a child's call: the receiver reads it where it was written.
 - **Nothing already in Darko's picker.** A decision with a file in the picker is waiting there already; the check refuses a call that carries that issue's id.
 - **Two marks.** A **Waits** asks for something and must say what it holds up (`Holds up: …`). A **Tells** reports something done or found, and holds nothing up, so it has no `Holds up:`.
@@ -122,7 +122,7 @@ It prints, for each Team directly under it, that Team's newest update whole and 
 
 A call does not travel up the tree. Its sender names the Team it is for, and that Team reads it directly: `node G:/Wright-HQ/tools/team-calls.mjs --to "<Team>"` prints every call sent to one Team that day (`--from` for the calls one Team sent, `--day` for another day). So before writing its own update, a Team reads the calls sent to it.
 
-**Darko by name, the Core lead by seat.** In the sentence, "Today" and "What happened", a line about the person says "Darko": his look, his call, his go, his ruling, his hands. "The Core lead" names only the seat, the one who rules on work that touches Core. A call names neither: what waits on him is a call to Core (Darko, 15 December 2026: "refer to me as Darko instead of \"the Core lead\" when referring to the individual and not the position").
+**Darko by name; DARKO, in capitals, for the seat.** In the sentence, "Today" and "What happened", a line about the person says "Darko": his look, his call, his go, his ruling, his hands. "DARKO" names only the seat, the one who rules on work that touches Core. A call names neither: what waits on him is a call to Core (Darko, 15 December 2026: "refer to me as Darko instead of \"the Core lead\" when referring to the individual and not the position").
 
 **What a parent reads besides its Teams' updates and instruments** is only what none of them can see alone. Its own page lists them:
 

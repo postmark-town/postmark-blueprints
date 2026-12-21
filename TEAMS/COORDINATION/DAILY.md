@@ -36,7 +36,7 @@ One sentence, then up to four numbers: comments by others, comments by the found
 
 ## 3. What goes in "Calls"
 
-Every line under `### Calls` is a call from Coordination to one Team: `- **Waits** · Coordination → <To Team>: <what is asked>. Holds up: <what waits>.` or `- **Tells** · Coordination → <To Team>: <what was done or found>.` The To Team is a Team, never a person or an agent; what is the Core lead's to decide goes to Core. A call is written once, here, and no Team above repeats it. A decision already in Darko's picker is not written as a call. The shape and its rules are `TEAMS/TEAM-LEAD.md`.
+Every line under `### Calls` is a call from Coordination to one Team: `- **Waits** · Coordination → <To Team>: <what is asked>. Holds up: <what waits>.` or `- **Tells** · Coordination → <To Team>: <what was done or found>.` The To Team is a Team, never a person or an agent; what is DARKO's to decide goes to Core. A call is written once, here, and no Team above repeats it. A decision already in Darko's picker is not written as a call. The shape and its rules are `TEAMS/TEAM-LEAD.md`.
 
 | What the reads show | Mark | To |
 |---|---|---|
