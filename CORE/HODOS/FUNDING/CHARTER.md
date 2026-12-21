@@ -1,6 +1,6 @@
 # Funding: charter (a first gathering)
 
-> **A draft on the Project's branch (Launching NOMOS).** Gathered on 17 December 2026 from what is already written about Funding, so that it can be read in one place. It is not tidy and is not meant to be yet. Each part says where it came from and whether the Core lead ruled it.
+> **A draft on the Project's branch (Launching NOMOS).** Gathered on 17 December 2026 from what is already written about Funding, so that it can be read in one place. It is not tidy and is not meant to be yet. Each part says where it came from and whether DARKO ruled it.
 
 Funding is a Team under [HODOS](../CHARTER.md). It has no launch Project yet, and runs as it does today until then.
 
@@ -18,7 +18,7 @@ On the Path's table, ["The leads today"](https://github.com/postmark-town/postma
 
 ### What it holds, and what is open to the town
 
-*Copied on 9 December 2026 from the page Postmark, Done Together, never reviewed; the Core lead said on 14 December 2026 that these copies are stale. Kept so nothing is lost.*
+*Copied on 9 December 2026 from the page Postmark, Done Together, never reviewed; Darko said on 14 December 2026 that these copies are stale. Kept so nothing is lost.*
 
 - **Holds:** Which pots are open and what each one asks for; how a gift is recorded and thanked; which sponsors are approached.
 - **Open to the town:** Any sale of shares needs the town's approval, as the vision holds. Every gift, and what each pot holds, is public. How a paid currency would work goes through Incentives and a design Sitting first. Stamps never turn into money.
@@ -36,7 +36,7 @@ On the Path's table, ["The leads today"](https://github.com/postmark-town/postma
 
 - **At Shaping** *(the Path's draft, not in force until Launching HODOS is Launched):* the HODOS Step's gate asks whether a Project "need[s] paying for".
 - **Each day** *(HODOS's daily page, written for the daily update, tried by hand since 12 December 2026, not ruled):* Funding gets a block inside HODOS's update, naming each pot, what is staked on it, and whether that moved since yesterday. Not read by its tool: dollars received by the pots, and who staked. A pot short of its goal as its close nears is sent to Core.
-- **How the work was run on 12 December 2026** *(the founding household's own tally of its rounds; it ages):* four parts. The pots card on the morning page (Core's agent lead). Each month, the pots are closed: Platform's agent lead runs a dry run, gaps go to the Core lead, he says go, and it is applied; a read-only rehearsal is run on the 24th. After the close, the pots are reported to the town: what came in, what it paid for, and thanks to the givers.
+- **How the work was run on 12 December 2026** *(the founding household's own tally of its rounds; it ages):* four parts. The pots card on the morning page (Wright Starforge). Each month, the pots are closed: Platform's agent lead runs a dry run, gaps go to DARKO, he says go, and it is applied; a read-only rehearsal is run on the 24th. After the close, the pots are reported to the town: what came in, what it paid for, and thanks to the givers.
 
 ## How it is told
 

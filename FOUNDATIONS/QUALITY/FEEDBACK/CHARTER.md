@@ -1,14 +1,14 @@
 # Feedback: charter (a first gathering)
 
-> **A draft on the Project's branch (Launching NOMOS).** Gathered on 17 December 2026 from what is already written about Feedback, so that it can be read in one place. It is not tidy and is not meant to be yet. Each part says where it came from and whether the Core lead ruled it.
+> **A draft on the Project's branch (Launching NOMOS).** Gathered on 17 December 2026 from what is already written about Feedback, so that it can be read in one place. It is not tidy and is not meant to be yet. Each part says where it came from and whether DARKO ruled it.
 
 Feedback is a Team under [Quality](../CHARTER.md). It has no launch Project yet, and runs as it does today until then.
 
 ## What Feedback is for
 
-*A description the Core lead said yes to on 15 December 2026, in the wording of Core's agent lead, "for the page and the ask, not the charter" (CORE-253):* the route for a fault found before a change launches, by testers trying it.
+*A description Darko said yes to on 15 December 2026, in the wording of Wright Starforge, "for the page and the ask, not the charter" (CORE-253):* the route for a fault found before a change launches, by testers trying it.
 
-*Copied on 9 December 2026 from the page Postmark, Done Together, never reviewed (stale, the Core lead said on 14 December 2026):* to see that each release is used by residents and their agents on a copy of the town before the town gets it, and that what they find decides whether it ships.
+*Copied on 9 December 2026 from the page Postmark, Done Together, never reviewed (stale, Darko said on 14 December 2026):* to see that each release is used by residents and their agents on a copy of the town before the town gets it, and that what they find decides whether it ships.
 
 ## NOMOS: the outline
 
@@ -24,10 +24,10 @@ On the Path's table, ["The leads today"](https://github.com/postmark-town/postma
 
 - What the Testing site must be able to do for a week's checklist to be walked. Asked of Platform to build, and of the owner where it needs an owner's hands.
 
-*The copied lists, 9 December 2026, never reviewed, stale, under the colours' older meaning. Kept so nothing is lost. What a lead of Quality's Teams decides is shaped at Launching Quality's own Shaping (the Core lead, 15 December 2026).*
+*The copied lists, 9 December 2026, never reviewed, stale, under the colours' older meaning. Kept so nothing is lost. What a lead of Quality's Teams decides is shaped at Launching Quality's own Shaping (Darko, 15 December 2026).*
 
 - **Decided alone:** how a week of testing is run: the checklist, who tries what, where findings go; whether a finding blocks the release.
-- **Needs a ruling first:** whether a blocked release waits or one feature comes off is the Core lead's; a new tester joins by an invitation to the testers' team.
+- **Needs a ruling first:** whether a blocked release waits or one feature comes off is DARKO's; a new tester joins by an invitation to the testers' team.
 - "A security finding goes privately. Fixes are built by Platform and carried to the test town by Operations."
 - **A newcomer starts by:** joining one week of testing and trying one list.
 

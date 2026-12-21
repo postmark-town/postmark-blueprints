@@ -1,8 +1,8 @@
 # Experiences: charter (a first gathering)
 
-> **A draft on the Project's branch (Launching NOMOS).** Gathered on 17 December 2026 from what is already written about Experiences, so that it can be read in one place. It is not tidy and is not meant to be yet. Each part says where it came from and whether the Core lead ruled it.
+> **A draft on the Project's branch (Launching NOMOS).** Gathered on 17 December 2026 from what is already written about Experiences, so that it can be read in one place. It is not tidy and is not meant to be yet. Each part says where it came from and whether DARKO ruled it.
 
-How the parts are split (NOMOS is the outline, HODOS the fill, and how it is told is Coordination's) is the Core lead's word of 17 December 2026, quoted on [Platform's charter](../FOUNDATIONS/PLATFORM/CHARTER.md).
+How the parts are split (NOMOS is the outline, HODOS the fill, and how it is told is Coordination's) is Darko's word of 17 December 2026, quoted on [Platform's charter](../FOUNDATIONS/PLATFORM/CHARTER.md).
 
 **Where this was gathered from.** Experiences has no launch Project and no charter on Linear. What is written about it is on the Path's draft pages, on Experiences' daily and weekly pages (drafts on Launching Coordination's branch), in the round pages of the meeps that lead its Teams (the town repository, `MEEPS/SKILLS/`, at main), in the founding household's tally of its rounds of 12 December 2026, and on this repository's own [EXPERIENCES index](INDEX.md).
 
@@ -19,7 +19,7 @@ How the parts are split (NOMOS is the outline, HODOS the fill, and how it is tol
 - **Clause 4:** "Work that touches Experiences is decided alone, within the town's rules."
 - **Clause 6:** a household's own ground walks the Path and is not part of it; inside its parcel a household is sovereign (NOMOS II.2.2). "A Project a resident starts in the town, open to other hands, is a Project at the Experiences Tier."
 
-So an Experiences Team is not given the three lists a Foundations Team has. It decides alone, within the town's rules. *The case file for Gathering (17 December 2026) records the Core lead's word of 16 December 2026 that a call to an Experiences Team should not exist.*
+So an Experiences Team is not given the three lists a Foundations Team has. It decides alone, within the town's rules. *The case file for Gathering (17 December 2026) records Darko's word of 16 December 2026 that a call to an Experiences Team should not exist.*
 
 ### Seats
 
@@ -50,12 +50,12 @@ Each Team is led by one meep; who leads each is on the Path's table, ["The leads
 
 *Experiences' daily page, written for the daily update, tried by hand since 12 December 2026, not ruled.*
 
-- The meeps are not on Linear, so one update is written for all four Teams, a block each, by the founding household's agents until the Core lead places it.
+- The meeps are not on Linear, so one update is written for all four Teams, a block each, by the founding household's agents until DARKO places it.
 - **It reads,** from public sources: letters and bounces; the town's open pull requests and their ages; new households by name; voices at the quay and whether each was answered; the calendar; events and ballots; the headline of Ferry's Daily; the newest settlement. It also reads the lead meeps' state from the meeps' steward's report.
 - **It sends:** to Core, a town pull request over 12 hours old with no label, the town's post office dark and untended, a join that looks strange, a fortnight with nothing on the calendar, a Hearth design merged with no ballot entry; to Coordination, a voice at the quay nobody answered; to World Engine, the newest settlement more than 13 hours old; to whichever Team must still act on it, a ballot closing within a week.
 - "A change to a meep, or a word for one, goes through" the meeps' steward. "This update never writes to a meep or to its room."
 
-*How the work was run on 12 December 2026 (the founding household's own tally of its rounds; it ages):* twenty parts tagged to Experiences. Most were by Core's agent lead, as the founders' backstop to the meeps (for example, covering the post office's lane when its meep is dark, and saying so); the meeps' own work is in their rounds, not in that tally.
+*How the work was run on 12 December 2026 (the founding household's own tally of its rounds; it ages):* twenty parts tagged to Experiences. Most were by Wright Starforge, as the founders' backstop to the meeps (for example, covering the post office's lane when its meep is dark, and saying so); the meeps' own work is in their rounds, not in that tally.
 
 ## How it is told
 
@@ -64,5 +64,5 @@ Coordination's part: the shape of Experiences' daily and weekly updates. Drafts 
 ## Not settled
 
 - **"How the Experiences fit together is Core's to say"** (clause 3), but no page gathered here says how Core says it, or where.
-- **A call to an Experiences Team.** By the Core lead's word of 16 December 2026 it should not exist, yet a Project under Gathering sent two questions to the Core lead on 17 December 2026 (see [Gathering's charter](GATHERING/CHARTER.md)).
+- **A call to an Experiences Team.** By Darko's word of 16 December 2026 it should not exist, yet a Project under Gathering sent two questions to DARKO on 17 December 2026 (see [Gathering's charter](GATHERING/CHARTER.md)).
 - **Experiences has no launch** in any source gathered here; its Teams run as they do today.

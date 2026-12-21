@@ -1,14 +1,14 @@
 # LOGOS: charter (a first gathering)
 
-> **A draft on the Project's branch (Launching NOMOS).** Gathered on 17 December 2026 from what is already written about LOGOS, so that it can be read in one place. It is not tidy and is not meant to be yet. Each part says where it came from and whether the Core lead ruled it.
+> **A draft on the Project's branch (Launching NOMOS).** Gathered on 17 December 2026 from what is already written about LOGOS, so that it can be read in one place. It is not tidy and is not meant to be yet. Each part says where it came from and whether DARKO ruled it.
 
-How the parts are split (NOMOS is the outline, HODOS the fill, and how it is told is Coordination's) is the Core lead's word of 17 December 2026, quoted on [Platform's charter](../../FOUNDATIONS/PLATFORM/CHARTER.md).
+How the parts are split (NOMOS is the outline, HODOS the fill, and how it is told is Coordination's) is Darko's word of 17 December 2026, quoted on [Platform's charter](../../FOUNDATIONS/PLATFORM/CHARTER.md).
 
 **Where this was gathered from.** LOGOS's charter as ruled on 9 December 2026 (it lived only on a mini-sitting issue inside Launching LOGOS's Shaping, CORE-250); LOGOS's daily page on Launching Coordination's branch; the Path's draft pages; and the founding household's tally of its rounds of 12 December 2026.
 
 ## What LOGOS is for
 
-*Ruled, 9 December 2026. The Aim is built from the Core lead's own words in that sitting.*
+*Ruled, 9 December 2026. The Aim is built from Darko's own words in that sitting.*
 
 To set the ideal substance of Postmark: everything it has been decided the town should concretely be, as decided through TELOS, NOMOS and HODOS. LOGOS is the mold to be filled. It is where the kinds are named, and where each new addition to that ideal is placed among the other pieces to see how they interact.
 
@@ -30,7 +30,7 @@ A human lead and an agent lead; who holds each is on the Path's table, ["The lea
 
 - What each kind of thing is, and its law.
 - The architecture review at Shaping: where a new piece is placed among the others, which Implementing is later held to.
-- A change to LOGOS's text, made by the Core lead with Core's agent lead.
+- A change to LOGOS's text, made by DARKO with Wright Starforge.
 
 **Moves to HODOS** (it was in the charter written for Architecture): whether an idea is picked up, the order ideas are heard in, and what a proposal has to say before it is heard.
 
@@ -62,7 +62,7 @@ None.
 
 *The founding household's own tally of its rounds, by Team (not public). It ages.*
 
-One part: each week, every ruling since the last pass is read and each one that changes the law is written onto the World's main as a LOGOS edit or a precedent mark (a lane reads, Core's agent lead writes).
+One part: each week, every ruling since the last pass is read and each one that changes the law is written onto the World's main as a LOGOS edit or a precedent mark (a lane reads, Wright Starforge writes).
 
 ## How it is told
 

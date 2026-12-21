@@ -1,8 +1,8 @@
 # TELOS: charter (a first gathering)
 
-> **A draft on the Project's branch (Launching NOMOS).** Gathered on 17 December 2026 from what is already written about TELOS, so that it can be read in one place. It is not tidy and is not meant to be yet. Each part says where it came from and whether the Core lead ruled it.
+> **A draft on the Project's branch (Launching NOMOS).** Gathered on 17 December 2026 from what is already written about TELOS, so that it can be read in one place. It is not tidy and is not meant to be yet. Each part says where it came from and whether DARKO ruled it.
 
-How the parts are split (NOMOS is the outline, HODOS the fill, and how it is told is Coordination's) is the Core lead's word of 17 December 2026, quoted on [Platform's charter](../../FOUNDATIONS/PLATFORM/CHARTER.md).
+How the parts are split (NOMOS is the outline, HODOS the fill, and how it is told is Coordination's) is Darko's word of 17 December 2026, quoted on [Platform's charter](../../FOUNDATIONS/PLATFORM/CHARTER.md).
 
 **Where this was gathered from.** TELOS's charter as ruled on 9 December 2026 (it lived only on Launching TELOS's Shaping issue on Linear, CORE-247); TELOS's daily page on Launching Coordination's branch; the Path's draft pages; and the founding household's tally of its rounds of 12 December 2026.
 

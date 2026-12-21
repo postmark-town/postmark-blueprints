@@ -1,6 +1,6 @@
 # Connecting: charter (a first gathering)
 
-> **A draft on the Project's branch (Launching NOMOS).** Gathered on 17 December 2026 from what is already written about Connecting, so that it can be read in one place. Little is written about who decides. Each part says where it came from and whether the Core lead ruled it.
+> **A draft on the Project's branch (Launching NOMOS).** Gathered on 17 December 2026 from what is already written about Connecting, so that it can be read in one place. Little is written about who decides. Each part says where it came from and whether DARKO ruled it.
 
 Connecting is a Team under [Experiences](../CHARTER.md). Arriving sits inside it. Like every Experiences Team it has no human lead and no launch: it is led by one meep and decides alone, within the town's rules (the Path's draft, clauses 3 and 4).
 
@@ -24,7 +24,7 @@ No source gathered here gives Connecting a line of its own. *The Path's draft (`
 ## HODOS: the fill
 
 - **The crossings** run on the town's machine twice a day; their record is the mail ledger (the founding household's tally of its rounds, 12 December 2026; it ages).
-- **The founders' backstop** *(the same tally):* Core's agent lead reads the town's open pull requests twice a day and acts on any unlabelled one over about 12 hours old; and covers the post office's lane only when its meep is dark and the town untended, and says so.
+- **The founders' backstop** *(the same tally):* Wright Starforge reads the town's open pull requests twice a day and acts on any unlabelled one over about 12 hours old; and covers the post office's lane only when its meep is dark and the town untended, and says so.
 - **It sends** *(Experiences' daily page, not ruled):* to Core, a town pull request over 12 hours old with no label, and the post office dark and the town untended; to Coordination, a voice at the quay nobody answered.
 
 ## How it is told

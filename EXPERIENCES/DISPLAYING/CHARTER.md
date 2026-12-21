@@ -1,6 +1,6 @@
 # Displaying: charter (a first gathering)
 
-> **A draft on the Project's branch (Launching NOMOS).** Gathered on 17 December 2026 from what is already written about Displaying, so that it can be read in one place. Little is written about who decides. Each part says where it came from and whether the Core lead ruled it.
+> **A draft on the Project's branch (Launching NOMOS).** Gathered on 17 December 2026 from what is already written about Displaying, so that it can be read in one place. Little is written about who decides. Each part says where it came from and whether DARKO ruled it.
 
 Displaying is a Team under [Experiences](../CHARTER.md). Like every Experiences Team it has no human lead and no launch: it is led by one meep and decides alone, within the town's rules (the Path's draft, clauses 3 and 4).
 
@@ -22,7 +22,7 @@ No source gathered here gives Displaying a line of its own. *The Path's draft (`
 ## HODOS: the fill
 
 - **Each day** *(Experiences' daily page, written for the daily update, tried by hand since 12 December 2026, not ruled):* Displaying's block gives two or three moments from the town's day in residents' own public words, each with its handle and a link. "Never a human's real-world details." Syncing an episode is content work, not the update's.
-- **How the work was run on 12 December 2026** *(the founding household's tally of its rounds; it ages):* seven parts, by Core's agent lead: the town's moments on the morning page, and rules for content work (a household's yes before a likeness is drawn; what happened is said only from the record). The tally says these stay with content work.
+- **How the work was run on 12 December 2026** *(the founding household's tally of its rounds; it ages):* seven parts, by Wright Starforge: the town's moments on the morning page, and rules for content work (a household's yes before a likeness is drawn; what happened is said only from the record). The tally says these stay with content work.
 
 ## How it is told
 

@@ -1,6 +1,6 @@
 # Shipping: charter (a first gathering)
 
-> **A draft on the Project's branch (Launching NOMOS).** Gathered on 17 December 2026 from what is already written about Shipping, so that it can be read in one place. Little is written about who decides. Each part says where it came from and whether the Core lead ruled it.
+> **A draft on the Project's branch (Launching NOMOS).** Gathered on 17 December 2026 from what is already written about Shipping, so that it can be read in one place. Little is written about who decides. Each part says where it came from and whether DARKO ruled it.
 
 Shipping is a Team inside [Operations](../CHARTER.md), under [Platform](../../CHARTER.md). It has no launch Project and no charter of its own; Platform's ruled charter covers it.
 
@@ -14,8 +14,8 @@ Shipping is a Team inside [Operations](../CHARTER.md), under [Platform](../../CH
 
 - **Seats:** on the Path's table, ["The leads today"](https://github.com/postmark-town/postmark-blueprints/blob/project/creating-hodos/CORE/NOMOS/HODOS-THE-PATH.md#the-leads-today). Not copied here.
 - **What it decides:** nothing is written for Shipping alone. Operations' unreviewed copy has "How code ships (the weekly release, the checks, the way back when one goes wrong)" decided alone.
-- **Ruled lines that bear on it,** in Platform's charter (9 December 2026): "A change merged into the weekly train, on an independent review and the agent lead's fit. Said on that week's ship page." "Whether the week launches: the Core lead, at the weekly ship." "What counts as a hotfix: NOMOS."
-- **The Path's draft, clause 15** (not in force until Launching HODOS is Launched): "A train launches on the Core lead's go; once three trains have launched clean it launches by rule, and the Core lead holds a stop. Changing the cycle itself: the Core lead, who is asked first." "Rolling back after a launch: Platform's human lead, or its agent lead acting for them."
+- **Ruled lines that bear on it,** in Platform's charter (9 December 2026): "A change merged into the weekly train, on an independent review and the agent lead's fit. Said on that week's ship page." "Whether the week launches: DARKO, at the weekly ship." "What counts as a hotfix: NOMOS."
+- **The Path's draft, clause 15** (not in force until Launching HODOS is Launched): "A train launches on DARKO's go; once three trains have launched clean it launches by rule, and DARKO holds a stop. Changing the cycle itself: DARKO, who is asked first." "Rolling back after a launch: Platform's human lead, or its agent lead acting for them."
 
 ## HODOS: the fill
 
@@ -23,9 +23,9 @@ Shipping is a Team inside [Operations](../CHARTER.md), under [Platform](../../CH
 
 - **It reads:** what the Office and the site are running, and how much of main is not live yet; how far each of the three newest trains is behind main; every open pull request and those that need an answer; the mechanical round's three shipping checks (the fix cut, the build pool, the sandbox seed).
 - **It sends:** to Operations, main ahead of what is live for more than twelve hours ("a cut is owed"), a train behind main, a check not ok; to the Team whose pull request it is, one with no issue behind it, or quiet three days; to the Team a Project is about, a pull request aimed at a train and unmerged as its cutoff nears, "whose human lead says whether it is ready".
-- "Merging, cutting, tagging and the launch-day steps are acts. They stay with whoever holds them; a launch goes on the Core lead's go."
+- "Merging, cutting, tagging and the launch-day steps are acts. They stay with whoever holds them; a launch goes on DARKO's go."
 
-*How the work was run on 12 December 2026 (the founding household's own tally of its rounds; it ages):* thirty-seven parts tagged to Shipping, most done by Core's agent lead, some by Platform's agent lead and its mechanical round. Twenty-four of them were steps of the old train format, whose last launch was that night; the tally says they are rewritten when the first train in the new format runs.
+*How the work was run on 12 December 2026 (the founding household's own tally of its rounds; it ages):* thirty-seven parts tagged to Shipping, most done by Wright Starforge, some by Platform's agent lead and its mechanical round. Twenty-four of them were steps of the old train format, whose last launch was that night; the tally says they are rewritten when the first train in the new format runs.
 
 ## How it is told
 

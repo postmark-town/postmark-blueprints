@@ -1,6 +1,6 @@
 # Operations: charter (a first gathering)
 
-> **A draft on the Project's branch (Launching NOMOS).** Gathered on 17 December 2026 from what is already written about Operations, so that it can be read in one place. It is not tidy and is not meant to be yet. Each part says where it came from and whether the Core lead ruled it.
+> **A draft on the Project's branch (Launching NOMOS).** Gathered on 17 December 2026 from what is already written about Operations, so that it can be read in one place. It is not tidy and is not meant to be yet. Each part says where it came from and whether DARKO ruled it.
 
 Operations is a Team under [Platform](../CHARTER.md). It has no launch Project yet: "any child Teams will have their own formal Launching project later" (Darko, 9 December 2026, CORE-251). Until then it runs as it does today, and Platform's ruled charter covers it.
 
@@ -18,7 +18,7 @@ A human lead and an agent lead; on the Path's table, ["The leads today"](https:/
 
 ### What Operations does with a decision
 
-*Copied on 9 December 2026 from the page Postmark, Done Together. Never reviewed; the Core lead said on 14 December 2026 that these copies are stale. Written under the colours' older meaning. Kept so nothing is lost.*
+*Copied on 9 December 2026 from the page Postmark, Done Together. Never reviewed; Darko said on 14 December 2026 that these copies are stale. Written under the colours' older meaning. Kept so nothing is lost.*
 
 **Decided alone:**
 
@@ -28,7 +28,7 @@ A human lead and an agent lead; on the Path's table, ["The leads today"](https:/
 
 **Done, then said:**
 
-- A fix shipped during a large outage is told to the Core lead as it goes live.
+- A fix shipped during a large outage is told to DARKO as it goes live.
 
 **Needs a ruling first:**
 
@@ -38,7 +38,7 @@ A human lead and an agent lead; on the Path's table, ["The leads today"](https:/
 
 **A newcomer starts by:** not a starting place yet: this work needs access to the machines. A newcomer helps by saying so when something is down.
 
-*What Platform's ruled lists say that touches Operations:* "A step on the box that rolls back cleanly. Told to the Core lead after." "A change to the release clocks or the Testing site. Told to Quality." "Whether the week launches: the Core lead, at the weekly ship." "A rule, a permission nobody has, or what counts as a hotfix: NOMOS." See [Platform's charter](../CHARTER.md).
+*What Platform's ruled lists say that touches Operations:* "A step on the box that rolls back cleanly. Told to DARKO after." "A change to the release clocks or the Testing site. Told to Quality." "Whether the week launches: DARKO, at the weekly ship." "A rule, a permission nobody has, or what counts as a hotfix: NOMOS." See [Platform's charter](../CHARTER.md).
 
 ### The Teams under it
 
@@ -54,9 +54,9 @@ A human lead and an agent lead; on the Path's table, ["The leads today"](https:/
 
 - **It reads** the updates of its three Teams, and one source of its own: the mechanical round as a whole (Platform's agent lead's twice-daily run of machine checks), whether it ran, how old it is, how many checks it flagged. "One runner feeds all three Teams, so none of them can say whether it ran." Where a Team's live read differs from the round, the live read wins.
 - **What it settles,** written as "Taken by Operations": a source one of its Teams could not read (Operations finds the way and writes it into that Team's page); an agent that did not run (whether that was meant); a check not ok that belongs to no one Team; the mechanical round missing or stale.
-- **What it carries up,** unchanged, "From Shipping:", "From Hosting:", "From MeepOps:": most to Platform's agent lead, to the meeps' steward, or to the Core lead.
+- **What it carries up,** unchanged, "From Shipping:", "From Hosting:", "From MeepOps:": most to Platform's agent lead, to the meeps' steward, or to DARKO.
 
-*How the work was run on 12 December 2026 (the founding household's own tally of its rounds; it ages):* three parts read across all of Operations, done by Core's agent lead: reading the mechanical round and acting on each exception; if it is missing or more than two hours old, having a lane run its fallback and telling its runner; and Linear's state flow on the morning page.
+*How the work was run on 12 December 2026 (the founding household's own tally of its rounds; it ages):* three parts read across all of Operations, done by Wright Starforge: reading the mechanical round and acting on each exception; if it is missing or more than two hours old, having a lane run its fallback and telling its runner; and Linear's state flow on the morning page.
 
 ## How it is told
 
