@@ -16,7 +16,7 @@ This is the launch default that NOMOS names in III.2.5: who decides, and whether
 
 **6. A household's own ground.** A household's own ground walks the Path and is not part of it: inside its parcel a household is sovereign (NOMOS II.2.2), and the Path leaves it the fullest freedom it can. A Project a resident starts in the town, open to other hands, is a Project at the Experiences Tier.
 
-**7. Picking an idea up.** Today DARKO picks ideas up from the Think Tank when they choose. The town means for anyone to be able to pick a Project up; for now who does is DARKO's to say. Stamps staked on an idea are a signal of the town's interest: they inform the choice and do not decide it.
+**7. Picking an idea up.** Today DARKO picks ideas up from the Think Tank when he chooses. The town means for anyone to be able to pick a Project up; for now who does is DARKO's to say. Stamps staked on an idea are a signal of the town's interest: they inform the choice and do not decide it.
 
 **8. What a picked-up idea becomes.** Today the founder alone decides what an idea that has been picked up becomes: a Project or a Team, and under which Team it sits.
 
