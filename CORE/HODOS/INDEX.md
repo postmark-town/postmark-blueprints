@@ -88,7 +88,7 @@ What this shows: most of the Foundations Tier's skills already exist as the meep
 ## What belongs here next
 
 - The Sittings and Doings for Integrating, Testing and Preparing Launch, on their pages, proposed by Coordination, Quality and Outreach as each Team's own launch Project is shaped. What they would decide lives today in places only the founding household reads.
-- Each Stage's Doing: how a build is briefed, reviewed and merged; how a guide and its words are written and testers found; how a train is tested; how a launch's story is told. Written today in the founding household's own shipping and craft pages and in the meeps' rounds.
+- Each Stage's Doing: how a build is briefed, reviewed and merged; how a guide and its words are written and its volunteers found; how a train is tested; how a launch's story is told. Written today in the founding household's own shipping and craft pages and in the meeps' rounds.
 - How a Project is picked up from the Think Tank, and how each paired Team reads its Shaping piece back at the launch (what the Launched Stage is built towards).
 - Each Team's rounds: the regular work a Team does whether or not a Project is passing through it.
 - How a question reaches the Core lead, and what counts as a ruling.

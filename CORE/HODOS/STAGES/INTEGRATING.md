@@ -1,6 +1,6 @@
 ---
 name: integrating
-description: The Integrating Stage, whatever the Project. Coordination makes the Project usable by everyone who has to run it or use it (its guide, its words wherever the change shows, its testers found) and joins it to a train. A first cut: its Sitting's lines are a first list, and its Doing is not written yet. Read STAGE.md first.
+description: The Integrating Stage, whatever the Project. Coordination makes the Project usable by everyone who has to run it or use it (its guide, its words wherever the change shows, and the volunteers it needs found: to test it, to maintain it, and to drive it to Launch and beyond) and joins it to a train. A first cut: its Sitting's lines are a first list, and its Doing is not written yet. Read STAGE.md first.
 ---
 
 > **A draft on the Project's branch (Launching HODOS, called Creating HODOS until 9 December 2026).** Nothing here is in force until the Project is Launched. A first cut, from what is ruled so far. Lines marked **[OPEN]** are not decided.
@@ -9,12 +9,12 @@ description: The Integrating Stage, whatever the Project. Coordination makes the
 
 Everything in [STAGE.md](../STAGE.md) holds here. This page adds only what is Integrating's own.
 
-- **What it is for.** The Project is made usable by everyone who has to run it or use it, before anyone tests it.
+- **What it is for.** The Project is made usable by everyone who has to run it or use it, before anyone tests it, and the people it will need are found. That is its guides and its volunteers, not its guides and its testers only (Darko, 21 December 2026: "we should fix integration to not overfit to guides and just testers, but guides and the volunteers needed to test, maintain, and drive the project to Launch and beyond").
 - **The Stage Team is Coordination, and the split is by its Teams:**
   - **Knowledge:** the Project's guide, and its words everywhere the change shows: the handbook, the site, the agent door and its docs (Darko, 5 December 2026: "updating *everywhere* in postmark that the project's new features or changes should be visible and known").
-  - **Recruitment:** the testers it will need, found before the Integrating cutoff.
+  - **Recruitment:** the volunteers it will need, found before the Integrating cutoff: those who test it, those who maintain it once it is live, and those who drive it to Launch and beyond. Testers are one kind among them.
   - **[OPEN]** Whether Integrating ever needs Mediation, Coordination's third Team.
-- **Acceptance** (what Integrating hands on): the Project has joined a train before that train's Integrating cutoff ([CLOCKS.md](../CLOCKS.md)), with its guide written and its testers named. **No date is set for this Stage:** a Project joins whichever train is open when its Integrating is done, and one that arrives later rides the next train (Darko, 11 December 2026: "the trains are designed such that a project can hop on a train whenever it's done").
+- **Acceptance** (what Integrating hands on): the Project has joined a train before that train's Integrating cutoff ([CLOCKS.md](../CLOCKS.md)), with its guide written and its volunteers named: who tests it, who maintains it, and who drives it to Launch and beyond. **No date is set for this Stage:** a Project joins whichever train is open when its Integrating is done, and one that arrives later rides the next train (Darko, 11 December 2026: "the trains are designed such that a project can hop on a train whenever it's done").
 - **What it is held to:** the stories and their acceptance from Shaping's HODOS Step ([SHAPING.md](SHAPING.md)): the guide and the words are written from them, and Testing's Sitting builds its checklist from them. Coordination is paired with HODOS: it maintains the body of work HODOS decides (Darko, 9 December 2026).
 - **A Team's new agent lead is decided here, at the Integrating Stage of that Team's own launch Project,** not before (Darko, 11 December 2026: "the proper cadence for new leads should be as part of a Launching Team project's Integrating stage").
 - **Where its changes live.** On the Project's own branch, the same one Implementing used, in every repository it touches, the blueprints included (Darko, 5 December 2026).
@@ -27,7 +27,7 @@ What the Sitting settles, not questions to put to a person ([STAGE.md](../STAGE.
 |---|---|---|
 | **What has to be readable, and by whom?** | Who must be able to run or use the change, and what each must be able to do: the stories and their acceptance | Where each is written (the handbook only as far as it concerns a resident or a newcomer; the rest in the Team's own pages), and what already exists to start from |
 | **What is done by hand, and by whom?** | Every part Implementing did not build | For each: whose it is by role, when it is done, where it is written so that seat finds it, and how anyone would notice it was not done |
-| **Who tests it, and can they?** | What a tester will have to walk | The testers, named, each able to do the thing they test |
+| **Who does it need, and can they?** | What a tester will have to walk, what will need maintaining once it is live, and what is still to be driven to Launch and after it | The volunteers, named, each able to do the thing they are named for: its testers, its maintainers, and whoever drives it to Launch and beyond |
 | **Which seats does it need filled?** | The seats at each Stage ahead that nobody holds | The households willing to hold one, as a list for the Core lead to place. A household that wants to help writes to Coordination's leads, its human lead and its agent lead, so the list starts from those letters (Darko, 20 December 2026: "this should move to coordination lead monkey jay and amia"; on 11 December it was Rei, who then held Coordination's agent seat) |
 | **Can Testing's checklist be built from what is written so far?** | The stories' "a tester knows it is true when" | A plain yes or no, and what is missing if no |
 
