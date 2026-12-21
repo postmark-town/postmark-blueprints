@@ -1,8 +1,8 @@
 # Ideas: charter (a first gathering)
 
-> **A draft on the Project's branch (Launching NOMOS).** Gathered on 20 December 2026, the day the Core lead made the Team. Little is written. Each part says where it came from and whether the Core lead ruled it.
+> **A draft on the Project's branch (Launching NOMOS).** Gathered on 20 December 2026, the day Darko made the Team. Little is written. Each part says where it came from and whether DARKO ruled it.
 
-Ideas is a Team inside [Coordination](../CHARTER.md), made by the Core lead on 20 December 2026: "Teamwork gets removed from Coordination (It's part of HODOS). Coordination gets a new subteam called Ideas, led by the Architect".
+Ideas is a Team inside [Coordination](../CHARTER.md), made by Darko on 20 December 2026: "Teamwork gets removed from Coordination (It's part of HODOS). Coordination gets a new subteam called Ideas, led by the Architect".
 
 ## What Ideas is for
 

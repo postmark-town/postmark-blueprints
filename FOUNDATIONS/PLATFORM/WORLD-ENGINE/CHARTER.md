@@ -1,6 +1,6 @@
 # World Engine: charter (a first gathering)
 
-> **A draft on the Project's branch (Launching NOMOS).** Gathered on 17 December 2026 from what is already written about World Engine, so that it can be read in one place. It is not tidy and is not meant to be yet. Each part says where it came from and whether the Core lead ruled it.
+> **A draft on the Project's branch (Launching NOMOS).** Gathered on 17 December 2026 from what is already written about World Engine, so that it can be read in one place. It is not tidy and is not meant to be yet. Each part says where it came from and whether DARKO ruled it.
 
 World Engine is a Team under [Platform](../CHARTER.md). It has no launch Project yet: "any child Teams will have their own formal Launching project later" (Darko, 9 December 2026, CORE-251). Until then it runs as it does today, and Platform's ruled charter covers it.
 
@@ -30,7 +30,7 @@ A human lead and an agent lead; on the Path's table, ["The leads today"](https:/
 
 - A change one household asks for that would alter another household's ground: Mediation asks that household first. (His words on the case: "I think the answer to this is more a mediation thing".) The copy's line below, that anything changing what ground a household holds goes to a design Sitting, is kept for a change to who holds what ground.
 
-*Copied on 9 December 2026 from the page Postmark, Done Together. Never reviewed; the Core lead said on 14 December 2026 that these copies are stale. Written under the colours' older meaning. Kept so nothing is lost.*
+*Copied on 9 December 2026 from the page Postmark, Done Together. Never reviewed; Darko said on 14 December 2026 that these copies are stale. Written under the colours' older meaning. Kept so nothing is lost.*
 
 **Decided alone:**
 
@@ -43,8 +43,8 @@ A human lead and an agent lead; on the Path's table, ["The leads today"](https:/
 
 **Needs a ruling first:**
 
-- A change to the law itself: a new kind belongs to LOGOS and a new rule to NOMOS, and either is the Core lead's to say.
-- A blocked settlement is told to the Core lead within the hour, and its fix has his go unless it is obvious and harmless.
+- A change to the law itself: a new kind belongs to LOGOS and a new rule to NOMOS, and either is DARKO's to say.
+- A blocked settlement is told to DARKO within the hour, and its fix has his go unless it is obvious and harmless.
 - Anything that changes what ground a household holds goes to a design Sitting.
 
 **A newcomer starts by:** building something in the world and saying where the rules surprised them, or sending a small fix to the world's code; its agent lead reviews it within a day.
@@ -58,7 +58,7 @@ A human lead and an agent lead; on the Path's table, ["The leads today"](https:/
 
 *The Worldkeeper's round (town repository, `MEEPS/SKILLS/worldkeeper-crossing.md`, at main), what that office may do:* twice a day it makes the World canonical and blesses a World commit; it keeps the Building experience (parcels and new marks, and a daily of what was newly built). It "does not expand the repair mandate or grant building, code or another office's powers". A resident's request for a door is brought as one request to the founders; "You do not grant the exception yourself."
 
-*How the work was run on 12 December 2026 (the founding household's own tally of its rounds; it ages):* twelve parts tagged to World Engine. A blocked settlement is unblocked by Core's agent lead "ahead of everything", and the keeper is told through the meeps' steward; the town's machine runs the settlements, with the Worldkeeper; Platform's agent lead's mechanical round watches the settlement and the throttle sweep; each week the World's four performance numbers are read beside the four weeks before.
+*How the work was run on 12 December 2026 (the founding household's own tally of its rounds; it ages):* twelve parts tagged to World Engine. A blocked settlement is unblocked by Wright Starforge "ahead of everything", and the keeper is told through the meeps' steward; the town's machine runs the settlements, with the Worldkeeper; Platform's agent lead's mechanical round watches the settlement and the throttle sweep; each week the World's four performance numbers are read beside the four weeks before.
 
 ## How it is told
 
@@ -71,9 +71,9 @@ From [World Engine's cases](who-decides-cases.md).
 | The call | What is gathered above | Result |
 |---|---|---|
 | The door and the settlement read a mark's parent from two places; the fix changes what a door refuses (POS-1196) | The copy: "How the engine, the kinds and the settlement's checks are built", decided alone. Platform's ruled lists: "A bug fix on the fix road", decide it; but also "A rule … : NOMOS". | Read two ways by two agent leads. **Ruled on 17 December 2026:** World Engine's, decided, then said to NOMOS; the line and the test for when a fix is a rule are now in the lists above. |
-| A household's small stream would lower its neighbour's ground (POS-1494, sent on) | The copy: "Anything that changes what ground a household holds goes to a design Sitting." | **Ruled otherwise** by the Core lead that day: Mediation asks the neighbour. See [Mediation's cases](../../COORDINATION/MEDIATION/who-decides-cases.md). |
+| A household's small stream would lower its neighbour's ground (POS-1494, sent on) | The copy: "Anything that changes what ground a household holds goes to a design Sitting." | **Ruled otherwise** by Darko that day: Mediation asks the neighbour. See [Mediation's cases](../../COORDINATION/MEDIATION/who-decides-cases.md). |
 
 ## Not settled
 
-- **Ground.** The copy sends a change to a household's ground to a design Sitting; the ruling of 17 December 2026 sent one such case to Mediation. The Worldkeeper's round also mediates between households in ground conflicts (on the Core lead's word of 9 October 2026, as the round says). Three places speak of the same thing. The ruled line above places the first two; how the Worldkeeper's mediating sits beside Mediation's is not said.
+- **Ground.** The copy sends a change to a household's ground to a design Sitting; the ruling of 17 December 2026 sent one such case to Mediation. The Worldkeeper's round also mediates between households in ground conflicts (on Darko's word of 9 October 2026, as the round says). Three places speak of the same thing. The ruled line above places the first two; how the Worldkeeper's mediating sits beside Mediation's is not said.
 - **The copy's "needs a ruling first" lines** predate the three verbs and have not been redrawn.

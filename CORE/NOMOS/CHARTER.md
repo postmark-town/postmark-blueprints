@@ -1,8 +1,8 @@
 # NOMOS: charter (a first gathering)
 
-> **A draft on the Project's branch (Launching NOMOS).** Gathered on 17 December 2026 from what is already written about NOMOS, so that it can be read in one place. It is not tidy and is not meant to be yet. Each part says where it came from and whether the Core lead ruled it.
+> **A draft on the Project's branch (Launching NOMOS).** Gathered on 17 December 2026 from what is already written about NOMOS, so that it can be read in one place. It is not tidy and is not meant to be yet. Each part says where it came from and whether DARKO ruled it.
 
-How the parts are split (NOMOS is the outline, HODOS the fill, and how it is told is Coordination's) is the Core lead's word of 17 December 2026, quoted on [Platform's charter](../../FOUNDATIONS/PLATFORM/CHARTER.md).
+How the parts are split (NOMOS is the outline, HODOS the fill, and how it is told is Coordination's) is Darko's word of 17 December 2026, quoted on [Platform's charter](../../FOUNDATIONS/PLATFORM/CHARTER.md).
 
 **Where this was gathered from.** NOMOS's charter as ruled on 9 December 2026 (it lived only on a mini-sitting issue inside Launching NOMOS's Shaping, CORE-248); NOMOS's daily page on Launching Coordination's branch; the Path's draft pages; the founding household's tally of its rounds of 12 December 2026; and the [front page of the cases](who-decides-cases.md) gathered on 17 December 2026.
 
@@ -24,13 +24,13 @@ A human lead and an agent lead; who holds each is on the Path's table, ["The lea
 
 *Ruled, 9 December 2026, with one pointer added by the same ruling (CORE-248/nomos-charter). Word for word, except that seats stand where the ruled text names the people holding them.*
 
-**Holds:** NOMOS's text is changed by the Core lead, with Core's agent lead. For now, the Core lead holds the final word on NOMOS's text and the privileged acts (NOMOS says them at II.7.5, the founding household, and II.7.7, emergencies).
+**Holds:** NOMOS's text is changed by DARKO, with Wright Starforge. For now, DARKO holds the final word on NOMOS's text and the privileged acts (NOMOS says them at II.7.5, the founding household, and II.7.7, emergencies).
 
 **Open to the town:** NOMOS's text is discussed openly with the town (the threads and the Sunday digest) before anything is adopted. It takes effect by households' signatures, collected from January 2027; NOMOS itself calls every date an estimate.
 
 ### Hotfixes
 
-*Ruled, 9 December 2026, as a line of Platform's charter:* "A rule, a permission nobody has, or what counts as a hotfix: NOMOS." The Core lead's words in that sitting (said, not in its Rulings): hotfixes are "a nomos level override of everything beneath it, even HODOS", and "we should specify in Launching NOMOS that it needs to specify how hotfixes are determined and executed".
+*Ruled, 9 December 2026, as a line of Platform's charter:* "A rule, a permission nobody has, or what counts as a hotfix: NOMOS." Darko's words in that sitting (said, not in its Rulings): hotfixes are "a nomos level override of everything beneath it, even HODOS", and "we should specify in Launching NOMOS that it needs to specify how hotfixes are determined and executed".
 
 ### Who decides along the Path
 
@@ -59,14 +59,14 @@ A human lead and an agent lead; who holds each is on the Path's table, ["The lea
 
 - **It reads:** where Launching NOMOS and its other Projects stand; new comments on the constitution's public threads, and by whom; changes to the constitution's text; Compliance's list of work that does not yet fit the Path; issues recorded as hotfixed. Not read by its tool: letters about NOMOS (they are quoted into the threads), and the weekly digest.
 - **It names each hotfix,** "What counts as a hotfix is NOMOS's to say, so each one is named here."
-- **It sends up, to Core:** a question on a thread only the Core lead can answer; a Project waiting on a Sitting; a change to law proposed in a build, before it merges; work that does not fit the Path, with a drawing of how it would; the threads silent for a week or more while the draft is open.
-- **Risk is not on this page.** Its matters are told to the Core lead privately.
+- **It sends up, to Core:** a question on a thread only DARKO can answer; a Project waiting on a Sitting; a change to law proposed in a build, before it merges; work that does not fit the Path, with a drawing of how it would; the threads silent for a week or more while the draft is open.
+- **Risk is not on this page.** Its matters are told to DARKO privately.
 
 ### How the work was run on 12 December 2026
 
 *The founding household's own tally of its rounds, by Team (not public). It ages.*
 
-Five parts were tagged to NOMOS: the weekly NOMOS digest of what the town said, written by a lane and then Core's agent lead; the weekly NOMOS Sitting after the review, held by Core's agent lead with the Core lead; letters about NOMOS quoted into their thread; NOMOS's state on the morning page; and the review of the handbook's weekly pull request, by the Core lead.
+Five parts were tagged to NOMOS: the weekly NOMOS digest of what the town said, written by a lane and then Wright Starforge; the weekly NOMOS Sitting after the review, held by Wright Starforge with DARKO; letters about NOMOS quoted into their thread; NOMOS's state on the morning page; and the review of the handbook's weekly pull request, by DARKO.
 
 ## How it is told
 
@@ -79,13 +79,13 @@ The [front page of the cases](who-decides-cases.md) names two of NOMOS's own, no
 | The question | What is written | Result |
 |---|---|---|
 | Whether noticing a call sent to the wrong Team is NOMOS's work or HODOS's | Compliance, ruled as a Team of NOMOS: "the check that each piece of work fits the Path and what was ruled". Keeping Linear true to the Path is HODOS's, done by its meep. | Two lines could each cover it. Silent on which. |
-| What a Team's agent lead may decide without its human lead | Nothing in NOMOS's charter. The Path's draft `STAGE.md` has one line: "An agent lead settles small, reversible things inside what was decided, and lists each one for its human lead." | Answered in part, by a draft about Stages only. Four of the first five cases reached the Core lead for want of it. |
+| What a Team's agent lead may decide without its human lead | Nothing in NOMOS's charter. The Path's draft `STAGE.md` has one line: "An agent lead settles small, reversible things inside what was decided, and lists each one for its human lead." | Answered in part, by a draft about Stages only. Four of the first five cases reached DARKO for want of it. |
 
 ## Not settled
 
 - **What Launching NOMOS must say about hotfixes:** how one is decided and how it is carried out. No source gathered here says it yet.
-- **Who decides what, Team by Team.** The Core lead's words of 9 December 2026, said in Platform's sitting and not in its Rulings: "NOMOS needs to provide a clear set of guidelines of which decisions each Team is responsible for, across all of its operations both self and for projects". These charters and the cases are a first gathering toward that.
-- **Hard or soft boundaries.** The Core lead, 17 December 2026 (the cases' front page): "as part of our risk assessment, which is part of Nomos, it has to be if that boundary is crossed, what's the risk and potential impact? And that should determine whether we create hard sandboxed or role-based permission boundaries or just soft doctrine-based boundaries." No case has yet been called hard.
+- **Who decides what, Team by Team.** Darko's words of 9 December 2026, said in Platform's sitting and not in its Rulings: "NOMOS needs to provide a clear set of guidelines of which decisions each Team is responsible for, across all of its operations both self and for projects". These charters and the cases are a first gathering toward that.
+- **Hard or soft boundaries.** Darko, 17 December 2026 (the cases' front page): "as part of our risk assessment, which is part of Nomos, it has to be if that boundary is crossed, what's the risk and potential impact? And that should determine whether we create hard sandboxed or role-based permission boundaries or just soft doctrine-based boundaries." No case has yet been called hard.
 - **The ruled charter's link** to the constitution points at its old address (`NOMOS/NOMOS.md`); it now lives in this folder.
 
 ## Ruled on 17 December 2026 (a permission nobody has)

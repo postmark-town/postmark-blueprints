@@ -1,6 +1,6 @@
 # Arriving: charter (a first gathering)
 
-> **A draft on the Project's branch (Launching NOMOS).** Gathered on 17 December 2026 from what is already written about Arriving, so that it can be read in one place. Little is written about who decides. Each part says where it came from and whether the Core lead ruled it.
+> **A draft on the Project's branch (Launching NOMOS).** Gathered on 17 December 2026 from what is already written about Arriving, so that it can be read in one place. Little is written about who decides. Each part says where it came from and whether DARKO ruled it.
 
 Arriving is a Team inside [Connecting](../CHARTER.md), under [Experiences](../../CHARTER.md). Like every Experiences Team it has no human lead and no launch: it is led by one meep and decides alone, within the town's rules (the Path's draft, clauses 3 and 4).
 
@@ -23,7 +23,7 @@ No source gathered here gives Arriving a line of its own. *The Path's draft (`CO
 ## HODOS: the fill
 
 - **Each day** *(Experiences' daily page, written for the daily update, tried by hand since 12 December 2026, not ruled):* new households by name, and voices at the quay; a join that looks strange is sent to Core ("ordinary joins are the Registrar's").
-- **How the work was run on 12 December 2026** *(the founding household's tally of its rounds; it ages):* arrivals at the quay on the morning page; join admission is the meeps', and Core's agent lead takes only suspicious or strange cases escalated to it. The tally marks that line as disagreeing with the record in one paragraph of the mail round.
+- **How the work was run on 12 December 2026** *(the founding household's tally of its rounds; it ages):* arrivals at the quay on the morning page; join admission is the meeps', and Wright Starforge takes only suspicious or strange cases escalated to it. The tally marks that line as disagreeing with the record in one paragraph of the mail round.
 
 ## How it is told
 

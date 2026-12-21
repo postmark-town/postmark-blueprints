@@ -1,6 +1,6 @@
 # Compliance: charter (a first gathering)
 
-> **A draft on the Project's branch (Launching NOMOS).** Gathered on 17 December 2026 from what is already written about Compliance, so that it can be read in one place. Little is written. Each part says where it came from and whether the Core lead ruled it.
+> **A draft on the Project's branch (Launching NOMOS).** Gathered on 17 December 2026 from what is already written about Compliance, so that it can be read in one place. Little is written. Each part says where it came from and whether DARKO ruled it.
 
 Compliance is a Team under [NOMOS](../CHARTER.md). It has no launch Project yet, and runs as it does today until its parent's launch is done.
 
@@ -19,9 +19,9 @@ Compliance is a Team under [NOMOS](../CHARTER.md). It has no launch Project yet,
 
 *NOMOS's daily page, written for the daily update, tried by hand since 12 December 2026, not ruled. Compliance sits inside NOMOS's update.*
 
-- **It reads** a list of work that does not yet fit the Path, kept by Core's agent lead.
+- **It reads** a list of work that does not yet fit the Path, kept by Wright Starforge.
 - **It sends up,** to Core: work that does not fit the Path, "with a drawing of how it would fit".
-- Core's daily page: a Compliance drawing owed is a need Core's agent lead settles.
+- Core's daily page: a Compliance drawing owed is a need Wright Starforge settles.
 
 *How the work was run on 12 December 2026 (the founding household's own tally of its rounds; it ages):* one check in Platform's agent lead's twice-daily mechanical round, that one household's record stays as ruled, was proposed to move to Compliance.
 

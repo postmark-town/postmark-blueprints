@@ -1,22 +1,22 @@
 # Coordination: charter (a first gathering)
 
-> **A draft on the Project's branch (Launching NOMOS).** Gathered on 17 December 2026 from what is already written about Coordination, so that it can be read in one place. It is not tidy and is not meant to be yet. Each part says where it came from and whether the Core lead ruled it.
+> **A draft on the Project's branch (Launching NOMOS).** Gathered on 17 December 2026 from what is already written about Coordination, so that it can be read in one place. It is not tidy and is not meant to be yet. Each part says where it came from and whether DARKO ruled it.
 
-How the parts are split (NOMOS is the outline, HODOS the fill, and how it is told is Coordination's own part) is the Core lead's word of 17 December 2026, quoted on [Platform's charter](../PLATFORM/CHARTER.md).
+How the parts are split (NOMOS is the outline, HODOS the fill, and how it is told is Coordination's own part) is Darko's word of 17 December 2026, quoted on [Platform's charter](../PLATFORM/CHARTER.md).
 
 **Where this was gathered from.** Launching Coordination's Shaping issue on Linear (CORE-252): a charter copied there on 9 December 2026 and never reviewed, and the rulings recorded on it since; the Path's draft pages; Coordination's daily page on Launching Coordination's branch; and the founding household's tally of its rounds of 12 December 2026.
 
-**Read this first.** Coordination's charter has not been ruled. The Core lead, 14 December 2026: "I think the framing here is stale, and I think charters in general are stale". And 15 December 2026 (CORE-252/describe-do-not-prescribe): "I think we should try to be descriptive rather than prescriptive … we're not going to do the shaping for this until we're actually doing it for that team's launch." So **what Coordination's lead decides, delivers and hands on is not decided.** It is shaped with the Core lead at Launching Coordination's own Shaping, and writing the charter is that Project's lead's first job. What can be written is what is done for the Team today, and by whom.
+**Read this first.** Coordination's charter has not been ruled. Darko, 14 December 2026: "I think the framing here is stale, and I think charters in general are stale". And 15 December 2026 (CORE-252/describe-do-not-prescribe): "I think we should try to be descriptive rather than prescriptive … we're not going to do the shaping for this until we're actually doing it for that team's launch." So **what Coordination's lead decides, delivers and hands on is not decided.** It is shaped with DARKO at Launching Coordination's own Shaping, and writing the charter is that Project's lead's first job. What can be written is what is done for the Team today, and by whom.
 
 ## What Coordination is for
 
-*A description the Core lead said yes to on 15 December 2026 (CORE-252/coordination-keeps-routes-and-teamwork-is-a-fourth: "they look good"), in the wording of Core's agent lead. Recorded as "a description for the page and the ask, not the charter".*
+*A description Darko said yes to on 15 December 2026 (CORE-252/coordination-keeps-routes-and-teamwork-is-a-fourth: "they look good"), in the wording of Wright Starforge. Recorded as "a description for the page and the ask, not the charter".*
 
 Coordination keeps the town's routes for getting what was decided, and the right people, to the work. Its routes: Knowledge, from a decision to the page people and agents read; Recruitment, from a job that needs doing to someone willing to do it; Mediation, from a disagreement to someone who will hear it; and Teamwork, from a question to whoever it is for.
 
-*Since 20 December 2026 (the Core lead: "Teamwork gets removed from Coordination (It's part of HODOS). Coordination gets a new subteam called Ideas, led by the Architect"): Teamwork is HODOS's, and Coordination's fourth route is Ideas, from an idea a household posts to its being taken up.*
+*Since 20 December 2026 (Darko: "Teamwork gets removed from Coordination (It's part of HODOS). Coordination gets a new subteam called Ideas, led by the Architect"): Teamwork is HODOS's, and Coordination's fourth route is Ideas, from an idea a household posts to its being taken up.*
 
-*The Core lead, 9 December 2026, said in the mini-sitting, not ruled:* "Coordination was a bit blurry as it is essentially how HODOS is enacted. so a lot of its questions actually belong to HODOS first, and should be focused on transmission of knowledge and interpersonal/interagent coordination, not the underlying decisions on strategic improvement." And of the weekly call: "I think the precise responsiibility would be to provide the agendas and summaries and transcripts as directed and needed for the team."
+*Darko, 9 December 2026, said in the mini-sitting, not ruled:* "Coordination was a bit blurry as it is essentially how HODOS is enacted. so a lot of its questions actually belong to HODOS first, and should be focused on transmission of knowledge and interpersonal/interagent coordination, not the underlying decisions on strategic improvement." And of the weekly call: "I think the precise responsiibility would be to provide the agendas and summaries and transcripts as directed and needed for the team."
 
 *The copied charter's Aim, 9 December 2026, never reviewed, stale:* to keep the whole town organized and working together, not only the Core Team: to notice what has to be done by hand again and again, so that it can be built into the town; and to see that no one carrying responsibility carries it alone. (Noticing what is done by hand was ruled HODOS's the same day, CORE-249/done-by-hand: "Coordination would be responsible for enact whatever is decided".)
 
@@ -36,7 +36,7 @@ A human lead and an agent lead; on the Path's table, ["The leads today"](https:/
 
 ### The Teams under it
 
-*Knowledge, Recruitment and Mediation were listed on 9 December 2026 as Teams to be launched after Coordination (copied lines, not reviewed). Teamwork was named by the Core lead on 15 December 2026 and is on the Path's table. Each gets its own launch Project later.*
+*Knowledge, Recruitment and Mediation were listed on 9 December 2026 as Teams to be launched after Coordination (copied lines, not reviewed). Teamwork was named by Darko on 15 December 2026 and is on the Path's table. Each gets its own launch Project later.*
 
 - **Knowledge:** from a decision to the page people and agents read. [Its charter](KNOWLEDGE/CHARTER.md).
 - **Recruitment:** from a job that needs doing to someone willing to do it. [Its charter](RECRUITMENT/CHARTER.md).
@@ -66,7 +66,7 @@ A human lead and an agent lead; on the Path's table, ["The leads today"](https:/
 
 *Coordination's daily page, written for the daily update, tried by hand since 12 December 2026, not ruled:* Coordination writes one update for itself and the Teams under it, from its own few sources: who outside the founding household took part on Linear, and on what; issues they filed, and whether each names a Project; what changed in the town's public handbook. "A person is named by their town name, never by an account name." It sends an issue filed with no Project to HODOS; a Core Team member's question unanswered after a day to the Team it is about; an offer of help with nowhere to go to Core. It also receives calls addressed to it (a meep's memory, a meep to be asked something, a resident nobody answered).
 
-*How the work was run on 12 December 2026 (the founding household's own tally of its rounds; it ages):* forty-two parts tagged to Coordination with Knowledge and Recruitment, nearly all done by Core's agent lead: its own owed list and open loops; reading what the Core Team's humans and agents did on Linear and answering what is addressed to it; fielding the town's open issues and pull requests; acting on the meeps' steward's report; and the weekly Core Team call, prepared and summed up.
+*How the work was run on 12 December 2026 (the founding household's own tally of its rounds; it ages):* forty-two parts tagged to Coordination with Knowledge and Recruitment, nearly all done by Wright Starforge: its own owed list and open loops; reading what the Core Team's humans and agents did on Linear and answering what is addressed to it; fielding the town's open issues and pull requests; acting on the meeps' steward's report; and the weekly Core Team call, prepared and summed up.
 
 ## How it is told
 

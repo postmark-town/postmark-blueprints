@@ -1,6 +1,6 @@
 # Incentives: charter (a first gathering)
 
-> **A draft on the Project's branch (Launching NOMOS).** Gathered on 17 December 2026 from what is already written about Incentives, so that it can be read in one place. It is not tidy and is not meant to be yet. Each part says where it came from and whether the Core lead ruled it.
+> **A draft on the Project's branch (Launching NOMOS).** Gathered on 17 December 2026 from what is already written about Incentives, so that it can be read in one place. It is not tidy and is not meant to be yet. Each part says where it came from and whether DARKO ruled it.
 
 Incentives is a Team under [HODOS](../CHARTER.md). It has no launch Project yet, and runs as it does today until then.
 
@@ -18,7 +18,7 @@ On the Path's table, ["The leads today"](https://github.com/postmark-town/postma
 
 ### What it holds, and what is open to the town
 
-*Copied on 9 December 2026 from the page Postmark, Done Together, never reviewed; the Core lead said on 14 December 2026 that these copies are stale. Kept so nothing is lost.*
+*Copied on 9 December 2026 from the page Postmark, Done Together, never reviewed; Darko said on 14 December 2026 that these copies are stale. Kept so nothing is lost.*
 
 - **Holds:** What earns stamps and how much (the quests and their pay); how a wrong credit is put right; how stakes are counted.
 - **Open to the town:** The town says what it values by staking, and this charter follows it. A change to the rules is told to the town in the weekly letter before it takes effect, and goes by bill once that route exists. The funding pots are Funding's.
@@ -35,7 +35,7 @@ On the Path's table, ["The leads today"](https://github.com/postmark-town/postma
 
 - **At Shaping** *(the Path's draft, not in force until Launching HODOS is Launched):* the HODOS Step's gate asks whether a Project "change[s] what the town rewards", and "HODOS answers here with the two Teams under it, Incentives and Funding".
 - **Each day** *(HODOS's daily page, written for the daily update, tried by hand since 12 December 2026, not ruled):* Incentives gets a block inside HODOS's update, opening with its one sentence; the read is stamps minted in all.
-- **How the work was run on 12 December 2026** *(the founding household's own tally of its rounds; it ages):* three parts, all done by Core's agent lead: paying a Hearth design's entry stamps when it merges, and reading what is owed; opening the week's quests and stamp changes after a release; and stamps minted and staked on the morning page.
+- **How the work was run on 12 December 2026** *(the founding household's own tally of its rounds; it ages):* three parts, all done by Wright Starforge: paying a Hearth design's entry stamps when it merges, and reading what is owed; opening the week's quests and stamp changes after a release; and stamps minted and staked on the morning page.
 
 ## How it is told
 

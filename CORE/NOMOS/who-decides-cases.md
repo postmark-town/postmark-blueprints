@@ -20,7 +20,7 @@ One case each time a decision is sent to someone, or sent on by them. It goes in
 - **Sent to**, and **should go to**: a Team and a seat, never a person.
 - **Which of three it is** (Darko, 9 December 2026): the Team decides it; decides it, then says it, and to whom; or hands it on, and to whom.
 - **If the boundary is crossed:** can it be undone, and who does it touch. This is what later says whether the boundary is hard (a sandbox, or a permission tied to a role) or soft (a line of doctrine).
-- **By whose word.** A case is "ruled" only where Darko's words are quoted. Everything else is the read of Core's agent lead, for the Core lead to turn around.
+- **By whose word.** A case is "ruled" only where Darko's words are quoted. Everything else is the read of Wright Starforge, for DARKO to turn around.
 
 Nothing about security or a person's private matters is written here.
 
@@ -42,4 +42,4 @@ Nothing about security or a person's private matters is written here.
 ## NOMOS's own, not yet placed
 
 - **Whether noticing a call at the wrong address is NOMOS's work or HODOS's.** Keeping Linear true to the Path is HODOS's, done by its meep. Compliance sits with NOMOS. Once a call is a Linear issue, the same sweep would see both.
-- **What a Team's agent lead may decide without its human lead.** Written nowhere today. Four of the first five cases reached the Core lead for want of it.
+- **What a Team's agent lead may decide without its human lead.** Written nowhere today. Four of the first five cases reached DARKO for want of it.

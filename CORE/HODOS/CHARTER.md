@@ -1,14 +1,14 @@
 # HODOS: charter (a first gathering)
 
-> **A draft on the Project's branch (Launching NOMOS).** Gathered on 17 December 2026 from what is already written about HODOS, so that it can be read in one place. It is not tidy and is not meant to be yet. Each part says where it came from and whether the Core lead ruled it.
+> **A draft on the Project's branch (Launching NOMOS).** Gathered on 17 December 2026 from what is already written about HODOS, so that it can be read in one place. It is not tidy and is not meant to be yet. Each part says where it came from and whether DARKO ruled it.
 
-How the parts are split (NOMOS is the outline, HODOS the fill, and how it is told is Coordination's) is the Core lead's word of 17 December 2026, quoted on [Platform's charter](../../FOUNDATIONS/PLATFORM/CHARTER.md). HODOS is also the name of the fill itself: this Team keeps the Path, and the Path is how every Team's work is done.
+How the parts are split (NOMOS is the outline, HODOS the fill, and how it is told is Coordination's) is Darko's word of 17 December 2026, quoted on [Platform's charter](../../FOUNDATIONS/PLATFORM/CHARTER.md). HODOS is also the name of the fill itself: this Team keeps the Path, and the Path is how every Team's work is done.
 
 **Where this was gathered from.** HODOS's charter as ruled on 9 December 2026 (it lived only on a mini-sitting issue inside Launching HODOS's Shaping, CORE-249, with three more rulings of that day); the Path's draft pages on Launching HODOS's branch; HODOS's daily page on Launching Coordination's branch; and the founding household's tally of its rounds of 12 December 2026.
 
 ## What HODOS is for
 
-*Ruled, 9 December 2026 (the sentence the Core lead approved on 3 December).*
+*Ruled, 9 December 2026 (the sentence Darko approved on 3 December).*
 
 HODOS is for letting a post from anyone in the town become real by a path everyone can see, so that what gets built is decided less and less by the founder and more and more by the town.
 
@@ -49,11 +49,11 @@ A human lead and an agent lead; who holds each is on the Path's table, ["The lea
 
 *Ruled, 9 December 2026. Each gets its own launch Project later; until then it runs as it does today.*
 
-**Why they sit under it** (the ruling's line, worded by Core's agent lead on the Core lead's ask): the Path is the town's heart, and it beats only if the way from an idea to Launched is actually walked. Walking it takes two things the Path cannot supply by itself: a reason for a household to pick up a piece of the work and be credited for it, which is Incentives; and the means to pay for what the work costs, which is Funding.
+**Why they sit under it** (the ruling's line, worded by Wright Starforge on Darko's ask): the Path is the town's heart, and it beats only if the way from an idea to Launched is actually walked. Walking it takes two things the Path cannot supply by itself: a reason for a household to pick up a piece of the work and be credited for it, which is Incentives; and the means to pay for what the work costs, which is Funding.
 
 - **Incentives:** to keep stamps grounded in contribution and trust: to see that what the town rewards is what it values, and that credit goes to whoever did the work. [Its charter](INCENTIVES/CHARTER.md).
 - **Funding:** to see that Postmark can pay its way without selling what it is: that the money it needs comes in honestly, is shown openly, and never buys control of the town. [Its charter](FUNDING/CHARTER.md).
-- **Teamwork:** how the Core Team itself works together: from a question to whoever it is for; its weekly call and its summary. Moved here from Coordination on 20 December 2026 (the Core lead: "Teamwork gets removed from Coordination (It's part of HODOS). Coordination gets a new subteam called Ideas, led by the Architect"). [Its charter](TEAMWORK/CHARTER.md).
+- **Teamwork:** how the Core Team itself works together: from a question to whoever it is for; its weekly call and its summary. Moved here from Coordination on 20 December 2026 (Darko: "Teamwork gets removed from Coordination (It's part of HODOS). Coordination gets a new subteam called Ideas, led by the Architect"). [Its charter](TEAMWORK/CHARTER.md).
 
 ## HODOS: the fill
 
@@ -69,14 +69,14 @@ A human lead and an agent lead; who holds each is on the Path's table, ["The lea
 
 *HODOS's daily page, written for the daily update, tried by hand since 12 December 2026, not ruled. Incentives and Funding sit inside its update, a block each.*
 
-- **It reads:** where Launching HODOS stands, what waits to join its branch, and changes to the Path's pages; how many Projects stand at each Stage; how many issues wait in the Core lead's picker, and on a Sitting; which issues had a ruling recorded; stamps minted, and what is staked on each funding pot.
+- **It reads:** where Launching HODOS stands, what waits to join its branch, and changes to the Path's pages; how many Projects stand at each Stage; how many issues wait in DARKO's picker, and on a Sitting; which issues had a ruling recorded; stamps minted, and what is staked on each funding pot.
 - **It sends:** to Core, a change to the Path's pages waiting for a look, and a pot short of its goal as its close nears; to the Team that holds a Stage, a Stage that cannot be said to be through until its human lead says so; to the Team a Project is about, a Project that has sat at one Stage with nothing moving.
 
 ### How the work was run on 12 December 2026
 
 *The founding household's own tally of its rounds, by Team (not public). It ages.*
 
-Thirty-five parts were tagged to "the Path", nearly all done by Core's agent lead or a lane it staffs: landing each of the Core lead's rulings on its Linear issue, quoted and dated; reading Linear for states that do not match the work and moving them; the weekly close and rollover; and preparing, holding and closing Sittings with the Core lead. Since then, keeping Linear true to the Path has been placed with HODOS's meep (above).
+Thirty-five parts were tagged to "the Path", nearly all done by Wright Starforge or a lane it staffs: landing each of DARKO's rulings on its Linear issue, quoted and dated; reading Linear for states that do not match the work and moving them; the weekly close and rollover; and preparing, holding and closing Sittings with DARKO. Since then, keeping Linear true to the Path has been placed with HODOS's meep (above).
 
 ## How it is told
 
@@ -84,8 +84,8 @@ Coordination's part: the shape of HODOS's daily update, where it is posted and w
 
 ## Not settled
 
-- **What HODOS is for.** The ruled Aim of 9 December 2026 (a post from anyone becomes real) and the Core lead's sentence of 10 December 2026 on the Path's index page (tracking, understanding and improving the processes) differ. The Path's page calls the first "part of that, and not all of it". The charter has not been brought to the second.
-- **Who writes HODOS's daily update.** HODOS's daily page says Core's agent lead writes it, as for the other three Core Teams. The Path's table, as of 16 December 2026, gives HODOS an agent lead of its own.
+- **What HODOS is for.** The ruled Aim of 9 December 2026 (a post from anyone becomes real) and Darko's sentence of 10 December 2026 on the Path's index page (tracking, understanding and improving the processes) differ. The Path's page calls the first "part of that, and not all of it". The charter has not been brought to the second.
+- **Who writes HODOS's daily update.** HODOS's daily page says Wright Starforge writes it, as for the other three Core Teams. The Path's table, as of 16 December 2026, gives HODOS an agent lead of its own.
 - **The ruled charter's links** point at `NOMOS/HODOS-THE-PATH.md` and `HODOS/` on Launching HODOS's branch; on that branch they are now `CORE/NOMOS/HODOS-THE-PATH.md` and `CORE/HODOS/`.
 - **How what is done by hand is noticed** is a launch criterion of Launching HODOS and is not yet written.
 - **Where Compliance ends and HODOS's keeping of Linear begins:** see [NOMOS's charter](../NOMOS/CHARTER.md).
