@@ -23,6 +23,7 @@ On the Path's table, ["The leads today"](https://github.com/postmark-town/postma
 **Decide it:**
 
 - What the Testing site must be able to do for a week's checklist to be walked. Asked of Platform to build, and of the owner where it needs an owner's hands.
+- **A discussion for each testing week is Quality's own to open,** with that week's instructions for testers on top. Platform's agent lead posts his checklist in it, and is given its number the hour it opens. *Ruled. Darko, 21 December 2026, with Quality's human lead, on the testers' one long discussion (POS-1736): "we should break up the discussions so it's not One Gigantic Discussion"; and, asked who opens them: "Jetto technically shouldn't be superseding you and Kogane here since he's Platform, not Quality". The first is opened when week 54's testing opens.*
 
 *The copied lists, 9 December 2026, never reviewed, stale, under the colours' older meaning. Kept so nothing is lost. What a lead of Quality's Teams decides is shaped at Launching Quality's own Shaping (Darko, 15 December 2026).*
 
