@@ -41,7 +41,7 @@ So each brings the half the other lacks, and is given the half they lack in a fo
 
 **Slices follow the Team tree** (Darko, 11 December 2026):
 
-- **The Stage issue is the Slice of the Team that owns the Stage:** Core's at Shaping, Platform's at Implementing, Coordination's at Integrating, Quality's at Testing, Outreach's at Preparing Launch.
+- **The Stage issue is the Slice of the Team that owns the Stage:** Core's at Shaping; at Implementing, the Team chosen at Shaping as the one that best knows the build (most often Platform); Coordination's at Integrating, Quality's at Testing, Outreach's at Preparing Launch.
 - **Beneath it, one Slice for each Team under the Stage Team that the Project touches,** as each Stage's page names them. At Shaping, only a Lens with real work on the Project gets one ([STAGES/SHAPING.md](STAGES/SHAPING.md)).
 - **Beneath those, a Team under a Team may have a Slice of its own,** as Shipping, Hosting or MeepOps beneath Operations'.
 
