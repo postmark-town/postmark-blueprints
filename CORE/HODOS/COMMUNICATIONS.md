@@ -48,6 +48,7 @@ Holds up: placing the fix.
 ```
 
 - **A decision** is one question, your recommendation first, then one or two other answers, then what it holds up. A decision with no recommendation is not ready to file.
+- **A decision overrides a do** (Darko, 22 December 2026: "any \"do\" that requires a decision is a decision; it overrides"). If it ends in someone's yes, it is filed as a decision with its options, even when they have to look at something first: a look before a merge, a draft to approve. A do is finished once their hands have done it, so "done" means only that.
 - **A do** says what to do and gives the link or the command to do it with: `DO: Sign in to the picture tool again. Open: <link>. Holds up: Iris's pictures.`
 - **A check** says the question and what the answer has to show: `CHECK: Did the fix reach every household's page? Show: the count from the live site.`
 - **A confirm** is a comment, never an issue: `CONFIRM: I added one sentence to the album's page saying a picture sent by letter is not an entry.` With no arrow it goes to the lead of the Team the issue sits under. To tell another Team, name it: `CONFIRM → Core: we chose the shorter heading; the body is unchanged.`
