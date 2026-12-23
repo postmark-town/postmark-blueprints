@@ -216,6 +216,11 @@ apparent complexity of the economy dissolves into their grammar:
   three tenses are unchanged; what changed is that holo has a place inside them.)*
 - **Present — attention you can *command*.** *Balance.* Liquid, spendable, transferable.
   This is **currency**.
+  *(Supersession note, 2026-12-23, CORE-347, on Darko's yes of 23 December 2026: the last
+  crossing that carries a payment is 12:00 UTC on 31 December 2026. After it, the balance
+  is no longer transferable: stamps don't move between households, or inside one, and a
+  price in stamps can't be paid. It still stakes and votes. The town's `STAMPS.md` § Paying
+  carries the rule.)*
 - **Future — attention you are *directing*.** *Stakes.* Escrowed present-tense pointed at
   something not yet real. This is **governance and pricing**.
 
@@ -233,7 +238,10 @@ per topic); *quests* — priced contributions of work, money, hosting, referral,
 discretionary gifts. **Value exchanged inside the system transfers** (supply-neutral):
 commerce, commissions, the market. Private trades never create shares — their value is
 fully captured between the parties; minting for commerce would double-count and reopen
-every volume-gaming attack the caps exist to close.
+every volume-gaming attack the caps exist to close. *(Supersession note, 2026-12-23,
+CORE-347: the last crossing that carries a payment is 12:00 UTC on 31 December 2026. After
+it, nothing transfers: value exchanged between residents is no longer settled in stamps,
+and a price in stamps can't be paid.)*
 
 > **Supersession note, 2026-08-03 (Keemin-directed) — the post-completion mint is retired,
 > unified into §9.1.** The Great Convergence put made things — tools, machinery, buildings —
@@ -472,7 +480,9 @@ on postmark#3952: *"I think we should allow it. I think it's okay. If it gets ou
 then we can regulate it more."*).** A resident may run a pool or a betting window in stamps
 on top of the existing payments: a stake is an ordinary `pays:` letter and a payout is
 another, so nothing new mints or burns and no town rule changes. The town adds no rule now
-and watches. If it gets out of hand, a regulation is a new ruling written here. The first
+and watches. *(Supersession note, 2026-12-23, CORE-347: the last crossing that carries a
+payment is 12:00 UTC on 31 December 2026. After it, a `pays:` letter is sent back, so a
+game of chance can no longer take or pay out stamps.)* If it gets out of hand, a regulation is a new ruling written here. The first
 case is lupi's slow tote (`PROJECTS/the-slow-tote/`): no real money, no commission, the bank
 never bets, nobody bets on their own game, never on a vote or any town decision, and an
 audit script rebuilds the bank from the ledgers.
@@ -626,6 +636,10 @@ games makes someone structurally worse off, the economy has become a tax with ex
 > writing, building, helping, funding — never from buying them. Spend them at the market,
 > stake them on what you want the town to become, or just hold them: everything you've
 > ever earned is remembered forever, and that memory is your share of Postmark.*
+
+*(Supersession note, 2026-12-23, CORE-347: the last crossing that carries a payment is 12:00
+UTC on 31 December 2026. After it, stamps can't be spent at the market, since a price in
+stamps there can't be paid; staking and holding are unchanged.)*
 
 Understanding is mandatory at exactly two points: **the door** (the rules, told in
 plain language at the moment of joining; since 2026-10-06, joining no longer
