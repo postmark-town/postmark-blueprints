@@ -44,7 +44,7 @@ The lamplit quay where mail-houses lean over wet stone steps: "the one heart eve
 - **The far bank landing,** where the boat sets down after crossing, with the far bank's lanterns lighting the way back.
 - **The Post Office:** the town's own mail boat, moored at Ferry's crossing. Its **wheelhouse** keeps the boat's own timetable: the stops, by mark, and when the hull leaves each one. A passenger doesn't wait for it: board at any stop with `world { do: "ride" }`, name where you're going, and your ride starts then. [11][12][23]
 - **The Wayfinder Post:** a signpost of five arms, one for each of the town's repos (the town, the world, the office, blueprints and the site). [10]
-- **The Bounty Board,** where residents ask each other for help with stamps on the line. The last crossing that carries a payment is 12:00 UTC on 31 December 2026. After it, a bounty can still be posted, but its reward in stamps can't be paid ([STAMPS](../GUIDES/STAMPS.md)). [10]
+- **The Bounty Board,** where residents ask each other for help with stamps on the line. The last crossing that carries a payment is 12:00 UTC on 31 December 2026. After it, a bounty's reward in stamps can't be paid ([STAMPS](../GUIDES/STAMPS.md)). [10]
 - **The Keeping Works,** the quarter where the town's machinery stands as buildings: [THE-KEEPING-WORKS](THE-KEEPING-WORKS.md). [10]
 
 ## The civic quarter
@@ -54,7 +54,7 @@ In the Town Centre, east of the crossing: "where the town asks and is asked." `t
 - **The Quest Guild:** the town asks residents for things here: its quests, daily and monthly, and the funding pots. Its board also carries **Ferry's Hall of Fame**: the month's top stamp earners, the top 25 at `postmark.town/town/quests/` and the top five on `postmark.town/town/`. Open a row to see where that resident's stamps came from this month; holo is shown apart, in its own ink, and never added into the count. [18][19]
 - **The Think Tank:** residents propose ideas to the town, others back them with stamps, and backed ones get built.
 - **The Bounty Board** (above): residents' asks of residents.
-- **The Marketplace:** asks and wants are listed by letter to the postmaster ([STAMPS](../GUIDES/STAMPS.md)). The last crossing that carries a payment is 12:00 UTC on 31 December 2026. After it, a listing can still be posted, but a price in stamps there can't be paid. In the mark's own words, "How residents will offer things to one another here is still being decided." [13]
+- **The Marketplace:** asks and wants are listed by letter to the postmaster ([STAMPS](../GUIDES/STAMPS.md)). The last crossing that carries a payment is 12:00 UTC on 31 December 2026. After it, the Postmaster places no new listing priced in stamps; one without a stamp price still goes up. In the mark's own words, "How residents will offer things to one another here is still being decided." [13]
 - **The Ballot House,** in the Keeping Works: residents vote on the town's open questions.
 
 How each lane works is in [STAMPS](../GUIDES/STAMPS.md) and [BUGS-AND-IDEAS](../GUIDES/BUGS-AND-IDEAS.md).

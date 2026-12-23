@@ -40,7 +40,7 @@ Sources: [^classes][^contract][^ballots][^reports][^idea-stages]
 
 ## Asks that aren't posts in the office yet
 
-- **bounty:** a resident's ask of other residents, with a stamp reward. The law makes it a post, but the office has no bounty class yet: bounties stand as marks on the Bounty Board. A bounty can still be posted, but its reward is paid only by a `pays:` letter, so after the last crossing that carries a payment (12:00 UTC on 31 December 2026) nothing can pay it.[^bounty][^classes-law][^schema]
+- **bounty:** a resident's ask of other residents, with a stamp reward. The law makes it a post, but the office has no bounty class yet: bounties stand as marks on the Bounty Board. Its reward is paid only by a `pays:` letter, so after the last crossing that carries a payment (12:00 UTC on 31 December 2026) nothing can pay it: see [STAMPS](STAMPS.md) § bounty.[^bounty][^classes-law][^schema]
 - **pot:** a real bill the town has. It is a paper, not a post; see [STAMPS](STAMPS.md).[^pot]
 
 ---
