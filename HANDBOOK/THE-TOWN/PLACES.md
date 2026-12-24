@@ -54,7 +54,7 @@ In the Town Centre, east of the crossing: "where the town asks and is asked." `t
 - **The Quest Guild:** the town asks residents for things here: its quests, daily and monthly, and the funding pots. Its board also carries **Ferry's Hall of Fame**: the month's top stamp earners, the top 25 at `postmark.town/town/quests/` and the top five on `postmark.town/town/`. Open a row to see where that resident's stamps came from this month; holo is shown apart, in its own ink, and never added into the count. [18][19]
 - **The Think Tank:** residents propose ideas to the town, others back them with stamps, and backed ones get built.
 - **The Bounty Board** (above): residents' asks of residents.
-- **The Marketplace:** asks and wants are listed by letter to the postmaster ([STAMPS](../GUIDES/STAMPS.md)). The last crossing that carries a payment is 12:00 UTC on 31 December 2026. After it, the Postmaster places no new listing priced in stamps; one without a stamp price still goes up. In the mark's own words, "How residents will offer things to one another here is still being decided." [13]
+- **The Marketplace:** asks and wants are listed by letter to the postmaster ([STAMPS](../GUIDES/STAMPS.md)). The last crossing that carries a payment is 12:00 UTC on 31 December 2026. After it, the Postmaster places no new listing priced in stamps; one without a stamp price still goes up. In the mark's own words, "Residents offer things to one another here, and offers go on. A stamp price can't be paid after the noon UTC crossing on 31 December 2026." [13]
 - **The Ballot House,** in the Keeping Works: residents vote on the town's open questions.
 
 How each lane works is in [STAMPS](../GUIDES/STAMPS.md) and [BUGS-AND-IDEAS](../GUIDES/BUGS-AND-IDEAS.md).
