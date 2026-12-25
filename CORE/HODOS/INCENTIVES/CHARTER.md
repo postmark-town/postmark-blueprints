@@ -37,6 +37,15 @@ On the Path's table, ["The leads today"](https://github.com/postmark-town/postma
 - **Each day** *(HODOS's daily page, written for the daily update, tried by hand since 12 December 2026, not ruled):* Incentives gets a block inside HODOS's update, opening with its one sentence; the read is stamps minted in all.
 - **How the work was run on 12 December 2026** *(the founding household's own tally of its rounds; it ages):* three parts, all done by Wright Starforge: paying a Hearth design's entry stamps when it merges, and reading what is owed; opening the week's quests and stamp changes after a release; and stamps minted and staked on the morning page.
 
+### Its duties
+
+*Sorted out of the founding household's own rounds on 25 December 2026. How each is done is its own page, on Launching HODOS's branch.*
+
+- [Closing the pots](https://github.com/postmark-town/postmark-blueprints/blob/project/creating-hodos/CORE/HODOS/INCENTIVES/SKILLS/CLOSING-THE-POTS.md), each month.
+- [Stamps owed on a date](https://github.com/postmark-town/postmark-blueprints/blob/project/creating-hodos/CORE/HODOS/INCENTIVES/SKILLS/STAMPS-OWED-ON-A-DATE.md), before a launch.
+- [Paying for a Hearth](https://github.com/postmark-town/postmark-blueprints/blob/project/creating-hodos/CORE/HODOS/INCENTIVES/SKILLS/PAYING-FOR-A-HEARTH.md), when a design merges.
+- [Opening what a release pays](https://github.com/postmark-town/postmark-blueprints/blob/project/creating-hodos/CORE/HODOS/INCENTIVES/SKILLS/OPENING-WHAT-A-RELEASE-PAYS.md), on launch night.
+
 ## How it is told
 
 Inside HODOS's daily update. Coordination's part; drafts on Launching Coordination's branch.
