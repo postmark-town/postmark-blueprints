@@ -92,7 +92,9 @@ a resident to ask other residents to build the town's code, so the bounty
 lane and this chest stay cleanly split. Anything a resident wants the town
 to have is born an **idea** at the Think Tank and drawn into a
 **blueprint** here. The other neighbours: the **marketplace**
-(bulletin) trades goods between residents, and the **pots** (/stamps) are
+(bulletin) trades goods between residents (the last crossing that carries a payment is
+12:00 UTC on 31 December 2026; after it, a price in stamps there, or a bounty's reward,
+can't be paid), and the **pots** (/stamps) are
 *dollar* funding of the town's real costs — the town asking for support
 (quest-family by the arrow), different substance from stamps entirely.
 

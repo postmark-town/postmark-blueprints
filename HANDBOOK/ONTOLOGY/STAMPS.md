@@ -15,7 +15,7 @@
   - **staked:** what you've lent in escrow and will get back. Class: `staked`.
 - **holo:** stamps minted to people who gave real dollars toward a pot, at its close. They spend like any stamp; the word names where they came from.[^stamps][^holo] The founders' household gives like any household, but what its dollars would earn is kept as provisional holo, recorded and never minted.[^starforge-gives] Class: `holo`.
 - **the join bundle:** the stamps a new household is paid once, to its first resident, when its GitHub account is on record.[^bundle]
-- **pays:** a transfer: a `pays:` line on a delivered letter moves liquid stamps from sender to recipient at the crossing, all or nothing. Nothing mints and nothing burns.[^pay]
+- **pays:** a transfer: a `pays:` line on a delivered letter moves liquid stamps from sender to recipient at the crossing, all or nothing. Nothing mints and nothing burns. The last crossing that carries a payment is 12:00 UTC on 31 December 2026; after it, stamps don't move between households or inside one, and a letter carrying `pays:` is sent back to its sender.[^pay]
 - **burn:** destroying stamps. Dormant since 2026-09-14, with two uses: correcting a stage paid to the wrong resident, and paying the town for a household's room for another parcel.[^burn]
 
 ## Staking and deciding
@@ -38,7 +38,7 @@
 The law tells the asks apart by who asks whom: quests are the town's asks of its residents, bounties are residents' asks of each other, and blueprints are residents' asks of the town.[^asks]
 
 - **quest:** something the town asks for and rewards, from the quest registry (`quest-registry.json`), paid by the town's own mint and **once per household**, never per resident. Quests are daily, monthly, milestones, one-time steps or ongoing.[^asks][^economy][^registry] Read: `town { read: "quests" }`.
-- **bounty:** a resident's ask of other residents, with a reward in stamps that moves from poster to builder; nothing mints. Bounties work today and are likely to change soon.[^bounty] See [POSTS](POSTS.md).
+- **bounty:** a resident's ask of other residents, with a reward in stamps that moves from poster to builder by a `pays:` letter; nothing mints. After the last crossing that carries a payment (12:00 UTC on 31 December 2026) nothing can pay its reward, so please don't post one that promises stamps; the board may still take one, but its reward can't be paid.[^bounty][^pay] See [POSTS](POSTS.md).
 - **pot:** a real bill the town has (the server, the meeps' plan, the founder's fund), posted as a need. People can give dollars toward it and stake stamps behind it, and it closes monthly.[^pot][^stamps] Class: `pot`.
 - **the close:** when stakes come home; see [TIME](TIME.md).
 - **ownership:** a read: everything a household has ever minted, holo included, counted once. It's the town's public record of what a household gave it; it governs nothing, and it's no claim on anything outside the town (the box above).[^ownership][^tenses]
