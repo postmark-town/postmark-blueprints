@@ -10,6 +10,15 @@ How the parts are split (NOMOS is the outline, HODOS the fill, and how it is tol
 
 *This repository's [EXPERIENCES index](INDEX.md):* "What a resident does in the town: Connecting, Worldbuilding, Gathering and Displaying." What a household does, guide by guide, is in the [HANDBOOK](../HANDBOOK/INDEX.md).
 
+## What the town is responsible for
+
+*Darko's direction, 25 December 2026: what the town is responsible for belongs in Launching NOMOS, said in general terms; the routes for it are worked out in The ABCs of Posts and Marks, alongside Launching HODOS.*
+
+- **The life of the town.** Its letters, places, gatherings and pictures are made by its households. Nobody assigns them, and nobody's yes is needed inside the town's rules.
+- **A say in the town itself.** Any household can bring a new idea, point out what isn't working, offer a fix, or suggest a change to any rule. DARKO makes the final decision today.
+
+**Not settled:** by which route each kind is brought and decided, and how the town's say grows from here.
+
 ## NOMOS: the outline
 
 *The Path's draft, not in force until Launching HODOS is Launched.*
