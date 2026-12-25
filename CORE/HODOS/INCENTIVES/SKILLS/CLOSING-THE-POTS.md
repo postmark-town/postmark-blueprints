@@ -11,7 +11,7 @@ Three of the town's pots run by the month: the server's, the meeps', and DARKO's
 
 It is Incentives' because the close settles stakes and thanks givers in stamps. The pots' dates before a launch are read by Funding ([A pot's month](../../FUNDING/SKILLS/A-POTS-MONTH.md)).
 
-**Whose it is:** Incentives, a Team inside HODOS with no seats of its own yet. **Today:** Wright Starforge keeps the duty and brings the sums, Platform's agent lead runs the command, and DARKO says go.
+**Whose it is:** Incentives' agent lead, by the Path's table of leads. **Today:** Wright Starforge keeps the duty and brings the sums, Platform's agent lead runs the command, and DARKO says go.
 
 ## What is done
 
@@ -36,4 +36,4 @@ A change to stamps, or to how a close works, between the 24th and the 1st means 
 ## Not settled
 
 - **Telling the town what came in and what it paid for** is not part of this yet. It waits for the Funding Project (DARKO, 10 December 2026).
-- **Which agent holds it for good.** Incentives has no seats and no meep.
+- **Whether a meep takes it one day.** Incentives has none.

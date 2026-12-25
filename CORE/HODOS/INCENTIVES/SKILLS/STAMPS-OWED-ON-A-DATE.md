@@ -9,7 +9,7 @@ description: Incentives' piece of the weekend before a launch. Read what the tow
 
 Incentives is "to keep stamps grounded in contribution and trust: to see that what the town rewards is what it values, and that credit goes to whoever did the work" (ruled 9 December 2026, as the one line of a Team to be launched after HODOS). A promise of stamps with a date on it is the plainest test of that.
 
-**Whose it is:** Incentives, a Team inside HODOS with no seats yet. **Today:** Wright Starforge, standing in. Whether HODOS's agent lead takes it with HODOS's other pieces is not settled.
+**Whose it is:** Incentives' agent lead, by the Path's table of leads. **Today:** Wright Starforge.
 
 ## What is done
 
@@ -24,5 +24,5 @@ Incentives is "to keep stamps grounded in contribution and trust: to see that wh
 
 ## Not settled
 
-- **Incentives has no seats and no launch of its own.**
+- **Incentives has no launch of its own yet.**
 - **A mint is never made on an agent's own word.** This page reads what is owed; paying it waits for whoever may.
