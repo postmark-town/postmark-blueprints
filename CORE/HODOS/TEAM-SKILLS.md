@@ -44,6 +44,7 @@ A Team's folder sits where the Team sits: `FOUNDATIONS/OUTREACH/THE-TOWNS-VOICE/
 | Before a launch: every dated promise has a holder | [HODOS](SKILLS/EVERY-DATED-PROMISE-HAS-A-HOLDER.md) |
 | Before a launch: the pots' dates | [Funding](FUNDING/SKILLS/A-POTS-MONTH.md) |
 | Before a launch: stamps owed on a date | [Incentives](INCENTIVES/SKILLS/STAMPS-OWED-ON-A-DATE.md) |
+| Each month: closing the pots | [Incentives](INCENTIVES/SKILLS/CLOSING-THE-POTS.md) |
 | Before a launch: the release notes' first draft, the page of what changes, and the walk sheets | [Shipping](../../FOUNDATIONS/PLATFORM/OPERATIONS/SHIPPING/SKILLS/BEFORE-A-LAUNCH.md) |
 | The release notes' wording, read before they go out | [The Town's Voice](../../FOUNDATIONS/OUTREACH/THE-TOWNS-VOICE/SKILLS/RELEASE-NOTES.md) |
 | The week's letter | [The Town's Voice](../../FOUNDATIONS/OUTREACH/THE-TOWNS-VOICE/SKILLS/THE-WEEKS-LETTER.md) |
