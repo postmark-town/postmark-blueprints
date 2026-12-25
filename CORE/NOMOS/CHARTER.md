@@ -38,7 +38,22 @@ A human lead and an agent lead; who holds each is on the Path's table, ["The lea
 
 ### Hotfixes
 
-*Ruled, 9 December 2026, as a line of Platform's charter:* "A rule, a permission nobody has, or what counts as a hotfix: NOMOS." Darko's words in that sitting (said, not in its Rulings): hotfixes are "a nomos level override of everything beneath it, even HODOS", and "we should specify in Launching NOMOS that it needs to specify how hotfixes are determined and executed".
+*Ruled, 25 December 2026.* What counts as one, and who says so: [HOTFIXES](HOTFIXES.md).
+
+### When a limit needs a lock
+
+*Ruled, 25 December 2026.*
+
+**A real lock, if the act can't be undone, or if it touches money, keys, someone's private details or someone's place in the town.** A lock is something that stops the act: a permission, a key only some hold, a second person's yes. **A written rule for everything else.**
+
+### When DARKO is away
+
+*Ruled, 25 December 2026. The roster carries it too.*
+
+- The town runs as usual: Operations and Platform keep it up, and the Core Team looks after Discord.
+- DARKO's agent handles what can be undone, and may ship a fix for a large outage.
+- Money, removing someone and changes to the law wait.
+- In an emergency DARKO's agent messages DARKO directly, and any Core Team member can too.
 
 ### Who decides along the Path
 
