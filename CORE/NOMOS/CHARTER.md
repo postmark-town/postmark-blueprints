@@ -20,6 +20,14 @@ Read it: [NOMOS, the draft constitution](NOMOS.md).
 
 A human lead and an agent lead; who holds each is on the Path's table, ["The leads today"](https://github.com/postmark-town/postmark-blueprints/blob/project/creating-hodos/CORE/NOMOS/HODOS-THE-PATH.md#the-leads-today), and is not copied here. The ruled charter also names a keeper, a meep: the Arbiter.
 
+### Three lists, each with one home
+
+*Ruled, 25 December 2026 (Darko: "Roster as source of truth makes sense").*
+
+- **Who is allowed to do an act that reaches past a household:** the roster of who may do what, by seat. It is published beside NOMOS and is the only place that says so. Where another page disagrees with it, the roster is right and the other page is corrected.
+- **What a Team is responsible for:** its charter. It lists the Team's duties, and points to the roster where a duty needs a permission. A decision too small for the roster, inside one Team's own work, stays in the charter.
+- **How a duty is done:** a page in the Team's `SKILLS` folder.
+
 ### What NOMOS holds, and what is open to the town
 
 *Ruled, 9 December 2026, with one pointer added by the same ruling (CORE-248/nomos-charter). Word for word, except that seats stand where the ruled text names the people holding them.*

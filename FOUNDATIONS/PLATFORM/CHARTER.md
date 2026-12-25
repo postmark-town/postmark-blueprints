@@ -4,7 +4,7 @@
 
 The three places: Platform's charter as ruled on 9 December 2026 (it lived only on a Linear issue, CORE-251); Platform's daily pages on Launching Coordination's branch, tried by hand since 12 December; and the calls of 17 December that were sorted by Team.
 
-**How the parts are split** (Darko, 17 December 2026): NOMOS is "rules, roles, permissions, capabilities, responsibilities", the outline of the circle. HODOS is "how the different roles can actually act on their responsibilities within their permissions and capabilities … filling in the circle". How the filled circle is told to the people in those roles, and to the town, is Coordination's.
+**How the parts are split** (Darko, 17 December 2026): NOMOS is "rules, roles, permissions, capabilities, responsibilities", the outline of the circle. HODOS is "how the different roles can actually act on their responsibilities within their permissions and capabilities … filling in the circle". How the filled circle is told to the people in those roles, and to the town, is Coordination's. Who may do an act that reaches past a household is said only by the roster ([NOMOS's charter](../../CORE/NOMOS/CHARTER.md), "Three lists, each with one home").
 
 ## What Platform is for
 

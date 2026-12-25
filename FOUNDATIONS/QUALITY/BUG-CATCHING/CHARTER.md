@@ -20,7 +20,7 @@ On the Path's table, ["The leads today"](https://github.com/postmark-town/postma
 
 *The copied lists, 9 December 2026, never reviewed, stale, under the colours' older meaning. Kept so nothing is lost. What a lead of Quality's Teams decides is shaped at Launching Quality's own Shaping (Darko, 15 December 2026).*
 
-- **Decided alone:** how reports are sorted, confirmed and followed up; which ones are parked; the checker's yes on a cause, a brief and the size of a fix; a small hiccup in the ladder, put right.
+- **Decided alone:** how reports are sorted, confirmed and followed up; which ones are parked; a small hiccup in the ladder, put right.
 - **Done, then said:** a change to how the ladder's own work is done or shown, such as the new layout of the Bug Catcher's issues.
 - **Needs a ruling first:** a new stage on the ladder, or a change to one of its rules; what each step pays is Incentives'; a fix outside the weekly release is DARKO's call; a change to the Bug Catcher's round goes through the meeps' steward.
 - "A security report goes privately, never onto the public board. A fix is built by Platform and ships in its release."
@@ -50,6 +50,5 @@ Coordination's part: the shape of Bug Catching's daily and weekly updates. Draft
 
 ## Not settled
 
-- **Who gives the checker's yes.** The copy has Bug Catching decide it alone; the Bug Catcher's round names Quality's human lead's household as the normal checker; the tally of 12 December 2026 records Wright Starforge giving it; Bug Catching's daily page sends it to Quality.
-- **Wrong credits.** The round keeps recredits and disputes with the founders; the daily page sends them to Core; Incentives' unreviewed copy holds "how a wrong credit is put right".
+- **Who gives the checker's yes, and who puts a wrong credit right,** are settled by the roster of who may do what (25 December 2026), not here.
 - **When the trial ends.** It runs "until NOMOS is live" and does not renew itself; what replaces it is not written.
