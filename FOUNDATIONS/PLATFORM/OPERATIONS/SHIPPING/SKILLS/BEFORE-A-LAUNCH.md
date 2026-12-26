@@ -37,7 +37,8 @@ Each piece is left where the launch's own issue says, by its hour: the notes and
 ## 5. What the launch needs a word on from DARKO
 
 - **One table, written by Friday evening,** at the top of the launch's run of show: each question, a recommendation, and what happens if there's no answer. That's early enough for the questions to be on Saturday's morning page.
-- It covers the launch itself, the look at the site, any law text the launch carries, whether an agent benchmark runs, and anything that would go out early after it.
+- It covers whether the week launches (DARKO's), the website's approval (Platform's human lead's), whether the week needs a run of the agent benchmark (Risk's), any law text the launch carries, and anything that would go out early after it.
+- **Each row names the seat that answers, and which kind of answer it is:** *decides* (the work stops until they answer) or *confirms* (the agent lead goes ahead on its recommendation and says so).
 - A question that only comes up on the launch day is added then, marked as new.
 
 ## What it hands on
@@ -52,6 +53,7 @@ Each piece is left where the launch's own issue says, by its hour: the notes and
 - Darko, 18 October 2026: the release notes are a formal part of every release.
 - Darko, 18 December 2026: these three pieces are Platform's, with his oversight, quoted above.
 - Darko, 26 December 2026 (POS-1795): a launch description names the pages that change, the biggest first. He had asked of that week's site: "Didn't see anything in desc about the new conversations page. was it left out?"
+- Darko, 26 December 2026 (CORE-302): the agent benchmark is part of Quality, whether a week needs a run is Risk's to say, the website's approval is Platform's human lead's, and a duty that needs a human lead says whether it is a confirmation or a decision.
 
 ## Not settled
 
