@@ -7,7 +7,7 @@ description: NOMOS's piece of the weekend before a launch. Where something live 
 
 # Recommending a hotfix
 
-A hotfix is a change that does not wait for a train. What a hotfix is, is NOMOS's to say; Platform carries one out and does not decide it (Darko, 9 December 2026: a hotfix is "a nomos level override of everything beneath it, even HODOS").
+A hotfix is a change that does not wait for a train. What a hotfix is, is NOMOS's to say; Platform carries one out and does not decide it (Darko, 9 December 2026: a hotfix is "a nomos level override of everything beneath it, even HODOS"). What counts as one, with its three reasons, is [NOMOS's page](https://github.com/postmark-town/postmark-blueprints/blob/project/launching-nomos/CORE/NOMOS/HOTFIXES.md). This page finds the second reason, a date the next train would miss; the other two show themselves as they happen.
 
 **Whose it is:** NOMOS's agent lead recommends; DARKO decides. **Today:** Wright recommends.
 
@@ -27,7 +27,3 @@ A hotfix is a change that does not wait for a train. What a hotfix is, is NOMOS'
 
 - The Core lead, 9 December 2026, quoted above.
 - The shipping rules' own line that train or hotfix is asked, never assumed.
-
-## Not settled
-
-- **How NOMOS says what a hotfix is.** Until it does, the shipping rules' hotfix rule stands.
