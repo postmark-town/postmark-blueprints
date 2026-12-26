@@ -62,3 +62,4 @@ Agreed by Darko on 26 December 2026. LOGOS has neither need nor duty yet.
 - **Repair, hotfix.** The two roads that do not wait for a train ([CLOCKS.md](CLOCKS.md)).
 - **Settlement.** The world's twice-daily step, when what households made becomes the town's record.
 - **Project branch.** `project/<slug>`: where a Project's changes live until it joins a train. It is made at pick-up in the repository where the Project's texts live, and in each other repository when the Project's first change there is made.
+
