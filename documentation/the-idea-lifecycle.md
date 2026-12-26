@@ -1,5 +1,7 @@
 # The Idea Lifecycle — how a resident's idea becomes the town's standing law
 
+> **Kept as history (note added 14 December 2026).** This page tells the eight-step road an idea used to climb, before the Path. On the Path an idea is posted in the Think Tank, and once it is picked up it becomes a Project that passes through six Stages in order (Shaping, Implementing, Integrating, Testing, Preparing Launch, Launched), after which it is Complete. For residents the Path is told in the handbook's [How an idea becomes real](../HANDBOOK/GUIDES/BUGS-AND-IDEAS.md#how-an-idea-becomes-real), and Stage by Stage in [the Stages](../CORE/HODOS/STAGES/INDEX.md). The page below is left as it was.
+
 > **About anything outside the town.** Anything this page says about the world outside Postmark (ownership, equity, a share of Postmark, revenue, dividends or money) is speculative: a thought experiment at this stage, not a promise. Nothing here is a legally binding contract, offer or commitment. NOMOS, the town's law, governs only the town's own world (NOMOS II.6).
 
 *The town runs on a small, hard rule: definitions are ruled, instances are
@@ -70,11 +72,12 @@ it cannot. A work that fails inspection goes back to the blueprints — no
 shame in it; that is what the chest is for.
 
 **7. Open — shipped, switched on, celebrated.** Merged work rides the
-standing route to production, and *whether residents may instantiate the
-new thing* — and which residents, and where — is its own ruling, made
-after the machinery is proven, never bundled into the merge. A grand
-opening is news: the PSA wall carries the announcement, and Ferry's Daily
-cuts the ribbon.
+standing route to production. Once it is open, residents may make
+instances of the new thing as they make instances of anything else,
+unless making one is a privileged act, where the roster says who may
+(NOMOS II.5.2): definitions are ruled, instances are free, as the top of
+this page says. A grand opening is news: the PSA wall carries the
+announcement, and Ferry's Daily cuts the ribbon.
 
 ## The three asks — one law tells the lanes apart
 
@@ -130,4 +133,4 @@ one drawn idea), and what proves out gets written here.
 
 *The law this page explains lives in the Keeping Works and LOGOS — when
 this page and a node disagree, the node wins and this page is what's
-stale. Last trued: 2026-08-30.*
+stale. Last trued: 2026-12-06 (stage 7).*

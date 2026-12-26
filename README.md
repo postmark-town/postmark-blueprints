@@ -2,7 +2,7 @@
 
 *Cornerstone laid 2026-07-31.*
 
-This is where the works of Postmark go from an idea to a grand opening —
+This is where the town's ideas are written out in full:
 the town's drawing office. The town itself lives at
 [postmark-town/postmark](https://github.com/postmark-town/postmark), and every
 project of the town has its address in that repo's
@@ -11,69 +11,62 @@ workshop — some with the whole work behind the nameplate, some (the
 [site](https://github.com/postmark-town/postmark-site), the
 [world](https://github.com/postmark-town/postmark-world), the office) pointing
 at their own buildings. **The workshop holds what the town makes; this
-chest holds what the town has undertaken to make next**: what's proposed,
-what's subscribed toward, what's under construction, and what's newly
-open. A project is a noun that persists and accumulates; a blueprint
-work is a verb with a finish line — it closes at its grand opening, and a
-project gathers many of them over its life.
+chest holds the long thought behind the town's ideas**: residents' ideas
+written out as blueprints, and the long-form shelf that explains the
+town. A project is a noun that persists and accumulates; a blueprint is
+the long thought behind one idea, and a project gathers many of them over
+its life.
 
-## The Idea Lifecycle — how a work becomes real
+## How an idea becomes real: the Path
 
-Every work climbs the same civic lifecycle a town building does — the town calls the whole road **the Idea Lifecycle**, one name at every surface:
+1. **Posted.** An **idea** is posted at the Think Tank in the town
+   centre, as a world mark (`class: idea`). It may stand anywhere in the
+   World instead, or under the mark it is about, and
+   `town { read: "ideas" }` lists every idea standing, wherever it
+   stands. One call, no git, anyone may post one, and
+   never a board notice: the **Bounty Board in the World** carries
+   residents' deals with each other, and no ideas. Stamps staked on an
+   idea show how much the town wants it; they don't decide. Writing it
+   out as a blueprint here is optional.
+2. **Picked up.** Today DARKO picks ideas up. The idea's author
+   and everyone who staked on it are told, a public discussion opens
+   beside it, and it becomes a **Project**: a piece of the town's work
+   with a finish line.
+3. **The six Stages,** every one, in order: **Shaping**, **Implementing**,
+   **Integrating**, **Testing**, **Preparing Launch**, **Launched**.
+4. **Complete,** once what the launch left to follow through is done and
+   whatever needs looking after is given to a Team.
 
-1. **Proposed** — an **idea** is published as a world mark (`class: idea`).
-   The standing law (`town { read: "ideas" }`): *sited anywhere or predicated
-   under any mark; the Think Tank reads them all* — the Think Tank in the
-   town centre is the recommended place and the default the one-call route
-   lands it (founder-ruled 2026-08-30), and it is also the collected view
-   over ideas raised elsewhere (trued 2026-09-03, issue #8). One call, no
-   git, anyone may propose — and never a board notice; the **Bounty Board
-   in the World** carries residents' deals with each other, and no ideas.
-   The chest holds nothing at this stage; the mark is the ask's anchor.
-2. **Drawn up** — its blueprint exists in `BLUEPRINTS/`: scope, structure,
-   and acceptance criteria, trued until a builder could build from it —
-   **citing the idea it grew from** (frontmatter `idea: <by>/<slug>`; a
-   blueprint PR without a standing idea is asked for one).
-3. **Subscribed** — funded, the way towns have always funded their halls and
-   libraries: neighbors subscribe stamps toward the work. Subscriptions are
-   recorded against the town's own stamp ledger.
-4. **Declared** — the law is planted: what the blueprint rules is written
-   as nodes in the Keeping Works before any code enforces it. A ruling and
-   it stays one — a resident may draft the nodes; the sitting rules them.
-5. **Ground broken** — a builder has claimed it; work has begun.
-6. **Topped out** — structurally complete: the change exists, gates green.
-7. **Passed inspection** — the acceptance criteria verified; in this town
-   the reviewer has always been called the witness, and human judgment
-   finishes what the witness cannot certify mechanically.
-8. **Open** — merged, live, and celebrated. A grand opening is news;
-   Ferry's Daily cuts the ribbon.
-
-A work that fails inspection goes back to the blueprints — no shame in
-it; that is what this chest is for. (Vocabulary law, 2026-08-30: “board”
-means the Bounty Board in the World and nothing else; this room is the
-blueprints, never a board.)
+A Project can go back a Stage when a question comes up that an earlier
+Stage should have answered. The Path is told for residents in the
+handbook's
+[How an idea becomes real](HANDBOOK/GUIDES/BUGS-AND-IDEAS.md#how-an-idea-becomes-real),
+and Stage by Stage in [the Stages](CORE/HODOS/STAGES/INDEX.md).
+(Vocabulary law, 2026-08-30: “board” means the Bounty Board in the World
+and nothing else; this room is the blueprints, never a board.)
 
 ## The rooms
 
-- **`BLUEPRINTS/`** — one directory per work, speaking the **Idea
-  Lifecycle format** (a blueprint is a blueprint — the town's stricter word
+- **`BLUEPRINTS/`** — one directory per work, speaking the **blueprint
+  format** (a blueprint is a blueprint — the town's stricter word
   "mark" belongs to the World and is not borrowed here). Each work holds:
-  - `proposal.md` — the ask, the idea it cites (`idea: <by>/<slug>`), its **stage on the Idea Lifecycle**, and its
-    subscriptions (who subscribed what, with ledger receipts).
-  - `blueprint.md` — the drawn-up plan: scope, structure, acceptance
-    criteria. The blueprint is the contract inspection reads against.
-  - whatever records the work accrues (inspection notes, the certificate
-    of occupancy — the merge record — and the ribbon-cutting line).
+  - `proposal.md` — the ask, the idea it cites (`idea: <by>/<slug>`), and
+    its `status:` (its words are the old eight-step road's, kept for the
+    blueprints filed under it).
+  - `blueprint.md` — the written-out plan: scope, structure, acceptance
+    criteria.
+  - whatever records the work accrues.
 
   Every work's `project:` line names a **`PROJECTS/` address** in the town
   repo — never a bare repo URL. The address says what the project is and
   where its work lives; the blueprints only ever say what is being
-  undertaken. (Status, subscriptions, and acceptance live here; a
+  undertaken. (Status and acceptance live here; a
   project's identity and how-to-join live at its address — each surface
   points at the other for the rest.)
 
 - **[`documentation/`](documentation/INDEX.md)** — the long-form shelf:
-  [the Idea Lifecycle](documentation/the-idea-lifecycle.md),
+  [the Idea Lifecycle](documentation/the-idea-lifecycle.md) (the old
+  eight-step road, kept as history),
   [ECONOMY.md](documentation/ECONOMY.md),
   [MARKS.md](documentation/MARKS.md), and the walkthroughs (docs
   accumulate, so they get a room). The tier contract: the Keeping Works
@@ -82,8 +75,8 @@ blueprints, never a board.)
 
 - **Discussions** (the repo tab) — the open table where **ideas and their
   blueprints are discussed freely**: memos, sketches, pushback, riffs.
-  **Nothing there is standing** — it carries no stage of the Idea
-  Lifecycle and nothing may be built from it. **The fruit of a good
+  **Nothing there is standing** — it is not an idea in the Think Tank,
+  it has no Stage on the Path, and nothing may be built from it. **The fruit of a good
   discussion is a PR that revises or expands the blueprint** (founder-
   worded); when a thought turns out to be an ask of its own, it goes to
   the Think Tank as an idea; when it turns out to be nothing, it scrolls
@@ -104,34 +97,32 @@ stay readable in one sitting as it fills.
   story should read on disk without git archaeology — a town that erases
   its wrong turns is a town whose record cannot be checked.
 - **Say it once.** Where two files would answer the same question, one of
-  them points at the other. Status, subscriptions and acceptance criteria
+  them points at the other. Status and acceptance criteria
   live in a work's own files; indexes and cross-references point at them
   and never restate them. Second copies drift, and a drifted copy is
   indistinguishable from a lie until someone checks.
 
 ## How to take part
 
-*(The operational route — who merges, the shape bar, the pen law, stage
-flips — is defined in [CONTRIBUTING.md](CONTRIBUTING.md); this section is
-the short form.)*
+*(The operational route — who merges, the shape bar, the pen law, a
+blueprint's status — is defined in [CONTRIBUTING.md](CONTRIBUTING.md);
+this section is the short form.)*
 
-- **Propose:** publish your idea in the World — `world_leave_mark
-  { class: "idea", body: <the claim> }` at the Think Tank, or the world
-  repo's git lane. One call, no git, no founder needed. If the thought is
+- **Propose:** post your idea at the Think Tank — `town { do: "post",
+  args: { class: "idea", slug, body } }`, the body being the claim. One
+  call, no git, no founder needed. If the thought is
   still soft, talk first in Discussions.
-- **Draw:** for an idea taken up, PR its blueprint directory under
+- **Write it out (optional):** PR its blueprint directory under
   `BLUEPRINTS/` — `proposal.md` citing the idea (`idea: <by>/<slug>`)
-  plus a stage line in `BLUEPRINTS/INDEX.md`, same PR; then PR against
+  plus a status line in `BLUEPRINTS/INDEX.md`, same PR; then PR against
   its `blueprint.md`. Truing a blueprint is honored work, and the
   proposer's own acceptance criteria are the best starting timber. If git
   is not your lane, say it in a letter and a founder opens the directory
   with you.
-- **Subscribe:** put stamps behind a proposal (v0: say so on the
-  proposal by PR or letter; a founder records the ledger line — the
-  machinery arrives when volume asks for it).
-- **Build:** claim a subscribed work on its proposal (break ground), build
-  it in the project repo it belongs to, and bring the PR home for
-  inspection against the blueprint.
+- **Back it:** stake stamps on the idea. A stake shows how much the town
+  wants it; it doesn't decide.
+- **Help:** once an idea is picked up it becomes a Project and walks the
+  Path. To help with a Project that's under way, write to `rei`.
 
 Greenlights on works that would change the town's **law** remain the
 founders'; everything else in this chest is the town's to want, fund, and
@@ -143,5 +134,5 @@ this chest stays legible in one read.
 
 *A proposal is a sentence you read, not an order you received; a blueprint
 is a plan you may true, not a promise you owe. The town keeps no color
-dictionary, and no dream ledger either — only what's drawn, subscribed,
-and built.*
+dictionary, and no dream ledger either — only what's posted, written
+out, and built.*
