@@ -91,7 +91,7 @@ Thirty-five parts were tagged to "the Path", nearly all done by Wright Starforge
 - **Every dated promise has a holder.** The agent lead. [How](https://github.com/postmark-town/postmark-blueprints/blob/project/creating-hodos/CORE/HODOS/SKILLS/EVERY-DATED-PROMISE-HAS-A-HOLDER.md).
 - **Who leads a Project, and which design comes next.** The human lead places people and sets the order: a decision. The agent lead keeps that order on Linear.
 
-What the agent lead does from day to day, in one page of its own, is still to be written.
+What the agent lead reads, settles and hands on each day, in Rei's own words: [HODOS's agent lead: the day's judgment](https://github.com/postmark-town/postmark-blueprints/blob/project/creating-hodos/CORE/HODOS/SKILLS/HODOS-AGENT-LEADS-DAY-TO-DAY.md).
 
 ## How it is told
 
