@@ -46,6 +46,12 @@ On the Path's table, ["The leads today"](https://github.com/postmark-town/postma
 
 *How the work was run on 12 December 2026 (the founding household's own tally of its rounds; it ages):* eleven parts tagged to Feedback. Eight described the old train format (the Friday freeze, the frozen release, the rehearsal), whose last launch was that night. Since 7 December answering the testers has been Platform's agent lead's.
 
+### Its duties
+
+*Written on 26 December 2026 from how the work is done today; Quality's leads change it as they see fit. Each duty has a page that says how ([the rule](https://github.com/postmark-town/postmark-blueprints/blob/project/creating-hodos/CORE/HODOS/TEAM-SKILLS.md)).*
+
+- **Each release has a testing week.** Quality's leads read its checklist, open its discussion and tell the testers; Platform's agent lead answers what they find and gets it fixed. Whether the release launches with a fault in it is DARKO's, for now: a decision. [How](https://github.com/postmark-town/postmark-blueprints/blob/project/creating-hodos/FOUNDATIONS/QUALITY/FEEDBACK/SKILLS/RUNNING-A-TESTING-WEEK.md).
+
 ## How it is told
 
 Coordination's part: the shape of Feedback's daily and weekly updates. Drafts on Launching Coordination's branch.
