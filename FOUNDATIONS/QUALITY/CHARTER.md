@@ -30,6 +30,10 @@ A human lead and an agent lead; on the Path's table, ["The leads today"](https:/
 
 *The Path's draft, clause 15, not in force until Launching HODOS is Launched.* "That a Project passed Testing, which of two colliding Projects gives way, and who may test: Quality's human lead." "An item on a Project's Testing checklist is closed by the tester who found it, by walking it again; Quality's human lead may close one for them, and says why."
 
+### The agent benchmark
+
+*Ruled, 26 December 2026.* Darko: "let's say Agent Benchmark is part of quality. it's basically automated feedback instead of having to have testers." Fresh agents that have never seen the town are given real tasks in it, and scored on how many they get right and how much reading it took. It is still a Project, not yet launched (The Postmark Agent Benchmark, on Linear), with its own human and agent leads, and nothing about it is asked of Quality's leads yet. Whether a given week needs a run is [Risk's](../../CORE/NOMOS/RISK/CHARTER.md) to say.
+
 ### A duty to name
 
 *Ruled, 11 December 2026 (on Launching Quality's Shaping issue, from Launching HODOS's Implementing):* a person on duty each week for the Saturday re-test, when a failing Project is taken out of a train at the Testing cutoff. Darko: "we should have a designated person on duty for this week to week as part of Launching Quality; till then it can just be my responsibility to either do or delegate as needed". So Quality's charter is to name that weekly duty and who holds it; until it does, it is DARKO's.

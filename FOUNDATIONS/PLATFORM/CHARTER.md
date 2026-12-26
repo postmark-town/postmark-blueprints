@@ -56,6 +56,12 @@ A human lead and an agent lead; who holds each is on the Path's table, "The lead
 
 Darko, 18 December 2026, asked why Platform's agent lead needed Wright Starforge for a merge into the World's `main` that he had fully prepared: "I think this is something I'm ready to pass onto jetto". Nothing on GitHub had stood in the way; only the shipping page had.
 
+### What needs Platform's human lead
+
+*Ruled, 26 December 2026* (Darko: "platform's human lead approving the website makes sense"). What the two kinds mean is on [NOMOS's charter](../../CORE/NOMOS/CHARTER.md).
+
+- **Decides: the website's part of each weekly launch.** The human lead looks at what a visitor will see change and approves the pull request; GitHub refuses the merge without it. Whether the week launches at all is DARKO's.
+
 ### What the daily pages add
 
 *Written for the daily update and tried by hand since 12 December 2026. Not ruled. They say who decides, so they are gathered here.*
