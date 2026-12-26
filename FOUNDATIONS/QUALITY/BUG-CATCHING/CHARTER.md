@@ -44,6 +44,15 @@ On the Path's table, ["The leads today"](https://github.com/postmark-town/postma
 
 *How the work was run on 12 December 2026 (the founding household's own tally of its rounds; it ages):* twenty-eight parts tagged to Bug Catching, nearly all done by Wright Starforge or a lane it staffs: the checker's yes on diagnosed, briefed and size "while the whole-ladder trial runs"; posting a bug that arrived by letter for its reporter; checking credits; moving posts to shipped on launch day.
 
+### Its duties
+
+*Written on 26 December 2026 from how the work is done today; Quality's leads change it as they see fit. Each duty has a page that says how ([the rule](https://github.com/postmark-town/postmark-blueprints/blob/project/creating-hodos/CORE/HODOS/TEAM-SKILLS.md)).*
+
+- **A cause, a brief or a size gets a yes or a no.** Quality's leads; Wright Starforge for their household's own work. [How](https://github.com/postmark-town/postmark-blueprints/blob/project/creating-hodos/FOUNDATIONS/QUALITY/BUG-CATCHING/SKILLS/CHECKING-A-CAUSE-A-BRIEF-OR-A-SIZE.md).
+- **A reporter can see where their bug is.** Whoever hears the report, then whoever holds the work. [How](https://github.com/postmark-town/postmark-blueprints/blob/project/creating-hodos/FOUNDATIONS/QUALITY/BUG-CATCHING/SKILLS/A-REPORTER-CAN-SEE-WHERE-THEIR-BUG-IS.md).
+- **What the ladder paid is checked against who did the work.** The agent lead; Wright Starforge stands in today. Putting a wrong credit right is a founder's. [How](https://github.com/postmark-town/postmark-blueprints/blob/project/creating-hodos/FOUNDATIONS/QUALITY/BUG-CATCHING/SKILLS/CHECKING-THE-CREDIT.md).
+- **The ladder itself is run by the Bug Catcher.** [His round](https://github.com/postmark-town/postmark/blob/main/MEEPS/SKILLS/bugcatcher-round.md).
+
 ## How it is told
 
 Coordination's part: the shape of Bug Catching's daily and weekly updates. Drafts on Launching Coordination's branch. Credit and pay are told to the reporter by the Bug Catcher's letters.
