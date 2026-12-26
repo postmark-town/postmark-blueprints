@@ -108,6 +108,13 @@ Carried up, not settled by Platform:
 - **A newcomer starts by** sending one small fix, or a Hearth design, as a pull request; the Team's agent lead reviews it. (*From the charter's page, kept for this part and not reviewed.*)
 - **The testing week of a release** has been run day to day by Platform's agent lead since 7 December 2026, from before Quality had leads. Whether it stays is open: see [Quality's cases](../QUALITY/who-decides-cases.md).
 
+### Its duties
+
+*Sorted on 26 December 2026 out of the founding household's own rounds. Darko: "regardless of human or agent, each item belongs to a Team, and we use precedent to determine which parts are agent vs human vs both". What **decision**, **do** and **confirm** mean is on [Needs](https://github.com/postmark-town/postmark-blueprints/blob/project/creating-hodos/CORE/HODOS/COMMUNICATIONS.md).*
+
+- **A stuck settlement is got moving.** Platform's agent lead, or Wright Starforge. The fix waits for DARKO's yes: a decision. Only a plainly harmless one goes ahead and is told after: a confirm. A change to a rule or a check never counts as harmless.
+- **The website's part of each weekly launch** is above, under what needs Platform's human lead.
+
 ## How it is told
 
 Coordination's part: the shape of Platform's daily update, where it is posted and who reads it. Those pages are drafts on Launching Coordination's branch and are not copied here.

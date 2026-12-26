@@ -24,6 +24,13 @@ What could hurt the town or its people, and what we steer away from. Risk lays o
 - **Each day** *(NOMOS's daily page, written for the daily update, tried by hand since 12 December 2026, not ruled):* "Risk's matters (a provider's warning, anything legal) are told to DARKO privately, as a line of state on his own page and the rest in the terminal." Risk has no update of its own.
 - **How the work was run on 12 December 2026** *(the founding household's own tally of its rounds; it ages):* two parts were tagged to Risk. Both are private reads and are not described here.
 
+### Its duties
+
+*Sorted on 26 December 2026 out of the founding household's own rounds. Darko: "regardless of human or agent, each item belongs to a Team, and we use precedent to determine which parts are agent vs human vs both". What **decision**, **do** and **confirm** mean is on [Needs](https://github.com/postmark-town/postmark-blueprints/blob/project/creating-hodos/CORE/HODOS/COMMUNICATIONS.md).*
+
+- **Notices from the companies the town depends on.** The agent lead watches for them and brings each to DARKO privately. What is answered is the human lead's: a decision.
+- **Whether a week needs a run of the agent benchmark.** The agent lead asks, with a recommendation; the human lead decides. The rule is above, under the outline.
+
 ## How it is told
 
 Privately, to DARKO. Nothing of Risk's matters goes on a shared page.

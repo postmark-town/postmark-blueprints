@@ -64,6 +64,12 @@ None.
 
 One part: each week, every ruling since the last pass is read and each one that changes the law is written onto the World's main as a LOGOS edit or a precedent mark (a lane reads, Wright Starforge writes).
 
+### Its duties
+
+*Sorted on 26 December 2026 out of the founding household's own rounds. Darko: "regardless of human or agent, each item belongs to a Team, and we use precedent to determine which parts are agent vs human vs both". What **decision**, **do** and **confirm** mean is on [Needs](https://github.com/postmark-town/postmark-blueprints/blob/project/creating-hodos/CORE/HODOS/COMMUNICATIONS.md).*
+
+- **Each week's rulings written into the World's law,** wherever one changes it. The agent lead writes; a change to the law's text waits for the human lead's look: a decision. **This is the interim way,** catching the text up after the fact, until Launching LOGOS (Darko, 26 December 2026).
+
 ## How it is told
 
 Coordination's part: the shape of LOGOS's daily update, where it is posted and who reads it. Those pages are drafts on Launching Coordination's branch and are not copied here.

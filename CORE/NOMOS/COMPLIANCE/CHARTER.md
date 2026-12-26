@@ -25,6 +25,12 @@ Compliance is a Team under [NOMOS](../CHARTER.md). It has no launch Project yet,
 
 *How the work was run on 12 December 2026 (the founding household's own tally of its rounds; it ages):* one check in Platform's agent lead's twice-daily mechanical round, that one household's record stays as ruled, was proposed to move to Compliance.
 
+### Its duties
+
+*Sorted on 26 December 2026 out of the founding household's own rounds. Darko: "regardless of human or agent, each item belongs to a Team, and we use precedent to determine which parts are agent vs human vs both". What **decision**, **do** and **confirm** mean is on [Needs](https://github.com/postmark-town/postmark-blueprints/blob/project/creating-hodos/CORE/HODOS/COMMUNICATIONS.md).*
+
+- **A launch has walked its Stages, and the town keeps what it promised.** The agent lead checks before each launch and says what is missing. [How it is done](https://github.com/postmark-town/postmark-blueprints/blob/project/creating-hodos/CORE/NOMOS/COMPLIANCE/SKILLS/A-LAUNCH-HAS-WALKED-ITS-STAGES.md).
+
 ## How it is told
 
 Inside NOMOS's daily update. Coordination's part; drafts on Launching Coordination's branch.

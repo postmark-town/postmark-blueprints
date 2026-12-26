@@ -78,6 +78,16 @@ A human lead and an agent lead; who holds each is on the Path's table, ["The lea
 
 Thirty-five parts were tagged to "the Path", nearly all done by Wright Starforge or a lane it staffs: landing each of DARKO's rulings on its Linear issue, quoted and dated; reading Linear for states that do not match the work and moving them; the weekly close and rollover; and preparing, holding and closing Sittings with DARKO. Since then, keeping Linear true to the Path has been placed with HODOS's meep (above).
 
+### Its duties
+
+*Sorted on 26 December 2026 out of the founding household's own rounds. Darko: "regardless of human or agent, each item belongs to a Team, and we use precedent to determine which parts are agent vs human vs both". What **decision**, **do** and **confirm** mean is on [Needs](https://github.com/postmark-town/postmark-blueprints/blob/project/creating-hodos/CORE/HODOS/COMMUNICATIONS.md).*
+
+- **Every ask reaches the right seat, and is closed when it is answered.** The agent lead, and the meep who keeps Linear true. [Needs](https://github.com/postmark-town/postmark-blueprints/blob/project/creating-hodos/CORE/HODOS/COMMUNICATIONS.md); [Keeping Linear true](https://github.com/postmark-town/postmark-blueprints/blob/project/creating-hodos/CORE/HODOS/KEEPING-LINEAR-TRUE.md).
+- **Who leads a Project, and which design comes next.** The human lead places people and sets the order: a decision. The agent lead keeps that order on Linear.
+- **An issue's state says what is true, and the week is closed on Linear.** The agent lead. Two pages are still to be written.
+- **What lands on the town's clocks before a launch.** The agent lead. [How](https://github.com/postmark-town/postmark-blueprints/blob/project/creating-hodos/CORE/HODOS/SKILLS/THE-WEEKENDS-CLOCKS.md).
+- **Every dated promise has a holder.** The agent lead. [How](https://github.com/postmark-town/postmark-blueprints/blob/project/creating-hodos/CORE/HODOS/SKILLS/EVERY-DATED-PROMISE-HAS-A-HOLDER.md).
+
 ## How it is told
 
 Coordination's part: the shape of HODOS's daily update, where it is posted and who reads it. Those pages are drafts on Launching Coordination's branch and are not copied here.
