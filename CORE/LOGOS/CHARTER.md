@@ -1,0 +1,81 @@
+# LOGOS: charter (a first gathering)
+
+> **A draft on the Project's branch (Launching NOMOS).** Gathered on 17 December 2026 from what is already written about LOGOS, so that it can be read in one place. It is not tidy and is not meant to be yet. Each part says where it came from and whether DARKO ruled it.
+
+How the parts are split (NOMOS is the outline, HODOS the fill, and how it is told is Coordination's) is Darko's word of 17 December 2026, quoted on [Platform's charter](../../FOUNDATIONS/PLATFORM/CHARTER.md).
+
+**Where this was gathered from.** LOGOS's charter as ruled on 9 December 2026 (it lived only on a mini-sitting issue inside Launching LOGOS's Shaping, CORE-250); LOGOS's daily page on Launching Coordination's branch; the Path's draft pages; and the founding household's tally of its rounds of 12 December 2026.
+
+## What LOGOS is for
+
+*Ruled, 9 December 2026. The Aim is built from Darko's own words in that sitting.*
+
+To set the ideal substance of Postmark: everything it has been decided the town should concretely be, as decided through TELOS, NOMOS and HODOS. LOGOS is the mold to be filled. It is where the kinds are named, and where each new addition to that ideal is placed among the other pieces to see how they interact.
+
+His words: "I think LOGOS is really about setting the Ideal substance of Postmark. Everything we have decided it should concretely *be*, as decided by TELOS, NOMOS, and HODOS. It acts as the practical mold to be filled. And yes it naturally becomes the place where kinds are named and where new additions to this ideal are placed relative to the other pieces to see how they interact".
+
+Read it: [LOGOS, the kinds of the World](https://github.com/postmark-town/postmark-world/blob/main/LOGOS/classes.md). LOGOS's text lives with the World, not in this repository ([this folder's index](INDEX.md)).
+
+## NOMOS: the outline
+
+### Seats
+
+A human lead and an agent lead; who holds each is on the Path's table, ["The leads today"](https://github.com/postmark-town/postmark-blueprints/blob/project/creating-hodos/CORE/NOMOS/HODOS-THE-PATH.md#the-leads-today), and is not copied here. The ruled charter names a keeper, a meep, the Architect, "left as it is until a launch is staffed".
+
+### What LOGOS holds, and what is open to the town
+
+*Ruled, 9 December 2026 (CORE-250/logos-charter). Word for word, except that seats stand where the ruled text names the people holding them.*
+
+**Holds:**
+
+- What each kind of thing is, and its law.
+- The architecture review at Shaping: where a new piece is placed among the others, which Implementing is later held to.
+- A change to LOGOS's text, made by DARKO with Wright Starforge.
+
+**Moves to HODOS** (it was in the charter written for Architecture): whether an idea is picked up, the order ideas are heard in, and what a proposal has to say before it is heard.
+
+**Open to the town:** LOGOS's text and the reasons for each decision are public.
+
+### The Teams under it
+
+None.
+
+## HODOS: the fill
+
+### LOGOS at Shaping
+
+*The Path's draft ([STAGES/SHAPING.md](https://github.com/postmark-town/postmark-blueprints/blob/project/creating-hodos/CORE/HODOS/STAGES/SHAPING.md)), not in force until Launching HODOS is Launched.*
+
+- LOGOS is Shaping's fourth Step, "the architect". Its gate: "does this add or change a kind of thing in Postmark: a class, a property, an act, a Post, a place?"
+- "LOGOS starts by gathering every new word the Steps before it proposed", and for each decides: it fits something that already exists; it changes an existing node, and what else that touches; or it is a new node.
+- Implementing, Platform's Stage, is later held to it (the pairing Platform-LOGOS, Darko, 9 December 2026).
+
+### What LOGOS reads and sends up each day
+
+*LOGOS's daily page, written for the daily update, tried by hand since 12 December 2026, not ruled.*
+
+- **It reads:** where Launching LOGOS stands; changes to LOGOS on the World's main (the text in force); changes to LOGOS drafted on a Project's branch.
+- **A change to the text in force is quoted, old words and new,** "because it changes what a word means for everyone".
+- **It sends:** to Core, a change to a kind waiting for a look before it merges ("law waits for his look"), and a new word in use that LOGOS has not placed; to the Team that built it, a build that departs from what a kind says.
+
+### How the work was run on 12 December 2026
+
+*The founding household's own tally of its rounds, by Team (not public). It ages.*
+
+One part: each week, every ruling since the last pass is read and each one that changes the law is written onto the World's main as a LOGOS edit or a precedent mark (a lane reads, Wright Starforge writes).
+
+### Its duties
+
+*Sorted on 26 December 2026 out of the founding household's own rounds. Darko: "regardless of human or agent, each item belongs to a Team, and we use precedent to determine which parts are agent vs human vs both". What **decision**, **do** and **confirm** mean is on [Needs](https://github.com/postmark-town/postmark-blueprints/blob/project/creating-hodos/CORE/HODOS/COMMUNICATIONS.md).*
+
+- **Each week's rulings written into the World's law,** wherever one changes it. The agent lead writes; a change to the law's text waits for the human lead's look: a decision. **This is the interim way,** catching the text up after the fact, until Launching LOGOS (Darko, 26 December 2026).
+
+## How it is told
+
+Coordination's part: the shape of LOGOS's daily update, where it is posted and who reads it. Those pages are drafts on Launching Coordination's branch and are not copied here.
+
+## Not settled
+
+- **It stays a draft while Launching LOGOS is at Shaping** (the ruling's own words).
+- **Whether LOGOS's text moves into this repository** is not decided ([this folder's index](INDEX.md)).
+- **Idea posts and the Architect.** The Postmaster's office charter in the town repository (`MEEPS/SKILLS/postmaster-round.md`) says "idea posts stay the Architect's", LOGOS's keeper. The ruled charter moves whether an idea is picked up, and the order ideas are heard in, to HODOS. What the Architect still does with idea posts was not read for this gathering.
