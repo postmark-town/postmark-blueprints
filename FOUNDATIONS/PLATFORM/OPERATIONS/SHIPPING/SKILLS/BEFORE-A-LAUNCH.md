@@ -27,7 +27,7 @@ Each piece is left where the launch's own issue says, by its hour: the notes and
 
 ## 3. The walk sheets for the next testing week
 
-- The train whose testing week opens on Sunday needs **a walk sheet for each new feature:** what is new, three things to try, one way to break it, and where to say what you found.
+- The train whose testing week opens on Sunday needs **a walk sheet for each new feature:** what is new, three things to try, one way to break it, and where to say what you found. **For a Project, the sheet is gathered from its official Testing checklist and not written afresh.** Until Projects reach Testing with one, and for a feature that came through no Project, it is written here.
 - When they exist, whoever asks the testers is told ([Recruitment: asking a train's testers](../../../../COORDINATION/RECRUITMENT/SKILLS/ASKING-A-TRAINS-TESTERS.md)). No tester is asked before the sheets exist.
 
 ## 4. The site's ship pull request
