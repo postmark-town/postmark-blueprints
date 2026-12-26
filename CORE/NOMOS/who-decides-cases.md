@@ -12,6 +12,10 @@ And on how to gather it:
 
 > "we just need to gather incrementally this information as it comes up, and the fact that it came up is signal that it's consequential enough to be worth the attention bandwidth to bucket. And as these buckets form, we can kind of, you know, use that to derive the full charter of each team without having to just speculatively do it in one shot."
 
+## What a case is for now
+
+**What a Team decides is written in its `CHARTER.md`, in the Team's own folder** (Darko, 17 December 2026: "We should just incrementally populate the charter as we tackle these calls"). Each decision that comes up is tested against that charter, and the charter is filled in from it. The cases files are the log of the decisions that tested a charter; where the two differ, the charter is right.
+
 ## How a case is written
 
 One case each time a decision is sent to someone, or sent on by them. It goes in the file of the Team that should have decided it: `who-decides-cases.md` in that Team's own folder, under its Pillar's folder (Darko, 17 December 2026: "we should just leverage the existing CORE EXPERIENCES FOUNDATIONS folders"). A Team's folder is made when its first case comes up, not before. Each says:
