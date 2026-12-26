@@ -46,7 +46,7 @@ A human lead and an agent lead; who holds each is on the Path's table, ["The lea
 
 *Ruled, 25 December 2026.*
 
-**A real lock, if the act can't be undone, or if it touches money, keys, someone's private details or someone's place in the town.** A lock is something that stops the act: a permission, a key only some hold, a second person's yes. **A written rule for everything else.**
+**A real lock, if the act can't be undone, or if it touches money, keys, someone's private details or someone's place in the town.** A lock is something that stops the act: a permission, a key only some hold, a second person's yes. **A written rule for everything else.** How the town's limits are weighed against this rule over time is [Risk](RISK/CHARTER.md)'s work, from that Team's own launch.
 
 ### When DARKO is away
 
