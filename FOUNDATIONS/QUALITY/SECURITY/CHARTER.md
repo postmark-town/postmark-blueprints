@@ -37,6 +37,12 @@ On the Path's table, ["The leads today"](https://github.com/postmark-town/postma
 - A question for the weekly review is about the Team's own shape and work; "A question that would reveal a weakness is never asked here."
 - At Testing *(the Path's draft):* Security is one of the Teams the Stage is split by; a small change may skip it.
 
+### Its duties
+
+*Sorted on 26 December 2026 out of the founding household's own rounds. Darko: "regardless of human or agent, each item belongs to a Team, and we use precedent to determine which parts are agent vs human vs both". What **decision**, **do** and **confirm** mean is on [Needs](https://github.com/postmark-town/postmark-blueprints/blob/project/creating-hodos/CORE/HODOS/COMMUNICATIONS.md).*
+
+- **A private report is read, tested and its fix followed.** The agent's part. Anything the public would see is the human's to say first: a decision. **Today that yes is DARKO's,** who holds how a private report is handled for now (above).
+
 ## How it is told
 
 Privately, to DARKO. The shared update says only that the queue was read.

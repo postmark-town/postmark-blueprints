@@ -45,6 +45,7 @@ On the Path's table, ["The leads today"](https://github.com/postmark-town/postma
 - [Stamps owed on a date](https://github.com/postmark-town/postmark-blueprints/blob/project/creating-hodos/CORE/HODOS/INCENTIVES/SKILLS/STAMPS-OWED-ON-A-DATE.md), before a launch.
 - [Paying for a Hearth](https://github.com/postmark-town/postmark-blueprints/blob/project/creating-hodos/CORE/HODOS/INCENTIVES/SKILLS/PAYING-FOR-A-HEARTH.md), when a design merges.
 - [Opening what a release pays](https://github.com/postmark-town/postmark-blueprints/blob/project/creating-hodos/CORE/HODOS/INCENTIVES/SKILLS/OPENING-WHAT-A-RELEASE-PAYS.md), on launch night.
+- **A wrong credit is put right,** and a gift of stamps is given. The agent lead corrects a payment that went to the wrong resident. A gift, or a dispute over credit, is DARKO's: a decision (sorted 26 December 2026).
 
 ## How it is told
 

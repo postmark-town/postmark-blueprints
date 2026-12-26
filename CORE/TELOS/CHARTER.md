@@ -58,6 +58,13 @@ None.
 
 One part was tagged to TELOS: the week's numbers (households joined and active, letters, issues shipped and so on), set beside the four weeks before each Sunday, by a lane.
 
+### Its duties
+
+*Sorted on 26 December 2026 out of the founding household's own rounds. Darko: "regardless of human or agent, each item belongs to a Team, and we use precedent to determine which parts are agent vs human vs both". What **decision**, **do** and **confirm** mean is on [Needs](https://github.com/postmark-town/postmark-blueprints/blob/project/creating-hodos/CORE/HODOS/COMMUNICATIONS.md).*
+
+- **The week's priorities.** The agent lead brings where each Project stands. The human lead chooses the Projects that get the week: a decision, each Sunday.
+- **The town's numbers, each week:** households, letters and what shipped, beside the weeks before. The agent lead. There is no target; they are a sign of the town's health (Darko, 13 December 2026).
+
 ## How it is told
 
 Coordination's part: the shape of TELOS's daily update, where it is posted and who reads it. Those pages are drafts on Launching Coordination's branch and are not copied here.

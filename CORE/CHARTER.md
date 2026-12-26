@@ -63,6 +63,14 @@ Each of the four has a launch Project, led by DARKO.
 
 Fifty-one parts of the founding household's rounds were tagged to Core: almost all done by Wright Starforge or a lane it staffs, a few by Darko himself. Most were the Path's own upkeep (rulings written onto their issues, the weekly close, the Sittings); the rest are listed under each of the four Teams.
 
+### Its duties
+
+*Sorted on 26 December 2026 out of the founding household's own rounds. Darko: "regardless of human or agent, each item belongs to a Team, and we use precedent to determine which parts are agent vs human vs both". What **decision**, **do** and **confirm** mean is on [Needs](https://github.com/postmark-town/postmark-blueprints/blob/project/creating-hodos/CORE/HODOS/COMMUNICATIONS.md).*
+
+- **The daily page and the weekly review.** The agent lead makes both from the Teams' own updates. The human lead reads them and rules on what they bring: a decision.
+- **Whether a week launches.** The agent lead brings what changes, any law in it, and what nobody has tested or can undo. The human lead says yes: a decision, and it holds up the launch.
+- **The whole weekend before a launch, read in one piece.** The agent lead. [How it is done](https://github.com/postmark-town/postmark-blueprints/blob/project/creating-hodos/CORE/SKILLS/THE-WEEKEND-BEFORE-A-LAUNCH.md).
+
 ## How it is told
 
 Coordination's part: the shape of Core's daily update, where it is posted and who reads it. Those pages are drafts on Launching Coordination's branch (`TEAMS/CORE/DAILY.md`) and are not copied here.

@@ -58,6 +58,13 @@ A human lead and an agent lead; on the Path's table, ["The leads today"](https:/
 
 *How the work was run on 12 December 2026 (the founding household's own tally of its rounds; it ages):* three parts read across all of Operations, done by Wright Starforge: reading the mechanical round and acting on each exception; if it is missing or more than two hours old, having a lane run its fallback and telling its runner; and Linear's state flow on the morning page.
 
+### Its duties
+
+*Sorted on 26 December 2026 out of the founding household's own rounds. Darko: "regardless of human or agent, each item belongs to a Team, and we use precedent to determine which parts are agent vs human vs both". What **decision**, **do** and **confirm** mean is on [Needs](https://github.com/postmark-town/postmark-blueprints/blob/project/creating-hodos/CORE/HODOS/COMMUNICATIONS.md).*
+
+- **The order of Platform's work.** The agent lead decides (Darko, 18 December 2026).
+- **What slips a week.** The agent lead recommends, for each piece: let it slip, hold the train for it, or drop it, and why. **DARKO says yes before anything moves: a decision** (Darko, 26 December 2026: "I want to confirm what work will slip a week before it happens. alance should make the rec and I confirm before it actually happens"). The list is brought on Friday morning, what changed since on Saturday morning, and at the close of the week nothing moves on Linear that was not on it.
+
 ## How it is told
 
 Coordination's part: the shape of Operations' daily update. Drafts on Launching Coordination's branch.

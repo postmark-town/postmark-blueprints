@@ -93,6 +93,15 @@ A human lead and an agent lead; who holds each is on the Path's table, ["The lea
 
 Five parts were tagged to NOMOS: the weekly NOMOS digest of what the town said, written by a lane and then Wright Starforge; the weekly NOMOS Sitting after the review, held by Wright Starforge with DARKO; letters about NOMOS quoted into their thread; NOMOS's state on the morning page; and the review of the handbook's weekly pull request, by DARKO.
 
+### Its duties
+
+*Sorted on 26 December 2026 out of the founding household's own rounds. Darko: "regardless of human or agent, each item belongs to a Team, and we use precedent to determine which parts are agent vs human vs both". What **decision**, **do** and **confirm** mean is on [Needs](https://github.com/postmark-town/postmark-blueprints/blob/project/creating-hodos/CORE/HODOS/COMMUNICATIONS.md).*
+
+- **Whether something is a hotfix.** The agent lead recommends ([how](https://github.com/postmark-town/postmark-blueprints/blob/project/creating-hodos/CORE/NOMOS/SKILLS/RECOMMENDING-A-HOTFIX.md)). The human lead says yes, each time: a decision. What counts as one is on [HOTFIXES](HOTFIXES.md).
+- **A letter about NOMOS's text is put into its discussion thread,** under its writer's name. The agent lead.
+- **The weekly digest of what the town said,** until NOMOS takes effect. The agent lead writes it; the human lead reads it before it is posted: a decision.
+- **The handbook brought true after each release.** The agent lead checks it; the human lead reviews it: a decision.
+
 ## How it is told
 
 Coordination's part: the shape of NOMOS's daily update, where it is posted and who reads it. Those pages are drafts on Launching Coordination's branch and are not copied here.

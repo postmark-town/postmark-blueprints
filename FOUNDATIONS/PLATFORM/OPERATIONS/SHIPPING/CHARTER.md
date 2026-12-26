@@ -27,6 +27,14 @@ Shipping is a Team inside [Operations](../CHARTER.md), under [Platform](../../CH
 
 *How the work was run on 12 December 2026 (the founding household's own tally of its rounds; it ages):* thirty-seven parts tagged to Shipping, most done by Wright Starforge, some by Platform's agent lead and its mechanical round. Twenty-four of them were steps of the old train format, whose last launch was that night; the tally says they are rewritten when the first train in the new format runs.
 
+### Its duties
+
+*Sorted on 26 December 2026 out of the founding household's own rounds. Darko: "regardless of human or agent, each item belongs to a Team, and we use precedent to determine which parts are agent vs human vs both". What **decision**, **do** and **confirm** mean is on [Needs](https://github.com/postmark-town/postmark-blueprints/blob/project/creating-hodos/CORE/HODOS/COMMUNICATIONS.md).*
+
+- **A weekly release is read and approved before it goes live.** Platform's agent lead makes the pull requests. Wright Starforge reads and approves the Office's. The website's is Platform's human lead's: a decision. Whether the week launches is [Core's](../../../../CORE/CHARTER.md).
+- **What is ready before a launch.** The agent lead. [How](https://github.com/postmark-town/postmark-blueprints/blob/project/creating-hodos/FOUNDATIONS/PLATFORM/OPERATIONS/SHIPPING/SKILLS/BEFORE-A-LAUNCH.md).
+- **What was promised for a release and will miss it is said before the train closes,** never after. The agent lead; it goes on [Operations'](../CHARTER.md) list of what slips.
+
 ## How it is told
 
 Coordination's part: the shape of Shipping's daily and weekly updates. Drafts on Launching Coordination's branch.
