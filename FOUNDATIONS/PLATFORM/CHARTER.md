@@ -58,9 +58,9 @@ Darko, 18 December 2026, asked why Platform's agent lead needed Wright Starforge
 
 ### What needs Platform's human lead
 
-*Ruled, 26 December 2026* (Darko: "platform's human lead approving the website makes sense"). What the two kinds mean is on [NOMOS's charter](../../CORE/NOMOS/CHARTER.md).
+*Ruled, 26 December 2026* (Darko: "platform's human lead approving the website makes sense"). How such a duty is written is on [NOMOS's charter](../../CORE/NOMOS/CHARTER.md).
 
-- **Decides: the website's part of each weekly launch.** The human lead looks at what a visitor will see change and approves the pull request; GitHub refuses the merge without it. Whether the week launches at all is DARKO's.
+- **A decision: the website's part of each weekly launch.** It holds up that part. The human lead looks at what a visitor will see change and approves the pull request; GitHub refuses the merge without it. Whether the week launches at all is DARKO's.
 
 ### What the daily pages add
 

@@ -28,12 +28,7 @@ A human lead and an agent lead; who holds each is on the Path's table, ["The lea
 - **What a Team is responsible for:** its charter. It lists the Team's duties, and points to the roster where a duty needs a permission. A decision too small for the roster, inside one Team's own work, stays in the charter.
 - **How a duty is done:** a page in the Team's `SKILLS` folder.
 
-**A duty that needs a Team's human lead is written in that Team's charter, and says which kind it is** (*ruled, 26 December 2026.* Darko: "anything that requires the human lead should proabbly be still written as a duty for that team lead's charter, and the agent just knows which parts are confirmations vs blocking decisions"). In Wright Starforge's words, shown to him the same day:
-
-- **Decides:** the work stops until the human lead answers.
-- **Confirms:** the agent lead goes ahead on its own recommendation and says so, and the human lead can change it.
-
-An agent that puts one of these to its human lead says the seat it is asked of and which kind it is.
+**A duty that needs a Team's human lead is written in that Team's charter, with its kind** (*ruled, 26 December 2026.* Darko: "anything that requires the human lead should proabbly be still written as a duty for that team lead's charter, and the agent just knows which parts are confirmations vs blocking decisions"; "they be decides, confirms, or dos as well, it's basically the same fine-filter stuff we set up for the dash as projects progress"). The kinds are the ones a need already has, a **decision**, a **do** or a **confirm**, and what each means is on one page only: [Needs](https://github.com/postmark-town/postmark-blueprints/blob/project/creating-hodos/CORE/HODOS/COMMUNICATIONS.md). An agent that puts one to its human lead names the seat it is asked of.
 
 ### What NOMOS holds, and what is open to the town
 
