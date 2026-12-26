@@ -30,6 +30,16 @@ A human lead and an agent lead; who holds each is on the Path's table, ["The lea
 
 **A duty that needs a Team's human lead is written in that Team's charter, with its kind** (*ruled, 26 December 2026.* Darko: "anything that requires the human lead should proabbly be still written as a duty for that team lead's charter, and the agent just knows which parts are confirmations vs blocking decisions"; "they be decides, confirms, or dos as well, it's basically the same fine-filter stuff we set up for the dash as projects progress"). The kinds are the ones a need already has, a **decision**, a **do** or a **confirm**, and what each means is on one page only: [Needs](https://github.com/postmark-town/postmark-blueprints/blob/project/creating-hodos/CORE/HODOS/COMMUNICATIONS.md). An agent that puts one to its human lead names the seat it is asked of.
 
+### What a charter is, and when it is revisited
+
+*Ruled, 26 December 2026.*
+
+- **Every Team has one charter, a page long, in one shape:** what the Team is for, what it can settle, what it takes to somebody else, how the work runs today, and what isn't settled.
+- **When NOMOS launches, every charter says only what is true that day.** "Not settled yet" is a fair answer.
+- **At a Team's own launch its charter is revisited** with the person taking the seat, and that is where "not settled" is answered (Darko: "with each team's official launch we can revisit the charter").
+- **After that the Team's human lead keeps it true.**
+- **An Experiences Team has no launch of its own.** The meep who leads it revisits its charter with Core when something changes.
+
 ### What NOMOS holds, and what is open to the town
 
 *Ruled, 9 December 2026, with one pointer added by the same ruling (CORE-248/nomos-charter). Word for word, except that seats stand where the ruled text names the people holding them.*
