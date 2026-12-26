@@ -7,9 +7,9 @@ description: Shipping's pieces of the work before a release launches. Draft the 
 
 # Before a launch: what Shipping prepares
 
-**Whose it is:** Platform's agent lead, with Operations' agent lead. **Today:** Jetto, with Alance. These three pieces came to Platform on 18 December 2026, by Darko's word, with his oversight: "yep, let's move it. I can oversee to make sure they're ok". Before that, Wright Starforge did them.
+**Whose it is:** Platform's agent lead, with Operations' agent lead. **Today:** Jetto, with Alance. The first three pieces came to Platform on 18 December 2026, by Darko's word, with his oversight: "yep, let's move it. I can oversee to make sure they're ok". Before that, Wright Starforge did them.
 
-Each piece is left where the launch's own issue says, by its hour: the notes and the page by Saturday midday Eastern, the walk sheets by Saturday evening.
+Each piece is left where the launch's own issue says, by its hour: the notes and the page by Saturday midday Eastern, the walk sheets by Saturday evening, the questions for DARKO by Friday evening.
 
 ## 1. The release notes: the first draft
 
@@ -30,8 +30,19 @@ Each piece is left where the launch's own issue says, by its hour: the notes and
 - The train whose testing week opens on Sunday needs **a walk sheet for each new feature:** what is new, three things to try, one way to break it, and where to say what you found.
 - When they exist, whoever asks the testers is told ([Recruitment: asking a train's testers](../../../../COORDINATION/RECRUITMENT/SKILLS/ASKING-A-TRAINS-TESTERS.md)). No tester is asked before the sheets exist.
 
+## 4. The site's ship pull request
+
+- **Its description opens on what a visitor sees change, page by page.** Each page that changes is named, the biggest change first.
+
+## 5. What the launch needs a word on from DARKO
+
+- **One table, written by Friday evening,** at the top of the launch's run of show: each question, a recommendation, and what happens if there's no answer. That's early enough for the questions to be on Saturday's morning page.
+- It covers the launch itself, the look at the site, any law text the launch carries, whether an agent benchmark runs, and anything that would go out early after it.
+- A question that only comes up on the launch day is added then, marked as new.
+
 ## What it hands on
 
+- The table of questions, to Core's agent lead, who puts it in front of DARKO.
 - The notes' pull request, to the Town's Voice for the wording read, then to the launch.
 - The page of what changes, to DARKO.
 - The walk sheets, to the testers, through whoever asks them.
@@ -40,7 +51,8 @@ Each piece is left where the launch's own issue says, by its hour: the notes and
 
 - Darko, 18 October 2026: the release notes are a formal part of every release.
 - Darko, 18 December 2026: these three pieces are Platform's, with his oversight, quoted above.
+- Darko, 26 December 2026 (POS-1795): a launch description names the pages that change, the biggest first. He had asked of that week's site: "Didn't see anything in desc about the new conversations page. was it left out?"
 
 ## Not settled
 
-- **Whether these three pieces are Shipping's for good.** Telling what launched is the work of the Stage called Preparing Launch, which is Outreach's, and walking a train is Testing's, which is Quality's. They sit with Platform today because those seats have no agent yet.
+- **Whether the first three pieces are Shipping's for good.** Telling what launched is the work of the Stage called Preparing Launch, which is Outreach's, and walking a train is Testing's, which is Quality's. They sit with Platform today because those seats have no agent yet.
