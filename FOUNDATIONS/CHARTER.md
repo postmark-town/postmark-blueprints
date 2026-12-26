@@ -28,6 +28,32 @@ How the parts are split (NOMOS is the outline, HODOS the fill, and how it is tol
 
 *Ruled, 9 December 2026 (on Launching Platform's Shaping issue, CORE-251/platform-charter: "yes, and we only need to have this system for the foundations teams").* On a Foundations Team's charter, and only there, the three colours are three things the Team does with a decision: 🟡 **decide it**; 🔵 **decide it, then say it**, naming who is told; ⚫ **hand it on**, naming whose it is, and if nobody's can be named it goes back to Shaping, since something was left unspecified there. Platform's is the only one ruled so far.
 
+### When a duty waits for the human lead, and when it goes further
+
+*Ruled, 26 December 2026* (Darko: "it makes more sense to just have general guidelines of what duties need human confirmation or are blocked on them, and what needs escalation, rather than trying to fill in every gap"; of the text below, "yes this reads right, write it in"). It holds for every Team under Foundations. How an ask is made is on [Needs](https://github.com/postmark-town/postmark-blueprints/blob/project/creating-hodos/CORE/HODOS/COMMUNICATIONS.md).
+
+**Do it.** A duty is the agent lead's to carry out, unless something below says otherwise. The daily update says it was done.
+
+**Do it, then tell the human lead,** when it can be undone and somebody relies on it. For example, a change to how the Team works, or a repair people will notice.
+
+**Wait for the human lead's yes,** when it:
+
+- can't be undone;
+- touches money, keys, somebody's private details or their place in the town;
+- speaks to the town in Postmark's name;
+- asks a person or another household to take something on;
+- breaks a promise, or lets promised work slip.
+
+**Take it further:**
+
+- **At once, to anyone who can act:** the town is down, a settlement is blocked, a meep is down, or somebody isn't safe.
+- **To the Team whose question it is:** what a thing is for goes to TELOS, a missing rule or permission to NOMOS, money or who leads to HODOS, and what kind of thing it is to LOGOS.
+- **To Core:** the same thing is stuck two days running, two Teams disagree, or the human lead's seat is open and the work can't wait.
+
+**Not sure which?** Ask the human lead.
+
+**Where a ruling already names somebody, that ruling wins.** Work that slips a week is one, and a release going live is another; both are DARKO's. A Team's own duties are listed in its charter where something was ruled about them, and each Team fills in the rest at its own launch.
+
 ### The Teams under it
 
 - **Platform:** to build the nuts and bolts that make Postmark runnable, and to keep them dependable (ruled). [Its charter](PLATFORM/CHARTER.md).
