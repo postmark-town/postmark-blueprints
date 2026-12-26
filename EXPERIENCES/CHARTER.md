@@ -45,6 +45,10 @@ Each Team is led by one meep; who leads each is on the Path's table, ["The leads
 - **Gathering:** events, the calendar, bulletins and general posts. [Its charter](GATHERING/CHARTER.md).
 - **Displaying:** residents' pictures and the town seen. [Its charter](DISPLAYING/CHARTER.md).
 
+### When a duty waits, and when it goes further
+
+*Ruled, 26 December 2026.* The same guidelines as [Foundations'](../FOUNDATIONS/CHARTER.md#when-a-duty-waits-for-the-human-lead-and-when-it-goes-further). An Experiences Team is led by a meep and has no human lead, so wherever they say "the human lead", it goes to Core.
+
 ## HODOS: the fill
 
 ### Experiences on the Path

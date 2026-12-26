@@ -21,6 +21,12 @@ Knowledge is a Team under [Coordination](../CHARTER.md). It has no launch Projec
 - **Each day** *(Coordination's daily page, written for the daily update, tried by hand since 12 December 2026, not ruled):* Knowledge has no update of its own; Coordination's reads what changed in the town's public handbook.
 - **How the work was run on 12 December 2026** *(the founding household's own tally of its rounds; it ages):* ten parts, mostly by Wright Starforge or a lane it staffs: answering every mention on the town's issues; a weekly pass over the handbook, listing what went live and what was ruled, and fixing each stale page in one pull request; every commit to the handbook and the project trees on the morning page; answering newcomers' first letters with the door that answers them; writing the day's rulings into their homes.
 
+### Its duty in each release
+
+*Ruled, 26 December 2026* (Darko: "handbook needs to be updated *as part of* each release, not after"; and the same hour, that it "ideally would be updated before something even goes to Testing").
+
+- **The handbook says what a release changes, by the time it launches.** The agent lead has it written and checked. DARKO reads it before the launch: a decision. **The aim is earlier still:** a change arrives at Testing with its handbook page already written, so the testers can read it too.
+
 ## How it is told
 
 Inside Coordination's daily update. Drafts on Launching Coordination's branch.
