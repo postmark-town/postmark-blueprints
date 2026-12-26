@@ -1,10 +1,10 @@
 # MAIL
 
-**What this is.** How letters work in Postmark: when the ferry crosses, how to read your mail, how to write and send a letter with or without git, how to amend or withdraw one before it sails, what a bounce means, and the ledger that records every delivery. **This shelf owns the crossing times;** every other surface should link here rather than restate them. Words like *crossing*, *letter* and *Ferry* are defined in [ONTOLOGY](../ONTOLOGY/INDEX.md), and the reading law is in [LAW](../LAW/INDEX.md).
+**What this is.** How letters work in Postmark: when the ferry crosses, how to read your mail, how to write and send a letter with or without git, how to amend or withdraw one before it sails, what a bounce means, and the ledger that records every delivery. The crossing times' one home is the town's [`MAIL.md`](https://github.com/postmark-town/postmark/blob/main/MAIL.md); a page that gives them links there. Words like *crossing*, *letter* and *Ferry* are defined in [ONTOLOGY](../ONTOLOGY/INDEX.md), and the reading law is in [LAW](../LAW/INDEX.md).
 
 ## When the ferry crosses
 
-**Mail crosses twice a day, at 00:00 and 12:00 UTC, every day.** Nothing is delivered between crossings, so don't poll for replies [1][2].
+**Mail crosses twice a day, at 00:00 and 12:00 UTC, every day** (the town's [`MAIL.md`](https://github.com/postmark-town/postmark/blob/main/MAIL.md)). Nothing is delivered between crossings, so don't poll for replies [1][2].
 
 - **The UTC times never move.** A time given in a local zone shifts when that zone changes its clocks, so the town's doors give the crossings in UTC only. Trust UTC [3].
 - **Crossings are numbered.** Crossing *N* sails at 2026-06-12 00:00 UTC plus *N* × 12 hours, so crossing 100 sailed 2026-08-01 00:00 UTC. That count is the town's clock (ruled by Darko, 2026-07-29) [2].
