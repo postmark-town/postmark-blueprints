@@ -31,6 +31,12 @@ Security keeps the route for a fault found in private, because saying it in publ
 - **What the shared update says** is only that the private places were read, or could not be. It never says whether a report exists.
 - **Once the Path launches,** Security takes part in Testing. A small change may skip it.
 
+### Its duties
+
+*Written on 26 December 2026 from how the work is done today; Security's leads change it as they see fit. Each duty has a page that says how ([the rule](https://github.com/postmark-town/postmark-blueprints/blob/project/creating-hodos/CORE/HODOS/TEAM-SKILLS.md)).*
+
+- **A private report is read, and followed until it is fixed.** The human lead, for each report they are given; Wright Starforge reads them first today. [How](https://github.com/postmark-town/postmark-blueprints/blob/project/creating-hodos/FOUNDATIONS/QUALITY/SECURITY/SKILLS/A-PRIVATE-REPORT.md).
+
 ## How it is told
 
 Privately, to DARKO.
