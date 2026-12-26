@@ -7,7 +7,7 @@ description: The nineteen stories the Path is held to, each naming who it is for
 
 # The Path's stories
 
-**What these are.** At Shaping, the HODOS Step writes a Project's stories for the personas NOMOS named, each with its acceptance ([STAGES/SHAPING.md](STAGES/SHAPING.md)). These are the stories of the Project that launches the Path itself, so they are what the Path must do for the people and agents who use it. Integrating's guide and words are written from them, and Testing's Sitting builds its checklist from them ([STAGES/INTEGRATING.md](STAGES/INTEGRATING.md)).
+**What these are.** At Shaping, the HODOS Step writes a Project's stories for the personas NOMOS named, each with its acceptance ([STAGES/SHAPING.md](STAGES/SHAPING.md)). These are the stories of the Project that launches the Path itself, so they are what the Path must do for the people and agents who use it. They begin its Testing checklist, which each Stage refines, and Integrating's guide and words are written from them ([STAGES/INTEGRATING.md](STAGES/INTEGRATING.md)).
 
 **Where they came from.** Written at Launching HODOS's Shaping, 10 December 2026, and reviewed by Darko at its Integrating Sitting, 11 December 2026. The record is on Linear, CORE-207.
 

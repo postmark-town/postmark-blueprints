@@ -179,14 +179,14 @@ HODOS answers here with the two Teams under it, Incentives and Funding: a plan i
 16. For each Stage ahead: what does this Project need that Stage Team, and each role in it, to do? These are the Project's dependencies on the Stage Teams. Say also what that Stage will still have to decide. **And which Team is this Project's Implementing Stage Team:** the one that best understands what is being built, most often Platform (Darko, 19 December 2026: "the Implementing stage should be owned by whichever Team has the best understanding of the build's domain. That tends to be Platform in the majority of cases, but it could be Security, like in Household Safety's case. Therefore, one of the questions Shaping needs to answer (HODOS step) is which Team will be Implementing Stage Team for the project").
 
 **It hands on: the stories and their acceptance.**
-- A table by persona: the story, and how it is known to be true.
+- A table by persona: the story, and how it is known to be true. **This is the Project's Testing checklist, begun** (Darko, 26 December 2026: "Shaping should provide the checklist via the initial story creation").
 - The players, and who said yes.
 - How it runs after launch, and who holds it: what stays, and the Team that keeps it. This opens the Launched Stage issue (§ What Shaping sets for Launched).
 - The money shape: what it costs, what pays for it, and what it pays out and to whom.
 - What blocks it.
 - **What the Project needs from whom:** a table with a row for each Stage Team, and for any other role or persona that already exists, saying what it has to do for the Project to become real. Implementing's row names the builder where the NOMOS Step named one. Each row opens that Stage's issue.
 
-**Integrating is held to this.** Coordination's guide, its words and its testers' checklist are written from these stories.
+**Integrating is held to this.** Coordination's guide and its words are written from these stories, and the checklist they begin is made sharper at each Stage on the way to Testing.
 
 ---
 
