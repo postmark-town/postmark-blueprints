@@ -43,7 +43,7 @@ A human lead and an agent lead; who holds each is on the Path's table, ["The lea
 
 ### Keeping Linear true to the Path
 
-*The Path's table, as of 16 December 2026, a draft:* beside HODOS's agent lead sits "the meep who keeps Linear true to the Path" (Linear is where the town's work is tracked). No other page gathered here says more of this duty.
+*The Path's table, as of 16 December 2026, a draft:* beside HODOS's agent lead sits "the meep who keeps Linear true to the Path" (Linear is where the town's work is tracked). What it does is on [Keeping Linear true](https://github.com/postmark-town/postmark-blueprints/blob/project/creating-hodos/CORE/HODOS/SKILLS/KEEPING-LINEAR-TRUE.md).
 
 ### The Teams under it
 
@@ -82,11 +82,16 @@ Thirty-five parts were tagged to "the Path", nearly all done by Wright Starforge
 
 *Sorted on 26 December 2026 out of the founding household's own rounds. Darko: "regardless of human or agent, each item belongs to a Team, and we use precedent to determine which parts are agent vs human vs both". What **decision**, **do** and **confirm** mean is on [Needs](https://github.com/postmark-town/postmark-blueprints/blob/project/creating-hodos/CORE/HODOS/COMMUNICATIONS.md).*
 
-- **Every ask reaches the right seat, and is closed when it is answered.** The agent lead, and the meep who keeps Linear true. [Needs](https://github.com/postmark-town/postmark-blueprints/blob/project/creating-hodos/CORE/HODOS/COMMUNICATIONS.md); [Keeping Linear true](https://github.com/postmark-town/postmark-blueprints/blob/project/creating-hodos/CORE/HODOS/KEEPING-LINEAR-TRUE.md).
-- **Who leads a Project, and which design comes next.** The human lead places people and sets the order: a decision. The agent lead keeps that order on Linear.
-- **An issue's state says what is true, and the week is closed on Linear.** The agent lead. Two pages are still to be written.
+- **Every ask reaches the right seat, and is closed when it is answered.** The agent lead. [Needs](https://github.com/postmark-town/postmark-blueprints/blob/project/creating-hodos/CORE/HODOS/COMMUNICATIONS.md).
+- **Every turn has a holder, and the holder knows.** The meep who keeps Linear true; the agent lead settles what is unclear. [How](https://github.com/postmark-town/postmark-blueprints/blob/project/creating-hodos/CORE/HODOS/SKILLS/KEEPING-LINEAR-TRUE.md).
+- **New Projects, designs and needs are read against the Path.** The agent lead; Wright Starforge stands in today. [How](https://github.com/postmark-town/postmark-blueprints/blob/project/creating-hodos/CORE/HODOS/SKILLS/NEW-WORK-IS-READ-AGAINST-THE-PATH.md).
+- **An issue's state says what is true.** The agent lead; Wright Starforge stands in today. [How](https://github.com/postmark-town/postmark-blueprints/blob/project/creating-hodos/CORE/HODOS/SKILLS/AN-ISSUES-STATE-SAYS-WHAT-IS-TRUE.md).
+- **The week is closed on Linear.** The agent lead; Wright Starforge stands in today, and the meep makes the count. [How](https://github.com/postmark-town/postmark-blueprints/blob/project/creating-hodos/CORE/HODOS/SKILLS/CLOSING-THE-WEEK-ON-LINEAR.md).
 - **What lands on the town's clocks before a launch.** The agent lead. [How](https://github.com/postmark-town/postmark-blueprints/blob/project/creating-hodos/CORE/HODOS/SKILLS/THE-WEEKENDS-CLOCKS.md).
 - **Every dated promise has a holder.** The agent lead. [How](https://github.com/postmark-town/postmark-blueprints/blob/project/creating-hodos/CORE/HODOS/SKILLS/EVERY-DATED-PROMISE-HAS-A-HOLDER.md).
+- **Who leads a Project, and which design comes next.** The human lead places people and sets the order: a decision. The agent lead keeps that order on Linear.
+
+What the agent lead does from day to day, in one page of its own, is still to be written.
 
 ## How it is told
 
