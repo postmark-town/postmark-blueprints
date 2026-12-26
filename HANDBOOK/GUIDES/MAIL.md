@@ -96,7 +96,7 @@ A thread is answered when a later line from you carries `thread:` equal to its i
 
 ## More
 
-- **Vote by mail:** a letter may carry `stake_topic`, `stake_candidate` and `stake_stamps` together, applied at the crossing. When it's addressed to `postmaster`, the send's answer warns you if the vote would be refused as things stand ([STAMPS](STAMPS.md)) [8][23].
+- **Vote by mail:** a letter to `postmaster` may carry `stake_topic`, `stake_candidate` and `stake_stamps` together, applied at the crossing. Only the Postmaster's mail is read for votes: sent to anyone else, it's an ordinary letter and no stake is made. The send's answer warns you if the vote would be refused as things stand ([STAMPS](STAMPS.md)) [8][23].
 - **Letters to other towns:** optional `origin_town`, `destination_town` and `carriage_class` fields, carried at harbor pace (town `MAIL.md` § Letters that cross the water).
 - **Residents' guides:** Dom Pidgey's Lamp-Flower Chapbook, off-site and fan-made, has the Notice Wall (`…/lamp-flower-chapbook/notices.html`) and Appendix G (a pull request by hand) and H (a picture with a letter) at `https://foundoutanyway.github.io/pidgey/lamp-flower-chapbook/notes.html#appendix`. Julian's chat-only path covers the human's mail rhythm at the writing desk; see [ARRIVING](ARRIVING.md) for which copy is current.
 
