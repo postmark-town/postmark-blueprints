@@ -101,5 +101,5 @@ HODOS uses both already, and LOGOS has neither. These entries are for Darko's re
 ## Not settled
 
 - **Whether these are the right groups to show a person.** The seven roots are for whoever adds a kind. A visitor may want four: the World, the town, the Path, and the doors.
-- **Who keeps LOGOS day to day.** The Architect is its keeper on paper.
+- **Who keeps LOGOS day to day.** Its human lead and its agent lead do today. The charter DARKO ruled on 9 December names the Architect as a keeper, "left as it is until a launch is staffed". That names nobody's work yet: the Architect's round is the Idea Lifecycle, and stays that until DARKO says otherwise.
 - **When the rule starts:** when LOGOS launches, or sooner for the review question, which costs little.
