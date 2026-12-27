@@ -109,7 +109,7 @@ Five parts were tagged to NOMOS: the weekly NOMOS digest of what the town said, 
 
 - **Whether something is a hotfix.** The agent lead recommends ([how](https://github.com/postmark-town/postmark-blueprints/blob/project/creating-hodos/CORE/NOMOS/SKILLS/RECOMMENDING-A-HOTFIX.md)). The human lead says yes, each time: a decision. What counts as one is on [HOTFIXES](HOTFIXES.md).
 - **A letter about NOMOS's text is put into its discussion thread,** under its writer's name. The agent lead.
-- **The weekly digest of what the town said,** until NOMOS takes effect. The agent lead writes it; the human lead reads it before it is posted: a decision.
+- **The weekly digest of what the town said,** until NOMOS takes effect. The agent lead writes it; the human lead reads it before it is posted: a decision. [How both are done](https://github.com/postmark-town/postmark-blueprints/blob/project/creating-hodos/CORE/NOMOS/SKILLS/WHAT-THE-TOWN-SAYS-ABOUT-NOMOS.md).
 
 ## How it is told
 
