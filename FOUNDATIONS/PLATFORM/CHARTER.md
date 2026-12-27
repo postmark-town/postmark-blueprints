@@ -48,7 +48,7 @@ A human lead and an agent lead; who holds each is on the Path's table, "The lead
 
 ### The queue
 
-*Ruled, 11 December 2026.* A Team's leads queue that Team's work. For Platform, its agent lead queues and orders, and DARKO may queue or reorder at any time. No look of Darko's is needed for a pick where nothing is left to decide (an issue out of a reviewed plan, a ruled call, or a repair). An open design question still goes to him first. At most three open issues for each agent lead.
+*Ruled, 11 December 2026.* A Team's leads queue that Team's work. For Platform, Operations' agent lead queues and orders (*ruled, 18 December 2026*; how, in [Operations' charter](OPERATIONS/CHARTER.md) § Its duties), and DARKO may queue or reorder at any time. No look of Darko's is needed for a pick where nothing is left to decide (an issue out of a reviewed plan, a ruled call, or a repair). An open design question still goes to him first. At most three open issues for each agent lead.
 
 ### The merges
 
