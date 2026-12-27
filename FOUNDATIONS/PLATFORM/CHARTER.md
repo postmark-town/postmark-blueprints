@@ -46,6 +46,10 @@ A human lead and an agent lead; who holds each is on the Path's table, "The lead
 - What a tester must walk: Quality. What the guide says: Coordination. How the town is told: Outreach.
 - If nobody's can be named, it goes back to Shaping: something was left unspecified there.
 
+### Whose an issue is
+
+*Ruled, 27 December 2026* (Darko: "Agreed with your rec for the lead meep role split"; POS-1954). **An issue belongs to the Team whose promise is broken, wherever the code sits.** The promises are the lines under "What it is for" on each charter: [Backend](BACKEND/CHARTER.md), [World Engine](WORLD-ENGINE/CHARTER.md), [Frontend](FRONTEND/CHARTER.md). Most of the World's acts and most agents' reads run in the Office, so sorting by where the code sits gave Backend work that was the other two's. The agent lead whose repository it is still reviews the change.
+
 ### The queue
 
 *Ruled, 11 December 2026.* A Team's leads queue that Team's work. For Platform, Operations' agent lead queues and orders (*ruled, 18 December 2026*; how, in [Operations' charter](OPERATIONS/CHARTER.md) § Its duties), and DARKO may queue or reorder at any time. No look of Darko's is needed for a pick where nothing is left to decide (an issue out of a reviewed plan, a ruled call, or a repair). An open design question still goes to him first. At most three open issues for each agent lead.
