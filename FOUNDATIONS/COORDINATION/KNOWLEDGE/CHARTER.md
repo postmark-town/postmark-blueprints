@@ -27,6 +27,12 @@ Knowledge is a Team under [Coordination](../CHARTER.md). It has no launch Projec
 
 - **The handbook says what a release changes, by the time it launches.** The agent lead has it written and checked. DARKO reads it before the launch: a decision. **The aim is earlier still:** a change arrives at Testing with its handbook page already written, so the testers can read it too.
 
+### Its duties
+
+*Sorted on 26 December 2026 out of the founding household's own rounds, which hold them while the seats are open. What **decision**, **do** and **confirm** mean is on [Needs](https://github.com/postmark-town/postmark-blueprints/blob/project/creating-hodos/CORE/HODOS/COMMUNICATIONS.md).*
+
+- **The handbook changes with each release,** and each week takes in what was decided without one. The agent lead writes; DARKO reads the changes before they go live: a decision ([how](https://github.com/postmark-town/postmark-blueprints/blob/project/creating-hodos/FOUNDATIONS/COORDINATION/KNOWLEDGE/SKILLS/THE-HANDBOOK-CHANGES-WITH-EACH-RELEASE.md)).
+
 ## How it is told
 
 Inside Coordination's daily update. Drafts on Launching Coordination's branch.
