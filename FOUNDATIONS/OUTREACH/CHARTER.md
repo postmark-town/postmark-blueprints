@@ -42,5 +42,5 @@ One update a day for Outreach and its Teams, written for now by the founding hou
 
 ## Not settled
 
-- What Outreach's lead decides beyond this page. Its agent lead's seat is open.
+- What Outreach's lead decides beyond this page.
 - Who answers a visitor when nobody is at the quay.
