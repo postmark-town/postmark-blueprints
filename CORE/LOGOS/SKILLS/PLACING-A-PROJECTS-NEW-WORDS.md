@@ -5,6 +5,8 @@ description: LOGOS's duty at Shaping. Every new word a Project uses is gathered,
 
 > **A draft for Darko's first read (Launching LOGOS), written overnight on 26 December 2026.** Nothing here is ruled except where a line quotes him with a date. How a Team's skill is written: [A Team's skills](https://github.com/postmark-town/postmark-blueprints/blob/project/creating-hodos/CORE/HODOS/TEAM-SKILLS.md).
 
+> **Out of date since 28 December 2026,** and rewritten at this Project's Implementing: LOGOS now holds only the kinds every world shares, so a new kind is placed in a world's foundry, and not in LOGOS.
+
 # Placing a Project's new words
 
 **A Project leaves Shaping with its words settled, so nobody discovers during the build that two things share a name.**
