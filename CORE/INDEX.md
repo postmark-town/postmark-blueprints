@@ -5,7 +5,7 @@
 - [`TELOS/`](TELOS/INDEX.md): **TELOS: The Vision.** What Postmark is for. It holds *Why Postmark*.
 - [`NOMOS/`](NOMOS/INDEX.md): **NOMOS: The Rules.** Postmark's constitution, a draft open for discussion until it takes effect.
 - **HODOS: The Path.** How Postmark's work is done. Its pages are being written on a Project's branch, and arrive here as `HODOS/` when that Project is launched.
-- [`LOGOS/`](LOGOS/INDEX.md): **LOGOS: The Kinds.** What the town's things are. Its text lives with the World; this folder points there.
+- [`LOGOS/`](LOGOS/INDEX.md): **LOGOS: The Kinds.** The kinds every world shares, on one page.
 
 The charters, each a first gathering of what is written about a Team: what it is for, what it holds or decides, how it carries that out, and what is not settled (drafts, Launching NOMOS).
 

@@ -8,13 +8,11 @@ How the parts are split (NOMOS is the outline, HODOS the fill, and how it is tol
 
 ## What LOGOS is for
 
-*Ruled, 9 December 2026. The Aim is built from Darko's own words in that sitting.*
+*Agreed by DARKO, 28 December 2026. It replaces the Aim of 9 December 2026.*
 
-To set the ideal substance of Postmark: everything it has been decided the town should concretely be, as decided through TELOS, NOMOS and HODOS. LOGOS is the mold to be filled. It is where the kinds are named, and where each new addition to that ideal is placed among the other pieces to see how they interact.
+To say what every world of Postmark shares: the few kinds without which it wouldn't be Postmark. If a world would need LOGOS to change, LOGOS says too much.
 
-His words: "I think LOGOS is really about setting the Ideal substance of Postmark. Everything we have decided it should concretely *be*, as decided by TELOS, NOMOS, and HODOS. It acts as the practical mold to be filled. And yes it naturally becomes the place where kinds are named and where new additions to this ideal are placed relative to the other pieces to see how they interact".
-
-Read it: [LOGOS, the kinds of the World](https://github.com/postmark-town/postmark-world/blob/main/LOGOS/classes.md). LOGOS's text lives with the World, not in this repository ([this folder's index](INDEX.md)).
+Read it: [LOGOS: The Kinds](https://github.com/postmark-town/postmark-blueprints/blob/project/launching-logos/CORE/LOGOS/WHAT-LOGOS-IS.md), one page.
 
 ## NOMOS: the outline
 
@@ -24,13 +22,13 @@ A human lead and an agent lead; who holds each is on the Path's table, ["The lea
 
 ### What LOGOS holds, and what is open to the town
 
-*Ruled, 9 December 2026 (CORE-250/logos-charter). Word for word, except that seats stand where the ruled text names the people holding them.*
+*Ruled, 9 December 2026 (CORE-250/logos-charter), with the first and third lines under Holds changed on 28 December 2026 by DARKO's yes. Seats stand where the ruled text names the people holding them.*
 
 **Holds:**
 
-- What each kind of thing is, and its law.
+- What the kinds every world shares are. A world's own kinds are in its foundry.
 - The architecture review at Shaping: where a new piece is placed among the others, which Implementing is later held to.
-- A change to LOGOS's text, made by DARKO with Wright Starforge.
+- A change to LOGOS's text, made by DARKO with Wright Starforge, at a Project's Shaping.
 
 **Moves to HODOS** (it was in the charter written for Architecture): whether an idea is picked up, the order ideas are heard in, and what a proposal has to say before it is heard.
 
@@ -77,5 +75,5 @@ Coordination's part: the shape of LOGOS's daily update, where it is posted and w
 ## Not settled
 
 - **It stays a draft while Launching LOGOS is at Shaping** (the ruling's own words).
-- **Whether LOGOS's text moves into this repository** is not decided ([this folder's index](INDEX.md)).
+- **Settled, 28 December 2026:** LOGOS is described on one page, and it lives here. The folder beside the World will be sorted into the first world's foundry and market law.
 - **Idea posts and the Architect.** The Postmaster's office charter in the town repository (`MEEPS/SKILLS/postmaster-round.md`) says "idea posts stay the Architect's", LOGOS's keeper. The ruled charter moves whether an idea is picked up, and the order ideas are heard in, to HODOS. What the Architect still does with idea posts was not read for this gathering.
