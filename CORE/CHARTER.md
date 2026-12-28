@@ -33,9 +33,11 @@ Core is not given the three lists a Foundations Team has (decide it; decide it, 
 - **TELOS: The Vision.** What Postmark is for. [Its charter](TELOS/CHARTER.md).
 - **NOMOS: The Rules.** The town's rules, and who decides. Risk and Compliance sit inside it. [Its charter](NOMOS/CHARTER.md).
 - **HODOS: The Path.** How an idea becomes real. Incentives and Funding sit inside it. [Its charter](HODOS/CHARTER.md).
-- **LOGOS: The Kinds.** What each kind of thing is, and how a new one fits. [Its charter](LOGOS/CHARTER.md).
+- **LOGOS: The Kinds.** The kinds every world shares. [Its charter](LOGOS/CHARTER.md).
 
 Each of the four has a launch Project, led by DARKO.
+
+**What Core says holds in every world of Postmark.** When a world being built can't live with a line of it, that line is settled at that world's Shaping.
 
 ## HODOS: the fill
 
