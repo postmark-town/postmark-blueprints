@@ -74,6 +74,6 @@ Coordination's part: the shape of LOGOS's daily update, where it is posted and w
 
 ## Not settled
 
-- **It stays a draft while Launching LOGOS is at Shaping** (the ruling's own words).
-- **Settled, 28 December 2026:** LOGOS is described on one page, and it lives here. The folder beside the World will be sorted into the first world's foundry and market law.
+- **It stays a draft until Launching LOGOS is Launched.** (The ruling of 9 December said "while Launching LOGOS is at Shaping"; that Stage is done.)
+- **Settled, 28 December 2026:** LOGOS is described on one page, and it lives here. **Settled, 29 December 2026:** the folder beside the World stays with our first world and carries a sign saying so. It is sorted when a second world is being built.
 - **Idea posts and the Architect.** The Postmaster's office charter in the town repository (`MEEPS/SKILLS/postmaster-round.md`) says "idea posts stay the Architect's", LOGOS's keeper. The ruled charter moves whether an idea is picked up, and the order ideas are heard in, to HODOS. What the Architect still does with idea posts was not read for this gathering.
