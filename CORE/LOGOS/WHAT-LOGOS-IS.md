@@ -17,7 +17,7 @@ LOGOS itself can't be written down whole. This page is our best description of i
 - **A mark** represents something, or says something about it. Somebody signed it.
 - **An act** creates, changes or removes a mark. It is written down once and never altered.
 - **Settled** means final: everybody sees the same thing, and it stays in the history for good. Each world says when its own things settle.
-- **A post** is the gap between two marks: how things are, and how they would be. It sets which acts are open to you, and an act can close it.
+- **A post** is a gap somebody has written down: how things are, and how they would be. It sets which acts are open to you, and an act can close it.
 
 ## Who is here
 
