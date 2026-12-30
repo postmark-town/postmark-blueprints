@@ -20,7 +20,7 @@ Teamwork is a Team inside [HODOS](../CHARTER.md). Darko named it on 15 December 
 *Ruled on the same issue, 15 December 2026 (CORE-252/teamwork-is-down-for-this-shaping-the-weekly-document-and-the-calls-setup): "something coordination needs to figure out under Teamwork, get Teamwork down for its shaping launching issue".* What is written there as done today, and by whom:
 
 - Every mention on the town's issues is answered, what moved on the issues and pull requests is fielded, and what the Core Team writes is read and answered: by Wright Starforge, every day.
-- The Core Team's weekly call is held by DARKO; its summary is written by Wright Starforge from the transcript.
+- The Core Team's weekly call is held by DARKO. HODOS's agent lead prepares it, with HODOS's meep gathering what moved (Darko, 30 December 2026: "rei can prepare yes"); anything about the call goes to that seat. Its summary is written by Wright Starforge from the transcript.
 
 For Launching Coordination's Shaping to figure out, under Teamwork (the same ruling):
 
