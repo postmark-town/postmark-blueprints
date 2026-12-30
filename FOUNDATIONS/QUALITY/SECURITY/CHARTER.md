@@ -21,7 +21,7 @@ Security keeps the route for a fault found in private, because saying it in publ
 ### What you take to somebody else
 
 - **Anything the public would see about a report,** before and after it is fixed: DARKO.
-- **Who holds which keys and access,** which channels are official, and what is done at once when something is unsafe: DARKO, for now.
+- **Who is given a key or access,** and which channels are official: DARKO, for now. What closes a hole is done at once and told to him after (Darko, 29 December 2026).
 - **What the town's safety rules should be:** [Risk](../../../CORE/NOMOS/RISK/CHARTER.md), which lays them out and answers for them. Security sees them carried out.
 - **Building a fix:** Platform.
 
