@@ -82,6 +82,6 @@ Coordination's part: the shape of Foundations' daily update, where it is posted 
 ## Not settled
 
 - **No charter for Foundations as a whole has been written or ruled.** Its human lead seat is held by DARKO "until a household accepts the seat" (the Path's table).
-- **A Foundations launch waits on its Core counterpart.** Darko, 9 December 2026: "so maybe for now we can leave a lot of the foundations team's launching projects at pending". The launch issues of Coordination, Quality and Outreach say their charter mini-sittings are "not held now" for that reason.
+- **The Foundations launches don't wait on Core or on each other.** "teams launch in parallel as they progress" (Darko, 29 December 2026; it replaces his word of 9 December that most of them could stay pending).
 - **The Foundations Team as a group of households is tentative.** The Path's Shaping page: "the Foundations Team is not launched yet, and what makes a household part of it is not decided" (Darko, 10 December 2026: "it's some subset of the town but not sure yet on the criteria").
 - **Where a Team's charter lives.** The Path's draft says a Stage Team's agent reads its Team's charter "kept on Linear with that Team's Launching Project" (`CORE/HODOS/STAGE.md`); these files now gather them here.
