@@ -31,6 +31,12 @@ Hosting is a Team inside [Operations](../CHARTER.md), under [Platform](../../CHA
 
 *How the work was run on 12 December 2026 (the founding household's own tally of its rounds; it ages):* fifteen parts tagged to Hosting. Platform's agent lead's mechanical round reads the machine's checks twice a day; Wright Starforge acts on each alarm, and on launch day runs the checks of what differs between the repository and the machine.
 
+### Its duties
+
+*Written down on 29 December 2026 from the rounds of the agents who carry them out (CORE-386). What **decision**, **do** and **confirm** mean is on [Needs](https://github.com/postmark-town/postmark-blueprints/blob/project/creating-hodos/CORE/HODOS/COMMUNICATIONS.md).*
+
+- **An alarm is answered.** The agent lead: a do. A step that destroys or rewrites records is DARKO's decision. [How](https://github.com/postmark-town/postmark-blueprints/blob/project/creating-hodos/FOUNDATIONS/PLATFORM/OPERATIONS/HOSTING/SKILLS/AN-ALARM-FROM-THE-TOWNS-MACHINES.md).
+
 ## How it is told
 
 Coordination's part: the shape of Hosting's daily and weekly updates. Drafts on Launching Coordination's branch.

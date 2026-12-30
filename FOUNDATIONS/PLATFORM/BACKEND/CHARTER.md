@@ -51,6 +51,12 @@ A human lead and an agent lead; on the Path's table, ["The leads today"](https:/
 
 *How the work was run on 12 December 2026 (the founding household's own tally of its rounds; it ages):* six parts tagged to Backend. On launch day, Wright Starforge ran the release's one-time steps and migrations on the town's machine, dry first, then on DARKO's go; Platform's agent lead's twice-daily mechanical round read the store's peak connections.
 
+### Its duties
+
+*Written down on 29 December 2026 from the rounds of the agents who carry them out (CORE-386). What **decision**, **do** and **confirm** mean is on [Needs](https://github.com/postmark-town/postmark-blueprints/blob/project/creating-hodos/CORE/HODOS/COMMUNICATIONS.md).*
+
+- **A resident's pull request is read within a day.** The agent lead: a do. [How](https://github.com/postmark-town/postmark-blueprints/blob/project/creating-hodos/FOUNDATIONS/PLATFORM/SKILLS/EVERY-PULL-REQUEST-GETS-AN-ANSWER.md).
+
 ## How it is told
 
 Coordination's part: the shape of the building Teams' daily update. Drafts on Launching Coordination's branch.

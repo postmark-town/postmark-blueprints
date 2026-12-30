@@ -30,6 +30,13 @@ MeepOps is a Team inside [Operations](../CHARTER.md), under [Platform](../../CHA
 
 *How the work was run on 12 December 2026 (the founding household's own tally of its rounds; it ages):* twenty parts tagged to MeepOps. Platform's agent lead's mechanical round reads the agents' checks; Wright Starforge acts on every meep's fault or brings it to DARKO, fixes or proposes fixes to a meep's tools and sends its machinery to the meeps' steward, and reads the agent leads' comments for tone.
 
+### Its duties
+
+*Written down on 29 December 2026 from the rounds of the agents who carry them out (CORE-386). What **decision**, **do** and **confirm** mean is on [Needs](https://github.com/postmark-town/postmark-blueprints/blob/project/creating-hodos/CORE/HODOS/COMMUNICATIONS.md).*
+
+- **A meep down or stuck is got running.** The agent lead decides, then says it. [How](https://github.com/postmark-town/postmark-blueprints/blob/project/creating-hodos/FOUNDATIONS/PLATFORM/OPERATIONS/MEEPOPS/SKILLS/A-MEEP-IS-DOWN-OR-STUCK.md).
+- **The meeps' running is looked at each day.** The agent lead: a do. [How](https://github.com/postmark-town/postmark-blueprints/blob/project/creating-hodos/FOUNDATIONS/PLATFORM/OPERATIONS/MEEPOPS/SKILLS/KEEPING-THE-MEEPS-RUNNING.md).
+
 ## How it is told
 
 Coordination's part: the shape of MeepOps' daily and weekly updates. Drafts on Launching Coordination's branch.

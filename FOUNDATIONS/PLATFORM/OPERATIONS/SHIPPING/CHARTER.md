@@ -34,6 +34,8 @@ Shipping is a Team inside [Operations](../CHARTER.md), under [Platform](../../CH
 - **A weekly release is read and approved before it goes live.** Platform's agent lead makes the pull requests. Wright Starforge reads and approves the Office's. The website's is Platform's human lead's: a decision. Whether the week launches is [Core's](../../../../CORE/CHARTER.md).
 - **What is ready before a launch.** The agent lead. [How](https://github.com/postmark-town/postmark-blueprints/blob/project/creating-hodos/FOUNDATIONS/PLATFORM/OPERATIONS/SHIPPING/SKILLS/BEFORE-A-LAUNCH.md).
 - **What was promised for a release and will miss it is said before the train closes,** never after. The agent lead; it goes on [Operations'](../CHARTER.md) list of what slips.
+- **Repairs go live twice a day.** Platform's agent lead: a do, told as it goes live. [How](https://github.com/postmark-town/postmark-blueprints/blob/project/creating-hodos/FOUNDATIONS/PLATFORM/OPERATIONS/SHIPPING/SKILLS/REPAIRS-GO-LIVE-TWICE-A-DAY.md).
+- **A release is launched, and the next one put on the Testing site.** Operations' agent lead calls it, Platform's does it, Core's merges. [How](https://github.com/postmark-town/postmark-blueprints/blob/project/creating-hodos/FOUNDATIONS/PLATFORM/OPERATIONS/SHIPPING/SKILLS/LAUNCHING-A-RELEASE.md).
 
 ## How it is told
 
