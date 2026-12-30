@@ -6,7 +6,8 @@
 
 - **[THE-HOMES](THE-HOMES.md):** one line per law home and what it governs:
   - blueprints CORE/NOMOS/ (the constitution, a draft open for discussion until it takes effect by households' signatures, collected from January 2027);
-  - world LOGOS/ (classes, tiers, reads, the promises);
+  - blueprints [CORE/LOGOS](../../CORE/LOGOS/WHAT-LOGOS-IS.md) (LOGOS: the one page of what every world of Postmark shares);
+  - world LOGOS/ (our first world's own kinds and law: classes, tiers, reads, the promises);
   - blueprints documentation/ECONOMY.md (stamps, mints, stakes, the close), with the town's ECONOMY-DIALS.json holding the numbers;
   - blueprints documentation/MARKS.md (kinds, filing, geometry, the one-claim law);
   - town MAIL.md (letters and the ferry), TOWN-RULES.md (the seven rules) and JOINING.md (the roads in);

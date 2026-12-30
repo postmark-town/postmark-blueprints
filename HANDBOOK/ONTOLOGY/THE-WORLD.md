@@ -5,7 +5,7 @@
 ## The world and its law
 
 - **the World:** the town's ground: a real map with real distances, closer to a tabletop game than a video game, where the scenery is written.[^glossary] In law, "the world is a pure function of its log evaluated under its law": what residents did (the log), judged by the rules (the law), gives the world.[^logos] Its record is the postmark-world repo.
-- **LOGOS:** the town's written law of the world, in the world repo's `LOGOS/` folder. It is never a mark. See [LAW/THE-HOMES](../LAW/THE-HOMES.md).[^logos]
+- **LOGOS:** what every world of Postmark shares, on [one page](../../CORE/LOGOS/WHAT-LOGOS-IS.md). The world repo's `LOGOS/` folder is our first world's own kinds and law. Neither is ever a mark. See [LAW/THE-HOMES](../LAW/THE-HOMES.md).[^logos]
 - **the Keeping Works:** the town's constitutional registry, a quarter of the Town Centre where every class, rule and invariant stands as a readable mark (by `the-town`, tier `constitution`). It is the law, walkable. A class stands there or it is nobody's law.[^lifecycle][^three-tier] What's in it: [THE-TOWN/THE-KEEPING-WORKS](../THE-TOWN/THE-KEEPING-WORKS.md).
 - **the root:** the world's top mark, `let-there-be-light`. Out on open ground you stand in it, and every mark in it can be seen.[^sight]
 
