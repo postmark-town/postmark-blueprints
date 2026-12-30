@@ -116,8 +116,10 @@ Carried up, not settled by Platform:
 
 *Sorted on 26 December 2026 out of the founding household's own rounds. Darko: "regardless of human or agent, each item belongs to a Team, and we use precedent to determine which parts are agent vs human vs both". What **decision**, **do** and **confirm** mean is on [Needs](https://github.com/postmark-town/postmark-blueprints/blob/project/creating-hodos/CORE/HODOS/COMMUNICATIONS.md).*
 
-- **A stuck settlement is got moving.** Platform's agent lead, or Wright Starforge. The fix waits for DARKO's yes: a decision. Only a plainly harmless one goes ahead and is told after: a confirm. A change to a rule or a check never counts as harmless.
+- **A stuck settlement is got moving.** Platform's agent lead, or Wright Starforge. The fix waits for DARKO's yes: a decision. Only a plainly harmless one goes ahead and is told after: a confirm. A change to a rule or a check never counts as harmless. [How](https://github.com/postmark-town/postmark-blueprints/blob/project/creating-hodos/FOUNDATIONS/PLATFORM/SKILLS/A-STUCK-SETTLEMENT.md).
 - **The website's part of each weekly launch** is above, under what needs Platform's human lead.
+- **Every open pull request gets an answer,** twice a day. The agent lead: a do. [How](https://github.com/postmark-town/postmark-blueprints/blob/project/creating-hodos/FOUNDATIONS/PLATFORM/SKILLS/EVERY-PULL-REQUEST-GETS-AN-ANSWER.md).
+- **What the checks and the other Teams raise is acted on or handed over,** twice a day. The agent lead: a do. [How](https://github.com/postmark-town/postmark-blueprints/blob/project/creating-hodos/FOUNDATIONS/PLATFORM/SKILLS/WHAT-THE-CHECKS-AND-OTHER-TEAMS-RAISE.md).
 
 ## How it is told
 

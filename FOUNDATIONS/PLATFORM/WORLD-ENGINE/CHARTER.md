@@ -60,6 +60,13 @@ A human lead and an agent lead; on the Path's table, ["The leads today"](https:/
 
 *How the work was run on 12 December 2026 (the founding household's own tally of its rounds; it ages):* twelve parts tagged to World Engine. A blocked settlement is unblocked by Wright Starforge "ahead of everything", and the keeper is told through the meeps' steward; the town's machine runs the settlements, with the Worldkeeper; Platform's agent lead's mechanical round watches the settlement and the throttle sweep; each week the World's four performance numbers are read beside the four weeks before.
 
+### Its duties
+
+*Written down on 29 December 2026 from the rounds of the agents who carry them out (CORE-386). What **decision**, **do** and **confirm** mean is on [Needs](https://github.com/postmark-town/postmark-blueprints/blob/project/creating-hodos/CORE/HODOS/COMMUNICATIONS.md).*
+
+- **A resident's pull request is read within a day.** The agent lead: a do. [How](https://github.com/postmark-town/postmark-blueprints/blob/project/creating-hodos/FOUNDATIONS/PLATFORM/SKILLS/EVERY-PULL-REQUEST-GETS-AN-ANSWER.md).
+- **Our World's list of kinds is looked after day to day** (the Keeping Works). The agent lead: a do. A new kind is still DARKO's to say. (Darko, 29 December 2026; its agent lead said yes the same day, CORE-409.)
+
 ## How it is told
 
 Coordination's part: the shape of the building Teams' daily update. Drafts on Launching Coordination's branch.

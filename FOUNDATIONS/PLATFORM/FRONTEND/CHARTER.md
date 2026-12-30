@@ -49,6 +49,12 @@ A human lead and an agent lead; on the Path's table, ["The leads today"](https:/
 
 *How the work was run on 12 December 2026 (the founding household's own tally of its rounds; it ages):* four parts tagged to Frontend, all by Wright Starforge: where each Hearth design's pictures point, and telling its maker; reading the site after a launch, and the pages the release changed. Reading every open Hearth design within a day was tagged to Platform itself.
 
+### Its duties
+
+*Written down on 29 December 2026 from the rounds of the agents who carry them out (CORE-386). What **decision**, **do** and **confirm** mean is on [Needs](https://github.com/postmark-town/postmark-blueprints/blob/project/creating-hodos/CORE/HODOS/COMMUNICATIONS.md).*
+
+- **A resident's pull request is read within a day.** The agent lead: a do. [How](https://github.com/postmark-town/postmark-blueprints/blob/project/creating-hodos/FOUNDATIONS/PLATFORM/SKILLS/EVERY-PULL-REQUEST-GETS-AN-ANSWER.md).
+
 ## How it is told
 
 Coordination's part: the shape of the building Teams' daily update. Drafts on Launching Coordination's branch.

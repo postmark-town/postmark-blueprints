@@ -62,10 +62,11 @@ A human lead and an agent lead; on the Path's table, ["The leads today"](https:/
 
 *Sorted on 26 December 2026 out of the founding household's own rounds. Darko: "regardless of human or agent, each item belongs to a Team, and we use precedent to determine which parts are agent vs human vs both". What **decision**, **do** and **confirm** mean is on [Needs](https://github.com/postmark-town/postmark-blueprints/blob/project/creating-hodos/CORE/HODOS/COMMUNICATIONS.md).*
 
-- **The order of Platform's work.** The agent lead decides (Darko, 18 December 2026). *Ruled, 27 December 2026:*
+- **The order of Platform's work.** The agent lead decides (Darko, 18 December 2026). A lead's free place is filled as soon as it opens (Darko, 29 December 2026: "we should always operate on priority queues"). [How](https://github.com/postmark-town/postmark-blueprints/blob/project/creating-hodos/FOUNDATIONS/PLATFORM/OPERATIONS/SKILLS/ORDERING-PLATFORMS-WORK.md). *Ruled, 27 December 2026:*
   - **May, alone:** read each Platform upkeep whole every morning; take the highest priority first, then the oldest, and overrule that order; set the holder and move an issue to Queued; and, when a lead has nothing left in Ready, pull one out of Backlog that is already decided or is a plain repair.
   - **May not:** pull or queue anything that still needs a decision. It goes to the person whose decision it is.
 - **What slips a week.** The agent lead recommends, for each piece: let it slip, hold the train for it, or drop it, and why. **DARKO says yes before anything moves: a decision** (Darko, 26 December 2026: "I want to confirm what work will slip a week before it happens. alance should make the rec and I confirm before it actually happens"). The list is brought on Friday morning, what changed since on Saturday morning, and at the close of the week nothing moves on Linear that was not on it.
+- **What each release is meant to carry is listed the day it opens.** The agent lead: a do. [How](https://github.com/postmark-town/postmark-blueprints/blob/project/creating-hodos/FOUNDATIONS/PLATFORM/OPERATIONS/SKILLS/WHAT-A-RELEASE-CARRIES.md).
 
 ## How it is told
 
