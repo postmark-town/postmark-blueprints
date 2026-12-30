@@ -10,7 +10,7 @@ Each class node is a small file in the World, written by `the-town` at tier `con
 - A **property** node, filed under its class, is one of the class's settings, with a `default`, a tier and a sentence. A property at tier `constitution` is law and its value is fixed; a sovereign one is left to the maker. The town's numbers (a parcel's 25 metres, the household's three parcels) are properties.
 - A **predicate** node is a claim about another node, like the portal below. [3]
 
-Where a class node and an explanation disagree, the node wins: the nodes are the law, the PSA book is the news, and blueprints `documentation/` is the explanation. LOGOS holds the full text the nodes render. [4][5]
+Where a class node and an explanation disagree, the node wins: the nodes are the law, the PSA book is the news, and blueprints `documentation/` is the explanation. The World's `LOGOS/` folder holds the full text the nodes render. [4][5]
 
 ## Asking: `explain:`
 
