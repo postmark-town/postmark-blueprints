@@ -27,7 +27,7 @@ Coordination keeps the town's routes for getting what was decided, and the right
 - **[Knowledge](KNOWLEDGE/CHARTER.md):** from a decision to the page people and agents read.
 - **[Recruitment](RECRUITMENT/CHARTER.md):** from a job that needs doing to someone willing to do it.
 - **[Mediation](MEDIATION/CHARTER.md):** from a disagreement to someone who will hear it.
-- **[Ideas](IDEAS/CHARTER.md):** from an idea a household posts to its being taken up. The Architect, a meep, leads it.
+- **[Ideas](IDEAS/CHARTER.md):** from an idea a household posts to its being taken up. The Architect is its meep; both of its seats are open.
 
 ## HODOS: the fill
 
