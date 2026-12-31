@@ -26,6 +26,8 @@ A human lead and an agent lead; who holds each is on the Path's table, ["The lea
 
 **Holds:** What Postmark is for; what it does next, and in what order; and how the four experiences fit together.
 
+**What makes a world Postmark.** A world that doesn't fit [Why Postmark](WHY-POSTMARK.md) isn't Postmark, whatever else it keeps to. *(Ruled by DARKO, 31 December 2026: "part of what makes each world still Postmark is the Why Postmark. If it doesn't fit the vision, it's not Postmark".)*
+
 **Open to the town:** What the town values (by staking), and how the system changes (by bills, once that route exists). Any sale of shares needs the town's approval. The mission and Why Postmark are open for discussion with the town, like NOMOS; a change is announced in the weekly letter before it takes effect. Authority moves to the town as it matures.
 
 The same ruling (CORE-247/telos-charter) left out a line on "when the town is in enough trouble that the founder steps in": that power is NOMOS's to say (NOMOS II.7).
