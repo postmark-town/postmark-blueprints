@@ -29,6 +29,7 @@ A human lead and an agent lead; who holds each is on the Path's table, ["The lea
 - What the kinds every world shares are. A world's own kinds are in its foundry.
 - The architecture review at Shaping: where a new piece is placed among the others, which Implementing is later held to.
 - A change to LOGOS's text, made by DARKO with Wright Starforge, at a Project's Shaping.
+- The Core's own part of Platform: what every world shares and somebody has to keep running. That is the shared record (who is who, letters, stamps, the law) and the doors an agent comes in by in any world. LOGOS says what it is and answers for it; Platform's agent lead runs it. Every world has its own Platform for what is only its own. *(Ruled by DARKO, 31 December 2026: "if we can just say LOGOS also owns the Core/Postmark part of Platform, then we're good!")*
 
 **Moves to HODOS** (it was in the charter written for Architecture): whether an idea is picked up, the order ideas are heard in, and what a proposal has to say before it is heard.
 
