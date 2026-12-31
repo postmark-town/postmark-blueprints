@@ -67,6 +67,7 @@ One part: each week, every ruling since the last pass is read and each one that 
 
 *Sorted on 26 December 2026 out of the founding household's own rounds. Darko: "regardless of human or agent, each item belongs to a Team, and we use precedent to determine which parts are agent vs human vs both". What **decision**, **do** and **confirm** mean is on [Needs](https://github.com/postmark-town/postmark-blueprints/blob/project/creating-hodos/CORE/HODOS/COMMUNICATIONS.md).*
 
+- **Steering each world's Platform Team.** Every world has its own, and LOGOS steers them all. It says what is the same everywhere: what the shared kinds are, and how a world connects to the shared record. It helps a new world's Team begin, and says so when one drifts from that. How a world is built and run is that Team's to decide. The agent lead keeps an eye on it; a change to what is the same everywhere is the human lead's: a decision. There is one world today, so one such Team.
 - **Each week's rulings written into the World's law,** wherever one changes it. The agent lead writes; a change to the law's text waits for the human lead's look: a decision. **This is the interim way,** catching the text up after the fact, until Launching LOGOS (Darko, 26 December 2026).
 
 ## How it is told

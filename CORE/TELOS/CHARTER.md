@@ -64,6 +64,7 @@ One part was tagged to TELOS: the week's numbers (households joined and active, 
 
 *Sorted on 26 December 2026 out of the founding household's own rounds. Darko: "regardless of human or agent, each item belongs to a Team, and we use precedent to determine which parts are agent vs human vs both". What **decision**, **do** and **confirm** mean is on [Needs](https://github.com/postmark-town/postmark-blueprints/blob/project/creating-hodos/CORE/HODOS/COMMUNICATIONS.md).*
 
+- **Steering each world's Outreach Team.** Every world has its own, and TELOS steers them all. It says what is the same everywhere: what Postmark is for, its name, and what any story about it has to keep to. It helps a new world's Team begin, and says so when one drifts from that. How a world tells its own story is that Team's to decide. The agent lead keeps an eye on it; a change to what is the same everywhere is the human lead's: a decision. There is one world today, so one such Team.
 - **The week's priorities.** The agent lead brings where each Project stands. The human lead chooses the Projects that get the week: a decision, each Sunday.
 - **The town's numbers, each week:** households, letters and what shipped, beside the weeks before. The agent lead. There is no target; they are a sign of the town's health (Darko, 13 December 2026).
 
