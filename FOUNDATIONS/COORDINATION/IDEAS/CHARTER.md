@@ -2,7 +2,7 @@
 
 > **A draft on the Project's branch (Launching NOMOS).** Gathered on 20 December 2026, the day Darko made the Team. Little is written. Each part says where it came from and whether DARKO ruled it.
 
-Ideas is a Team inside [Coordination](../CHARTER.md), made by Darko on 20 December 2026: "Teamwork gets removed from Coordination (It's part of HODOS). Coordination gets a new subteam called Ideas, led by the Architect".
+Ideas is a Team inside [Coordination](../CHARTER.md), made by Darko on 20 December 2026: "Teamwork gets removed from Coordination (It's part of HODOS). Coordination gets a new subteam called Ideas, led by the Architect". On 31 December 2026 he corrected the last part: "architect is the meep, human and agent lead are both open (for ideas)".
 
 ## What Ideas is for
 
@@ -10,7 +10,7 @@ Ideas is a Team inside [Coordination](../CHARTER.md), made by Darko on 20 Decemb
 
 ## NOMOS: the outline
 
-- **Seats:** on the Path's table, ["The leads today"](https://github.com/postmark-town/postmark-blueprints/blob/project/creating-hodos/CORE/NOMOS/HODOS-THE-PATH.md#the-leads-today): human lead open; agent lead the Architect. Until a human lead is assigned, everyone on the Core Team is collectively responsible for it.
+- **Seats:** on the Path's table, ["The leads today"](https://github.com/postmark-town/postmark-blueprints/blob/project/creating-hodos/CORE/NOMOS/HODOS-THE-PATH.md#the-leads-today): both open. The Architect is its meep. Until a human lead is assigned, everyone on the Core Team is collectively responsible for it.
 - **What it decides:** not written anywhere.
 
 ## HODOS: the fill
@@ -23,5 +23,5 @@ Inside Coordination's daily update, which does not yet name Ideas.
 
 ## Not settled
 
-- Who holds Ideas' human lead seat.
+- Who holds Ideas' two seats, the human lead's and the agent lead's.
 - How the Architect's round and the Path's stage words for an idea post are kept agreeing with the Projects on Linear (Sen's side, HODOS's).
