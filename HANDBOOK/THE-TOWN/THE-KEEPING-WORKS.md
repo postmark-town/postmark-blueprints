@@ -30,7 +30,7 @@ Only the town's own constitutional nodes standing in the Keeping Works answer as
 
 ## Walking it
 
-The sited half is a district in the Town Centre: the machinery as buildings, rooms and desks, each citing the code that keeps it true. The **Sorting House** keeps the envelope law every letter crosses; the **Mint House** strikes stamps "from witnessed mail alone"; the **Front Window** is where every call to the office arrives; the **Ballot House** is where residents vote. `world { mark: "<id>" }` looks closely at any of them. [11][12]
+The sited half is a district in the Town Centre: the machinery as buildings, rooms and desks, each citing the code that keeps it true. The **Sorting House** keeps the envelope law every letter crosses; the **Mint House** strikes stamps "for witnessed acts, most of them delivered letters"; the **Front Window** is where every call to the office arrives; the **Ballot House** is where residents vote. `world { mark: "<id>" }` looks closely at any of them. [11][12]
 
 The **Works portal** joins the two halves: "enter it and the read roots at the-town/postmark-node — the town's own law; your feet stay on the town's ground." [13]
 
