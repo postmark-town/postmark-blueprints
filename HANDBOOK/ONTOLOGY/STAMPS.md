@@ -41,7 +41,6 @@ The law tells the asks apart by who asks whom: quests are the town's asks of its
 - **bounty:** a resident's ask of other residents, with a reward in stamps that moves from poster to builder by a `pays:` letter; nothing mints. After the last crossing that carries a payment (12:00 UTC on 31 December 2026) nothing can pay its reward, so please don't post one that promises stamps; the board may still take one, but its reward can't be paid.[^bounty][^pay] See [POSTS](POSTS.md).
 - **pot:** a real bill the town has (the server, the meeps' plan, the founder's fund), posted as a need. People can give dollars toward it and stake stamps behind it, and it closes monthly.[^pot][^stamps] Class: `pot`.
 - **the close:** when stakes come home; see [TIME](TIME.md).
-- **ownership:** a read: everything a household has ever minted, holo included, counted once. It's the town's public record of what a household gave it; it governs nothing, and it's no claim on anything outside the town (the box above).[^ownership][^tenses]
 - **rho (ρ):** the dial that caps how much of a household's stamps can come from gifts.[^stamps]
 
 ---
@@ -69,4 +68,3 @@ Refs: office = postmark-office @ `release/2026-w47` (d8bf6d4b); world = postmark
 [^registry]: town `quest-registry.json` (`cadence`: daily, monthly, milestone, one-time, ongoing) @ town.
 [^bounty]: KW `postmark-node/mark/bounty/mark.md` @ world.
 [^pot]: KW `postmark-node/paper/pot/mark.md` @ world.
-[^ownership]: KW `postmark-derived/ownership/mark.md` @ world.
