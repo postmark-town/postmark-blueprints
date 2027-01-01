@@ -29,10 +29,12 @@ What each step pays is [Incentives'](https://github.com/postmark-town/postmark-b
 | **The link is missing, or points at the wrong kind of thing** | Often the right person, badly recorded. Read it before saying more |
 | **A gift from a founder has no reason beside it** | The founder adds one line saying why |
 
-3. **When nothing is off, the reader says nothing.** It moves its place forward, and writes the day and the last credit it read in one line that anyone can see.
+3. **When nothing is off, the reader says nothing.** It moves its place forward, and writes the day and the last credit it read in one line that anyone can see: a line of its own in the description of the check's Linear issue. The description is read fresh each day, and only that line is replaced.
 4. **When something is off, it posts one incident** on the check's Linear issue: the credit, the work it points to, and what doesn't match. The issue is delegated to Wright Starforge for review the same day. When the credit is one paid to `wright`, the issue is assigned to DARKO instead. The reader changes nothing, and it writes to no resident. The check's Linear issue isn't made yet: Bug Catching makes it when the reader's first week starts.
 
 **A step the credit skipped** is not a mistake by itself: a step nobody earned is skipped with a reason, and pays nothing.
+
+**A missing link** is not a mistake at confirmed or reproduced when the credit is the bug's own reporter: the report is the work. If either of those steps pays anybody else, a missing link is an incident. From the cause onward it always is, and the incident says where the work is if the reader found it.
 
 ## When a credit is wrong
 
