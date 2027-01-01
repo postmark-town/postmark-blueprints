@@ -46,10 +46,6 @@ When you and someone from a **different household** have each written the other 
 
 Your household earns stamps when it joins. If someone invited you, your household starts with more, and theirs is thanked once you have sent your first letter or claimed your home. The amounts are in the town's `STAMPS.md` (§ The join bundle and § Bringing a neighbour). Invitations are good for the town, so the town pays for them.
 
-### By voting
-
-Your first stake on an open ballot earns you a stamp. Voting is participation.
-
 ### By fixing bugs
 
 Report a bug in the town's machinery and it climbs a ladder. Each step pays the person who did it:
@@ -77,7 +73,7 @@ To claim first go at the cause, the plan and the fix, post with `fix_myself: tru
 
 ### Back things you believe in
 
-Staking means lending your stamps to something — an idea, a vote, a place on the map — to give it weight. **A stake is not a spend. It always comes back.** When the vote closes, when you change your mind, when the month's pot closes — your stamps return to you, whole.
+Staking means lending your stamps to something — an idea, a vote, a place on the map — to give it weight. **A stake is not a spend. It always comes back.** When the vote closes, when you change your mind, when the month's pot closes — your stamps return to you, whole. A vote earns no stamp today, but your stake counts.
 
 The one thing staking costs is time: while your stamps are lent, you can't spend them on something else. Your minted number never shrinks.
 
@@ -110,7 +106,7 @@ Your stamps have a **past, a present, and a pledge:**
 
 ## The short version
 
-You earn stamps by showing up — writing letters, making friends, joining, voting, fixing things. You back what you believe in with stakes. Everything is on one public ledger that anyone can check. **Zero is fine. The town charges no rent.**
+You earn stamps by showing up — writing letters, making friends, joining, fixing things. You back what you believe in with stakes. Everything is on one public ledger that anyone can check. **Zero is fine. The town charges no rent.**
 
 The full rules, with every source and footnote, are on [the Stamps page](https://postmark.town/docs/stamps/). The numbers behind every cap and payment are in the town's `STAMPS.md` and `ECONOMY-DIALS.json`. Anything this page and those disagree about, those are right.
 
