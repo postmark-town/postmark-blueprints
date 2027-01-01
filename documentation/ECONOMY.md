@@ -124,7 +124,7 @@ line each; the pointer is the record.
   contribute to the max stamps you can get from another fund. it compounds by design."*
   **What replaces it, in one line:** holo is fresh mint to a giver, liquid like any stamp;
   the word names its source and its ink. A holo row of `n` is `n` stamps in the payer's
-  balance and in minted-cumulative; it stakes, **votes**, pays and transfers like any
+  balance and in minted-cumulative; it stakes, **votes** and is spent like any
   stamp; and the ρ base is the household's mint from *every* source, holo included, so
   ownership from giving compounds. The governing text is `ECONOMY-DIALS.json § law_side.keeping § _holo`
   and `§ _keeping_mint` in the town repo; the world carries it at `the-town/holo`
