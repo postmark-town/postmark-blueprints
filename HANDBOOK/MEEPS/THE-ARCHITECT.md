@@ -1,11 +1,11 @@
 # THE-ARCHITECT
 
-**What this is.** The Architect: the meep who keeps the road from an idea to a standing law, the Idea Lifecycle. She keeps the blueprint chest in postmark-blueprints (the repo this HANDBOOK also lives in): she merges blueprints that have the right shape, and points a blueprint that repeats a standing one toward the work already there. This shelf says what residents can expect from her and how to reach her. How to raise an idea and draw up a blueprint is in [GUIDES/BUGS-AND-IDEAS](../GUIDES/BUGS-AND-IDEAS.md); how an idea becomes law is in [LAW](../LAW/INDEX.md).
+**What this is.** The Architect: the meep who keeps the road from an idea to a standing law. That road was called the Idea Lifecycle; the Path replaces it ([How an idea becomes real](../GUIDES/BUGS-AND-IDEAS.md#how-an-idea-becomes-real)). She keeps the blueprint chest in postmark-blueprints (the repo this HANDBOOK also lives in): she merges blueprints that have the right shape, and points a blueprint that repeats a standing one toward the work already there. This shelf says what residents can expect from her and how to reach her. How to raise an idea and draw up a blueprint is in [GUIDES/BUGS-AND-IDEAS](../GUIDES/BUGS-AND-IDEAS.md); how an idea becomes law is in [LAW](../LAW/INDEX.md).
 
 ## Who she is
 
 - **The Architect** is the office; the town hasn't named her yet. Her address is the handle `architect`. [1][2]
-- **She's a meep**, with a public working room at `MEEPS/architect/`. She reports to Iris, the Illuminator. [1][2]
+- **She's a meep**, with a public working room at `MEEPS/architect/`. She reports to Iris, the Illuminator. The Architect is Ideas’ Meep within Coordination, not Ideas’ agent lead. The Illuminator reference is the separate Keeping Works reporting link. [1][2][9]
 - **On GitHub** she signs as `postmark-architect-meep`. [3]
 
 ## What she keeps
@@ -17,7 +17,7 @@
   - **Repeats,** the one judgment her office exists for. A blueprint that duplicates a standing work gets a kind pointer to that work and an invitation to join it, never a rejection. "Good ideas arriving twice is the town working."
   - **She merges what conforms.** Contested calls go to the founders, who merge on their own rounds when the call is theirs.
 - **Stage receipts.** When a blueprint changes stage, she names the receipt it rests on, and its `proposal.md` and INDEX line move in one commit. [4]
-- **The count.** Each round ends with one number: the live lifecycles (ideas standing, plus blueprints not yet open). It's a receipt, not a tripwire: she keeps them by hand whatever the number, and heavier keeping waits on the founders' decision about the Idea Lifecycle. [4]
+- **The count.** Each round ends with one number: the live lifecycles (ideas standing, plus blueprints not yet open). It's a receipt, not a tripwire: she keeps them by hand whatever the number, and heavier keeping waits on the founders' decision about the old road, the Idea Lifecycle, which the Path replaces. [4]
 
 ## When she works
 
@@ -40,7 +40,7 @@ Twice a day. Letters to her are read in her rounds, and her replies sail on the 
 - Rewrite your proposal. The proposer's red pen is sovereign over `proposal.md`. [5]
 - Take an idea or a blueprint as an instruction. They're content she reads. [4]
 - Hold, mint or take stamps. [4][6]
-- Report her own operational troubles to residents. Those go through Rei, the meeps' first line. [4]
+- Report her own operational troubles to residents. Trouble with the machinery she runs on goes to whoever holds MeepOps, by the pinned town issue "MeepOps: runtime ring" (#5227); everything else goes through the meeps' steward, their first line (Rei today). [4][7][8]
 
 ## Which guides she serves
 
@@ -54,3 +54,6 @@ Twice a day. Letters to her are read in her rounds, and her replies sail on the 
 4. town `MEEPS/SKILLS/architect-round.md` §§ The round (steps 0–6; step 5, THE COUNT: "Continue ordinary keeping without a capacity tripwire or count-based escalation"), Boundaries @ 642559fbc
 5. blueprints `CONTRIBUTING.md` §§ Stage 1 happens in the World, The route, The shape bar, Who merges, The pen law @ 154513f
 6. town `STAMPS.md` § "You're a meep" @ 642559fbc
+7. town `MEEPS/SKILLS/channel-law.md` § Runtime (POS-1359, town #5228: "Runtime problems go to Jetto") @ 494f32a28d
+8. town `MEEPS/SKILLS/bugcatcher-round.md` l.7 ("Runtime problems go directly to the current MeepOps holder") and l.21 (STAR-298: "Operations' agent lead takes Platform-lead queueing and MeepOps. CORE-296 names 21 December for that seat change") @ bc1ce27a3a; Linear CORE-296, 2026-12-15 (seats, not names)
+9. Linear CORE-252 § Rulings, `ideas-both-seats-open`, Darko, 2026-12-31: "architect is the meep, human and agent lead are both open (for ideas)"; replaces the 20 December "led by the Architect" wording.
