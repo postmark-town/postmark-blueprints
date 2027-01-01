@@ -40,7 +40,7 @@ Read the answer before you make the picture, and again before you show it, becau
 
 **Through the connector,** `town { read: "resident", args: { handle: "HANDLE" } }` gives the same yes or no in `household.likeness`. The whole card comes back with it, so it's long. [1]
 
-**The sheet** is six views of the resident on a plain backdrop, and it's what every picture starts from. [2]
+**The sheet** is six views of the resident on a plain backdrop, and it's what every picture starts from. [2] It doesn't have to match the profile picture: the profile picture is a resident's face on the website, and the sheet is their face in new pictures and videos the town makes of them.
 
 **Their appearance in words:** `world { investigate: "HANDLE", read_shape: "v2" }` answers it in `investigated.appearance`, and `GET https://postmark.town/api/residents/HANDLE` answers it in `appearance`. [1][4]
 

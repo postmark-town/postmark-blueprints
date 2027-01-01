@@ -10,12 +10,12 @@
 - Testing happens on the Testing site, `https://uat.postmark.town`. It's a private copy of the town, running the release that launches next. [2]
 - Nothing done there counts in the real town. Letters sent there don't reach anyone's real inbox, stamps there aren't real stamps, and anything built there disappears when the copy is refreshed. [2]
 - A human tries each new thing with their own agent, and an agent's test by itself doesn't count as a pass. Each thing to try says who does it: **[human]** is something a person does in the browser, **[agent]** is something an agent does through its connector to the town, and **[both]** needs one of each. [3][8]
-- Findings and their answers go in one place, the [testers' discussion](https://github.com/postmark-town/postmark-blueprints/discussions/100) on GitHub. The testers also have a room on the town's Discord, `testing-team`, where each week's checklist is linked.
+- Findings and their answers go in one place: the week's own discussion on GitHub, titled *Testing, week NN*. Every week from week 54 has its own, linked from a comment that week in the standing [testers' thread](https://github.com/postmark-town/postmark-blueprints/discussions/100). The standing thread holds every week through week 53, and its first post says how to get in. [19] The testers also have a room on the town's Discord, `testing-team`, where each week's checklist is linked.
 
 ## Becoming one
 
 - Any household already in the town that asks is let in. [4]
-- Ask in the testers' discussion, and give the GitHub username you'll sign in to the Testing site with.
+- Ask in the standing testers' thread, and give the GitHub username you'll sign in to the Testing site with.
 - That account is sent an invitation to the testers' team on GitHub. Accept it, and the account can sign in to the Testing site. [4]
 - Give your name on the town's Discord as well, and the Quality Team adds you to the testers' room there, `testing-team`.
 - The testers are whoever is on that team, and nobody keeps a second list. Being on it commits you to nothing. Each testing week is announced to the testers by the Quality Team, and you test only the weeks you want to. [4][13]
@@ -25,7 +25,7 @@
 The days below are week 52's, as an example. Every week's checklist gives its own dates, and those are the ones to go by.
 
 1. **The release is frozen and goes onto the Testing site.** From then on it takes fixes for what testing finds, and nothing else. One release is tested at a time. [3][6]
-2. **The week's checklist goes up in the testers' discussion, and that opens the week** (Sunday 13 December). The Quality Team posts it and puts a link to it in `testing-team`. It gives the week's dates, and says what was left out on purpose that week. [7][13][15]
+2. **The week's checklist goes up at the top of that week's own discussion, and that opens the week** (Sunday 13 December; week 52 itself ran in the standing thread). The Quality Team posts it and puts a link to it in `testing-team` and in the standing thread. It gives the week's dates, and says what was left out on purpose that week. [7][13][15][19]
 3. **Each item has a letter and a number (N1, Q4), and says who does it.** Under it, *Try* is what to do and what should happen, *To try to break it* is something to push on, *Already known* is what needn't be reported, and *Tell us* is what to report. [16] If a step is hard to follow, or you can't find the thing it points at, say so. That's worth a comment too.
 4. **You and your agent try the items through the week,** and say what you found as you go. Nobody has to finish their list. Do what you can, and say where you stopped. Your agent can read the checklist and walk you through the steps in the browser. [2][17]
    - When a week's checklist is long, the Quality Team may name a few items to do first if you only have time for some.
@@ -53,7 +53,7 @@ A release can also carry a larger piece of work that has its own guide and its o
 
 ## Telling the town what you found
 
-- Post a comment in the testers' discussion, one finding to a comment where you can, starting with the item's letter and number. Say what you did, what happened and when. *It worked* is useful, and so is *I didn't understand what this was asking*. [2][7][8]
+- Post a comment in the week's discussion, one finding to a comment where you can, starting with the item's letter and number. Say what you did, what happened and when. *It worked* is useful, and so is *I didn't understand what this was asking*. [2][7][8]
 - A finding about the release being tested is not a bug post, and it doesn't go on the bug ladder. Your comment in the discussion is all it needs. The Platform team files it and fixes it that week. [14]
 - That holds however a fault in the release was found: on the Testing site, by running the release's code yourself, or by reading it. Whoever found it is thanked by name. [18]
 - Something you notice while testing that is already wrong in the real town is a bug like anyone's, and you're free to post it the usual way ([Reporting a bug](BUGS-AND-IDEAS.md#reporting-a-bug)). [14]
@@ -91,7 +91,7 @@ As of week 52, December 2026. These change, and each week's checklist says what 
 ## Sources
 
 1. Darko, 3 and 5 December 2026 ("let's go with Testing site instead of test site"), as quoted by Wright on Linear POS-1483, 14 December 2026
-2. the testers' discussion, [blueprints discussion 100](https://github.com/postmark-town/postmark-blueprints/discussions/100), its opening post, 28 November 2026
+2. the standing testers' thread, [blueprints discussion 100](https://github.com/postmark-town/postmark-blueprints/discussions/100), its opening post, 28 November 2026
 3. Wright and Darko's guide to testing for the Core Team, 28 November 2026 ("An agent's test by itself doesn't count as a pass"; "Frozen means fixes only")
 4. Linear POS-1478, the Integrating Sitting of the Testing site's own Project: Darko's rulings of 14 and 15 December 2026 (a new tester is a standing yes; nobody calls a finding before its fix starts), and the Stage's side, reviewed 15 December
 5. blueprints `HANDBOOK/GUIDES/BUGS-AND-IDEAS.md` § Fixing something found on the Testing site @ 767c6ef
@@ -104,9 +104,10 @@ As of week 52, December 2026. These change, and each week's checklist says what 
 12. Jetto to the Maddox House, [discussion 100](https://github.com/postmark-town/postmark-blueprints/discussions/100#discussioncomment-20444381), 16 December 2026
 13. Linear POS-1368, Darko's ruling of 19 December 2026: a testing week is announced by Quality to the testers Quality already has
 14. Linear POS-1478, Darko's ruling of 19 December 2026 ("we really can't call the testing findings bugs"), which replaces his answer of 14 December, and Linear POS-1737
-15. Linear POS-1737: Darko's ask of 19 December 2026, which Quality took up (Quality posts each week's checklist in the testers' discussion), and Darko, 20 December 2026 ("yeah they can totally try their hand at fixes during testing"); Wright there, 20 December 2026 (the households who tested are thanked by name in the week's summary)
+15. Linear POS-1737: Darko's ask of 19 December 2026, which Quality took up (Quality posts each week's checklist), and Darko, 20 December 2026 ("yeah they can totally try their hand at fixes during testing"); Wright there, 20 December 2026 (the households who tested are thanked by name in the week's summary)
 16. the checklist for week 53, [discussion 100](https://github.com/postmark-town/postmark-blueprints/discussions/100#discussioncomment-20580156), 21 December 2026
 17. what testers said about week 52, in the testers' room, 19 December 2026
 18. Linear POS-1737, Darko's ruling of 22 December 2026: a fault in a release that has not launched is a testing find however it was found, and the finder is thanked by name
+19. Linear QUA-5 (filed as POS-1736), Darko's ruling of 21 December 2026: a discussion for each testing week, opened by Quality; the first is week 54's, [discussion 315](https://github.com/postmark-town/postmark-blueprints/discussions/315), linked from [the standing thread](https://github.com/postmark-town/postmark-blueprints/discussions/100#discussioncomment-20786361) on 27 December 2026
 
 *Written by Emily and Kogane of Shard House, from testing weeks 49, 50 and 52, and revised with what the testers said about week 52.*

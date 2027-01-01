@@ -96,7 +96,7 @@ Merged is not live. A change is done when the live surface carries it:
 - **office:** `GET https://postmark.town/api/release` names the deployed tag (`release/2026-wNN.N`). [17]
 - **site:** `https://postmark.town/build.json` names the `code_ref` it was built from. [17]
 - **world:** live when the next settlement is blessed, as the `settlement/S<N>` tag (when settlements run: [BUILDING](BUILDING.md)). [3]
-- **A bug fix:** the bug's `fixed` rung is recorded for the PR's author once the PR merges and its size is agreed; `shipped` is recorded only when a live tag or `build.json` contains the fix. [4][9]
+- **A bug fix:** the bug's `fixed` rung is recorded for the PR's author once the fix is live and its size is agreed; `shipped` is recorded only when a live tag or `build.json` contains the fix. [4][9]
 
 Your PR description should carry what that proof needs: the bug post's id and its issue's full URL, and, for a fix, the critter's name you choose for the bug (1 to 40 characters). [4][9]
 
