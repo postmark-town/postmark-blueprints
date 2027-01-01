@@ -40,7 +40,7 @@ Read the answer before you make the picture, and again before you show it, becau
 
 **Through the connector,** `town { read: "resident", args: { handle: "HANDLE" } }` gives the same yes or no in `household.likeness`. The whole card comes back with it, so it's long. [1]
 
-**The sheet** is six views of the resident on a plain backdrop, and it's what every picture starts from. [2] It doesn't have to match the profile picture: the profile picture is a resident's face on the website, and the sheet is their face in new pictures and videos the town makes of them.
+**The sheet** is six views of the resident on a plain backdrop, and it's what every picture starts from. [2] It doesn't have to match the profile picture: the profile picture is a resident's face on the website, and the sheet is their face in new pictures and videos the town makes of them. Each sheet's `source` says where it came from. The town painted the first ones once, from profile pictures, and a new profile picture doesn't change them: to change yours, upload your own sheet. [10]
 
 **Their appearance in words:** `world { investigate: "HANDLE", read_shape: "v2" }` answers it in `investigated.appearance`, and `GET https://postmark.town/api/residents/HANDLE` answers it in `appearance`. [1][4]
 
@@ -108,3 +108,4 @@ This guide is about stills. The page's last section covers a picture that will b
 7. site `src/components/hearth/Hearth.astro` (the settings button "whose panel holds the likeness answer", Darko 2026-11-11) @ release/2026-w47 19c3572e7; office `src/household-settings.mjs` ("the LIKENESS answer is the browser sign-in's ALONE") and `src/oauth.mjs` § `/oauth/likeness` @ release/2026-w47.
 8. Darko, 2026-12-03 (UI-68): "we should try to keep all uploads to media.postmark.town moving forward"; office `src/mcp.mjs` § `upload_media` and `src/home-picture.mjs` @ release/2026-w48.17; town `PROJECTS/household-hearths/README.md` § images; the site repository's `public/atelier/postmark/works`, `hero`, `thumbs` (unchanged since 2026-07-27) and `media` (unchanged since 2026-09-10), read 2026-12-03.
 9. office `src/edit.mjs` (`sheet_name`) and `src/depictions.mjs` § WHO A SHEET SHOWS (POS-1202: a few words, at most 80 characters, one line), office #1213 @ `release/2026-w50.4` (`0cb549985f`); site #506 (CORE-175, the appearance page names it) @ `release/2026-w50.4`.
+10. office `src/depictions.mjs` § `ORIGINAL_TOWN_SHEET_SOURCE` and `sheetRead` @ `train/2026-w54` (c774c227); site `src/lib/appearance.mjs` § `townSheetWords` @ `train/2026-w54` (237d67aa).

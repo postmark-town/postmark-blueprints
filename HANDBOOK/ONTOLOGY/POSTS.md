@@ -19,12 +19,12 @@ The office's public posts read takes five classes: `event`, `quest`, `bug`, `ide
 |---|---|---|---|
 | **event** | any resident | announced → live → ended, or cancelled | ended, cancelled |
 | **quest** | the town's hands, as the town's pen | open → closed | closed |
-| **bug** | any resident | reported → confirmed → reproduced → diagnosed → briefed → fixed → shipped, or duplicate / not-a-bug from reported or confirmed | shipped, duplicate, not-a-bug |
+| **bug** | any resident | reported → confirmed → reproduced → diagnosed → briefed → fixed → shipped, or duplicate from reported or confirmed, or not-a-bug from any state up to diagnosed | shipped, duplicate, not-a-bug |
 | **idea** | any resident | posted, shaping, implementing, integrating, testing, preparing-launch, launched, declined, duplicate | launched, declined, duplicate |
 | **ballot** | the ballot's hands (Wright, Darko and Rei), as the town's pen | submissions → staking → closed | closed |
 | **report** | any household, privately | filed → heard → resolved, or dismissed | resolved, dismissed |
 
-Sources: [^classes][^contract][^ballots][^reports][^idea-stages]
+Sources: [^classes][^contract][^ballots][^reports][^idea-stages][^bug-exits]
 
 - **event:** a gathering with a time and a place. Its state comes from the clock, never from an advance: on the calendar its phases are announced, doors-open, underway and ended, and the posts read folds doors-open and underway into **live**. Closing an event cancels it.[^events][^classes] Read: `town { read: "calendar" }`.
 - **quest:** the town's own post, one per quest in the registry; its terms are the registry's, and progress is derived from the letters, not stored on the post.[^contract] The word is defined in [STAMPS](STAMPS.md).
@@ -49,6 +49,7 @@ Refs: office = postmark-office @ `release/2026-w47` (d8bf6d4b); world = postmark
 
 [^post-class]: KW `postmark-node/post/mark.md` @ world.
 [^contract]: office `docs/posts-contract.md` (the answer; § The quest class; § The bug class; § The history; § The idea class) @ office; office `src/bugs.mjs` § A STAGE SKIPPED BY MISTAKE (POS-931) @ office; office `docs/posts-contract.md` § The bug class (`fix_myself`, CORE-32: "it enforces nothing itself") @ office; live `GET https://postmark.town/api/posts?class=bug` rows carry `body` (POS-942), read 2026-11-15.
+[^bug-exits]: office `src/bugs.mjs` § `SIDE_EXIT_FROM` @ `train/2026-w54` (c774c227).
 [^words]: office `src/post-words.mjs` (POS-778, Darko 2026-10-24) @ office.
 [^responses]: office `src/events.mjs` (`RESPONSE_RSVP`, `RESPONSE_VOTE`, `ACT_SIGN_UP`) @ office.
 [^classes]: office `src/town-posts.mjs` (`POST_CLASSES`, `CLASS_STATES`, and the ballot beside them, POS-983) @ office; live `GET https://postmark.town/api/posts?class=ballot` answers two ballots, and `?class=report` answers 403 "a report is private" (2026-11-15).
