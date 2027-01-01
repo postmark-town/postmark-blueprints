@@ -312,8 +312,8 @@ and from her to the founders.
 (welcomed, neutral and opposed; the town's declared word),
 [`LOGOS/tiers.md`](https://github.com/postmark-town/postmark-world/blob/main/LOGOS/tiers.md)
 and [`LOGOS/edit-law.md`](https://github.com/postmark-town/postmark-world/blob/main/LOGOS/edit-law.md);
-NOMOS II.2.2; and § Parcels, § Stances and § Regions above. Ruled for this
-page: Darko, 2026-11-17 (the town's own places, and the polite first ask).
+and § Parcels, § Stances and § Regions above. Ruled for this page:
+Darko, 2026-11-17 (the town's own places, and the polite first ask).
 
 ## The membrane
 
