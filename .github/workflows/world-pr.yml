@@ -1,0 +1,61 @@
+# Linear hears of the World's pull requests from here.
+# Started by hand or by our watcher, with a number and what happened; the repository is fixed below. It reads that pull request
+# from GitHub, writes it as GitHub's own event, and gives it to the handler every repository of ours uses. It never checks out
+# or runs anything of the World's. Red means: the handler couldn't act, or the done line needs fixing.
+name: world-pr
+run-name: "World #${{ inputs.number }}: ${{ inputs.happened }}"
+on:
+  workflow_dispatch:
+    inputs:
+      number:
+        description: the pull request's number
+        type: string
+        required: true
+      happened:
+        description: what happened to it
+        type: choice
+        required: true
+        options: [opened, ready_for_review, converted_to_draft, edited, merged]
+concurrency:
+  group: world-pr-${{ inputs.number }}-${{ inputs.happened == 'edited' && 'check' || 'move' }}
+  cancel-in-progress: false
+permissions:
+  contents: read
+jobs:
+  linear:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      WORLD: postmark-town/postmark-world
+      LIVE: "0" # 1 acts on Linear; anything else only says what it would do
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with: # the handler, pinned by commit: the two lines to change when it moves
+          repository: postmark-town/postmark-linear
+          ref: 741437320598a805c5dce57f508b69cf37a811d0
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: 22
+      - name: read the pull request
+        id: read
+        env:
+          NUMBER: ${{ inputs.number }}
+          HAPPENED: ${{ inputs.happened }}
+          GITHUB_TOKEN: ${{ github.token }}
+        run: node event-from-pr.mjs --repo "$WORLD" --pr "$NUMBER" --happened "$HAPPENED" --out "$RUNNER_TEMP/event.json"
+      - name: linear
+        id: linear
+        if: steps.read.outputs.go == 'true'
+        env:
+          LINEAR_APP: ${{ secrets.LINEAR_HANDLER_APP }}
+          HANDLER_DRY: ${{ env.LIVE == '1' && '0' || '1' }}
+          GITHUB_TOKEN: ${{ github.token }}
+        run: node handler.mjs "$RUNNER_TEMP/event.json"
+      - name: done line
+        if: steps.linear.outputs.check_ok == 'false'
+        env:
+          SUMMARY: ${{ steps.linear.outputs.check_summary }}
+        run: |
+          echo "$SUMMARY"
+          exit 1
