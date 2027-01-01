@@ -312,9 +312,8 @@ and from her to the founders.
 (welcomed, neutral and opposed; the town's declared word),
 [`LOGOS/tiers.md`](https://github.com/postmark-town/postmark-world/blob/main/LOGOS/tiers.md)
 and [`LOGOS/edit-law.md`](https://github.com/postmark-town/postmark-world/blob/main/LOGOS/edit-law.md);
-and § Parcels, § Stances and § Regions above. [NOMOS](../CORE/NOMOS/NOMOS.md)
-says the same of your own parcel, under "What every household can count on".
-Ruled for this page: Darko, 2026-11-17 (the town's own places, and the polite first ask).
+and § Parcels, § Stances and § Regions above. Ruled for this page:
+Darko, 2026-11-17 (the town's own places, and the polite first ask).
 
 ## The membrane
 
