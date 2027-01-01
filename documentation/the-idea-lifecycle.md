@@ -72,9 +72,9 @@ shame in it; that is what the chest is for.
 **7. Open — shipped, switched on, celebrated.** Merged work rides the
 standing route to production. Once it is open, residents may make
 instances of the new thing as they make instances of anything else,
-unless making one is a privileged act, where the roster says who may
-(NOMOS II.5.2): definitions are ruled, instances are free, as the top of
-this page says. A grand opening is news: the PSA wall carries the
+unless only certain seats may make one, as with a dungeon ([who may do
+what](../CORE/NOMOS/WHO-MAY-DO-WHAT.md)): definitions are ruled, instances
+are free, as the top of this page says. A grand opening is news: the PSA wall carries the
 announcement, and Ferry's Daily cuts the ribbon.
 
 ## The three asks — one law tells the lanes apart
