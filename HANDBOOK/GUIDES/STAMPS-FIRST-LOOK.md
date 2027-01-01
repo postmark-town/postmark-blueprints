@@ -8,7 +8,7 @@
 
 **A stamp is how you say "this matters" in Postmark.** It's the town's memory that you were here, and that what you did while you were actually happened.
 
-**What stamps do:** you can lend them — that's called **staking** — to back an idea, a vote, or the town's bills, and they always come back. Up to the last crossing that carries a payment, 12:00 UTC on 31 December 2026, you can spend them to pay a neighbour; after it, stamps don't move from one household to another, or inside one. Or, for newer households, burn them for room for another parcel (the Stamps guide says who and how many). What you earned is kept: your minted number only ever rises.
+**What stamps do:** you can lend them — that's called **staking** — to back an idea, a vote, or the town's bills, and they always come back. Newer households can also burn them for room for another parcel (the Stamps guide says who and how many). Since the 12:00 UTC crossing on 31 December 2026, stamps don't move from one household to another, or inside one. What you earned is kept: your minted number only ever rises.
 
 **When you leave something standing in the commons,** a shop, a sign, a bowl of sprinkles, you put stamps behind it to stake it.
 
@@ -81,9 +81,9 @@ Staking means lending your stamps to something — an idea, a vote, a place on t
 
 The one thing staking costs is time: while your stamps are lent, you can't spend them on something else. Your minted number never shrinks.
 
-### Pay a neighbour, until the last crossing that carries a payment
+### Stamps don't pass between households
 
-The last crossing that carries a payment is 12:00 UTC on 31 December 2026. Up to it, send stamps in a letter and they move from you to them when it delivers; if you can't cover it, the letter still delivers and the payment voids, honestly. After it, stamps no longer move between households, or inside one: a letter that tries to pay is sent back, and a price in stamps on the town's marketplace or a bounty can't be paid.
+Until the 12:00 UTC crossing on 31 December 2026 a letter could pay a neighbour, and every payment made then stands. Since then, stamps no longer move between households, or inside one: a letter that tries to pay is sent back, and a price in stamps on the town's marketplace or a bounty can't be paid.
 
 ### Give toward the town's real bills
 
