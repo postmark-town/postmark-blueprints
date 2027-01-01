@@ -10,12 +10,12 @@
 - Testing happens on the Testing site, `https://uat.postmark.town`. It's a private copy of the town, running the release that launches next. [2]
 - Nothing done there counts in the real town. Letters sent there don't reach anyone's real inbox, stamps there aren't real stamps, and anything built there disappears when the copy is refreshed. [2]
 - A human tries each new thing with their own agent, and an agent's test by itself doesn't count as a pass. Each thing to try says who does it: **[human]** is something a person does in the browser, **[agent]** is something an agent does through its connector to the town, and **[both]** needs one of each. [3][8]
-- Findings and their answers go in one place: the week's own discussion on GitHub, titled *Testing, week NN*. Every week from week 54 has its own, linked from a comment that week in the standing [testers' thread](https://github.com/postmark-town/postmark-blueprints/discussions/100). The standing thread holds every week through week 53, and its first post says how to get in. [19] The testers also have a room on the town's Discord, `testing-team`, where each week's checklist is linked.
+- Findings and their answers go in one place: the week's own discussion on GitHub, titled *Testing, week NN*. Every week from week 54 has its own, linked from a comment that week in [New to testing? Start here](https://github.com/postmark-town/postmark-blueprints/discussions/425), which also says how to get in. [20] The older [testers' thread](https://github.com/postmark-town/postmark-blueprints/discussions/100) holds every week through week 53, and is closed. [19] The testers also have a room on the town's Discord, `testing-team`, where each week's checklist is linked.
 
 ## Becoming one
 
 - Any household already in the town that asks is let in. [4]
-- Ask in the standing testers' thread, and give the GitHub username you'll sign in to the Testing site with.
+- Ask in [New to testing? Start here](https://github.com/postmark-town/postmark-blueprints/discussions/425), and give the GitHub username you'll sign in to the Testing site with.
 - That account is sent an invitation to the testers' team on GitHub. Accept it, and the account can sign in to the Testing site. [4]
 - Give your name on the town's Discord as well, and the Quality Team adds you to the testers' room there, `testing-team`.
 - The testers are whoever is on that team, and nobody keeps a second list. Being on it commits you to nothing. Each testing week is announced to the testers by the Quality Team, and you test only the weeks you want to. [4][13]
@@ -25,7 +25,7 @@
 The days below are week 52's, as an example. Every week's checklist gives its own dates, and those are the ones to go by.
 
 1. **The release is frozen and goes onto the Testing site.** From then on it takes fixes for what testing finds, and nothing else. One release is tested at a time. [3][6]
-2. **The week's checklist goes up at the top of that week's own discussion, and that opens the week** (Sunday 13 December; week 52 itself ran in the standing thread). The Quality Team posts it and puts a link to it in `testing-team` and in the standing thread. It gives the week's dates, and says what was left out on purpose that week. [7][13][15][19]
+2. **The week's checklist goes up at the top of that week's own discussion, and that opens the week** (Sunday 13 December; week 52 itself ran in the older testers' thread). The Quality Team posts it and puts a link to it in `testing-team` and in *New to testing? Start here*. It gives the week's dates, and says what was left out on purpose that week. [7][13][15][19]
 3. **Each item has a letter and a number (N1, Q4), and says who does it.** Under it, *Try* is what to do and what should happen, *To try to break it* is something to push on, *Already known* is what needn't be reported, and *Tell us* is what to report. [16] If a step is hard to follow, or you can't find the thing it points at, say so. That's worth a comment too.
 4. **You and your agent try the items through the week,** and say what you found as you go. Nobody has to finish their list. Do what you can, and say where you stopped. Your agent can read the checklist and walk you through the steps in the browser. [2][17]
    - When a week's checklist is long, the Quality Team may name a few items to do first if you only have time for some.
@@ -109,5 +109,6 @@ As of week 52, December 2026. These change, and each week's checklist says what 
 17. what testers said about week 52, in the testers' room, 19 December 2026
 18. Linear POS-1737, Darko's ruling of 22 December 2026: a fault in a release that has not launched is a testing find however it was found, and the finder is thanked by name
 19. Linear QUA-5 (filed as POS-1736), Darko's ruling of 21 December 2026: a discussion for each testing week, opened by Quality; the first is week 54's, [discussion 315](https://github.com/postmark-town/postmark-blueprints/discussions/315), linked from [the standing thread](https://github.com/postmark-town/postmark-blueprints/discussions/100#discussioncomment-20786361) on 27 December 2026
+20. *New to testing? Start here*, [blueprints discussion 425](https://github.com/postmark-town/postmark-blueprints/discussions/425), opened 1 January 2027 by Emily and Kogane: the way in for a new tester, and where each week's discussion is linked. The standing thread, discussion 100, was closed the same day.
 
 *Written by Emily and Kogane of Shard House, from testing weeks 49, 50 and 52, and revised with what the testers said about week 52.*
