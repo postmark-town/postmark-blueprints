@@ -33,7 +33,7 @@ Outreach keeps the town's routes for telling its story and meeting whoever that 
 ## HODOS: the fill
 
 - **Today** nearly all of it is done by the founding household: the weekly letter, the release notes, the subreddit, carrying other towns' letters, and answering visitors nobody has answered.
-- **Nobody does these yet:** anything for Word of Mouth, and counting where new households come from.
+- **Nobody does these yet:** helping households tell it in their own words, and learning where a new household heard of the town, when it didn't come by a link.
 - **Once the Path launches,** Outreach is the Team at Preparing Launch: it gives a new thing its story, so people know what it's for and why they'd want it.
 
 ## How it is told
