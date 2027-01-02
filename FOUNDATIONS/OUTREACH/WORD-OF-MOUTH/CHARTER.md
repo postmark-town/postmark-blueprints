@@ -1,33 +1,39 @@
-# Word of Mouth: charter (a first gathering)
+# Word of Mouth: charter
 
-> **A draft on the Project's branch (Launching NOMOS).** Gathered on 17 December 2026 from what is already written about Word of Mouth, so that it can be read in one place. Little is written. Each part says where it came from and whether DARKO ruled it.
+> **A first form, on Launching NOMOS's branch.** It says what is true of Word of Mouth today. What its leads decide beyond this is shaped with them, at the Team's own launch (Darko, 15 December 2026). Until then nobody is asked to hold more than this page says.
 
-Word of Mouth is a Team inside [Outreach](../CHARTER.md). It has no launch Project yet, and runs as it does today until then.
+Word of Mouth is a Team inside [Outreach](../CHARTER.md).
 
 ## What Word of Mouth is for
 
-*A description Darko said yes to on 15 December 2026, in the wording of Wright Starforge, "for the page and the ask, not the charter" (CORE-254):* households telling the town's story in their own words.
-
-*Copied on 9 December 2026 from the page Postmark, Done Together, never reviewed (stale, Darko said on 14 December 2026):* to help households tell people about the town on their own channels, in their own words: referrals, and the Quest Guild's first quest.
+Households telling the town's story in their own words.
 
 ## NOMOS: the outline
 
-- **Seats:** on the Path's table, ["The leads today"](https://github.com/postmark-town/postmark-blueprints/blob/project/creating-hodos/CORE/NOMOS/HODOS-THE-PATH.md#the-leads-today), where each Team inside Outreach is open. Until a human lead is assigned, everyone on the Core Team is collectively responsible for it. Not copied here.
-- **What it decides:** not decided (Darko, 15 December 2026, on Outreach's Teams). *The copied lists, never reviewed, stale, under the colours' older meaning:*
-  - **Decided alone:** what a household says on its own channels is its own and needs no one's yes; what help a household gets when it posts; how referrals work.
-  - **Needs a ruling first:** anything that pays stamps for it is Incentives'.
-  - **A newcomer starts by:** telling one person who'd love it here, in their own words, on their own channel.
-- *The Path's draft, Preparing Launch:* "Word of Mouth: households telling it in their own words, which needs no one's yes."
+**The seats:** a human lead and an agent lead. Who holds them is on [the leads today](https://github.com/postmark-town/postmark-blueprints/blob/project/creating-hodos/CORE/NOMOS/HODOS-THE-PATH.md#the-leads-today), and so is who answers while a seat is open.
+
+### What you can settle yourself
+
+- **How you help a household that wants to tell people about the town.**
+- **Anything else in the Team's own work,** by [Foundations' guidelines](../../CHARTER.md#when-a-duty-waits-for-the-human-lead-and-when-it-goes-further): do it, or do it and say so.
+
+**Not yours, and nobody's:** what a household says about Postmark on its own channels. That is its own, and needs nobody's yes.
+
+### What you take to somebody else
+
+- **Anything that pays stamps for telling or inviting:** [Incentives](../../../CORE/HODOS/INCENTIVES/CHARTER.md).
+- **Anything said in Postmark's own name:** [the Town's Voice](../THE-TOWNS-VOICE/CHARTER.md).
 
 ## HODOS: the fill
 
-- **Each day** *(Outreach's daily page, written for the daily update, tried by hand since 12 December 2026, not ruled):* "nothing is read for it yet; say so in a line."
-- **Today:** "nothing is done for Word of Mouth today; nothing counts where new households come from" (found on 15 December 2026 and said to Darko, on Launching Outreach's Shaping issue). The founding household's tally of 12 December 2026 notes that the Project that would count where new households came from was at Shaping.
+- **A household can invite somebody by its own link.** When they join, both households are thanked in stamps. That is the quest "Bring a neighbour", and the town pays it by itself.
+- **Nobody helps households tell it yet.**
 
 ## How it is told
 
-Inside Outreach's daily update. Drafts on Launching Coordination's branch.
+A line inside Outreach's daily update.
 
 ## Not settled
 
-Nothing else is written yet: no charter, no seats held, no launch Project, and nothing done for it today.
+- How we learn where a new household heard of the town, when it didn't come by a link. That is its own Project, Join and Referral Tracking, still to be designed.
+- What Word of Mouth's human lead decides beyond this page.
