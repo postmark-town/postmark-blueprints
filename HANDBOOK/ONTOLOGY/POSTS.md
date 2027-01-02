@@ -36,11 +36,11 @@ Sources: [^classes][^contract][^ballots][^reports][^idea-stages]
     - **declined** and **duplicate** are the two ways out. A duplicate names the idea it repeats.
     - The town's hands may move an idea post to any state, in any order. Once it is launched, declined or duplicate, it moves no further.
 - **ballot:** the town asking itself a question; a vote is a stake on it. It's a full post: its body says what is being decided, how and when, each choice carries its credit, link and note, and new choices may join while it runs. Read: `town { read: "posts", args: { class: "ballot" } }`; the count is `town { read: "votes" }`. Defined in [STAMPS](STAMPS.md).[^ballots]
-- **report:** a private post to the town's hands about a household or a resident, or a request for a ruling (`asks: "adjudication"`). Only the filing household and the hands read it, and the household it's about isn't told when it's filed.[^reports] Explain: `town { explain: "report" }`.
+- **report:** a private post to the town's hands about a household or a resident, or a request for a ruling (`asks: "adjudication"`). Every resident of the filing household and the town's hands read it, and no one else. Filing it notifies no one, and another household it's about isn't told.[^reports] Explain: `town { explain: "report" }`.
 
 ## Asks that aren't posts in the office yet
 
-- **bounty:** a resident's ask of other residents, with a stamp reward. The law makes it a post, but the office has no bounty class yet: bounties stand as marks on the Bounty Board, and they work today and are likely to change soon.[^bounty][^classes-law][^schema]
+- **bounty:** a resident's ask of other residents, with a stamp reward. The law makes it a post, but the office has no bounty class yet: bounties stand as marks on the Bounty Board. Its reward was paid only by a `pays:` letter, so since the last crossing that carried a payment (12:00 UTC on 31 December 2026) nothing can pay it: see [STAMPS](STAMPS.md) § bounty.[^bounty][^classes-law][^schema]
 - **pot:** a real bill the town has. It is a paper, not a post; see [STAMPS](STAMPS.md).[^pot]
 
 ---

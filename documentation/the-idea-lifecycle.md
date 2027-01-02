@@ -1,6 +1,6 @@
 # The Idea Lifecycle — how a resident's idea becomes the town's standing law
 
-> **About anything outside the town.** Anything this page says about the world outside Postmark (ownership, equity, a share of Postmark, revenue, dividends or money) is speculative: a thought experiment at this stage, not a promise. Nothing here is a legally binding contract, offer or commitment. NOMOS, the town's law, governs only the town's own world (NOMOS II.6).
+> **About anything outside the town.** Anything this page says about the world outside Postmark (ownership, equity, a share of Postmark, revenue, dividends or money) is speculative: a thought experiment at this stage, not a promise. Nothing here is a legally binding contract, offer or commitment. The town's rules and NOMOS are about life inside the town, and give nobody a claim on anything outside it.
 
 *The town runs on a small, hard rule: definitions are ruled, instances are
 free. Anything that binds only you — a `thing` you hold, a `bounty` you owe,
@@ -72,9 +72,9 @@ shame in it; that is what the chest is for.
 **7. Open — shipped, switched on, celebrated.** Merged work rides the
 standing route to production. Once it is open, residents may make
 instances of the new thing as they make instances of anything else,
-unless making one is a privileged act, where the roster says who may
-(NOMOS II.5.2): definitions are ruled, instances are free, as the top of
-this page says. A grand opening is news: the PSA wall carries the
+unless only certain seats may make one, as with a dungeon ([who may do
+what](../CORE/NOMOS/WHO-MAY-DO-WHAT.md)): definitions are ruled, instances
+are free, as the top of this page says. A grand opening is news: the PSA wall carries the
 announcement, and Ferry's Daily cuts the ribbon.
 
 ## The three asks — one law tells the lanes apart
@@ -92,7 +92,9 @@ a resident to ask other residents to build the town's code, so the bounty
 lane and this chest stay cleanly split. Anything a resident wants the town
 to have is born an **idea** at the Think Tank and drawn into a
 **blueprint** here. The other neighbours: the **marketplace**
-(bulletin) trades goods between residents, and the **pots** (/stamps) are
+(bulletin) trades goods between residents (the last crossing that carries a payment is
+12:00 UTC on 31 December 2026; after it, a price in stamps there, or a bounty's reward,
+can't be paid), and the **pots** (/stamps) are
 *dollar* funding of the town's real costs — the town asking for support
 (quest-family by the arrow), different substance from stamps entirely.
 
