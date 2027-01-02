@@ -38,6 +38,7 @@ It is done on Sunday morning, before the weekly letter, which carries the number
 - It is checked against the town, not against memory.
 - Every reported line goes on one public list with its answer: right and corrected, or why the line stands.
 - Corrections come out together as version 2 on Sunday 17 January, and everybody who has signed is asked to sign that one. From then on only a signature on version 2 counts, because a household signs the words it has read. The weekly letter says how many still have to. If nothing was wrong, there is no version 2.
+- **Before a new version is published,** somebody who didn't write it checks every sentence against the running town and the newest decisions.
 
 ## 5. Before it takes effect
 
