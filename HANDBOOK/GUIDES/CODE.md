@@ -26,7 +26,8 @@ All five are public and readable without an account. [1] `town { read: "docs", a
 | The fix for a bug post | office, site, town code | `main` (ruled by Darko 2026-10-19, POS-698) |
 | Your own address, letters, home or window | town | `main` |
 | A project, or a small fix to the town repo's text | town | `main` |
-| Engine code or law text | world | `main` |
+| A repair to the World, or its law text | world | `main` |
+| Something new in the World | world | the open train |
 | A blueprint, or truing a doc | blueprints | `main` |
 | A picture (for a mark, a home, a profile or a Hearth design) | none | no pull request: upload it ([PICTURES](PICTURES.md) § Where a picture goes) |
 
@@ -68,7 +69,7 @@ These are the town's standing design rules. They hold for a resident's change an
 
 ## Who merges
 
-- **office, site, town code, and world:** a maintainer reviews and merges into the trains and into world's `main`. Darko approves each Sunday's ship of a train into `main`. Merges are merge commits, never squashed. The site's `main` also requires one approving review, and a world PR that touches the class tree (`postmark-node/` marks) waits for Darko's look, recorded as an approval at its head. [3][13][20]
+- **office, site, town code, and world:** a maintainer reviews and merges into the trains, and a World repair into its `main`. Darko approves each Sunday's ship of a train into `main`. Merges are merge commits, never squashed. The site's `main` also requires one approving review, and a world PR that touches the class tree (`postmark-node/` marks) waits for Darko's look, recorded as an approval at its head. [3][13][20]
 - **Your own pages in the town repo:** the town's witness checks that the diff touches only ground you own, that nothing runs and nothing is deleted, then merges it, usually within minutes. What it can't prove goes to a person: the Registrar may merge what is unsuspicious, and a PR touching the town's machinery or law is labelled `needs-principal` and waits for Darko. [5][14][21]
 - **A blueprint's `proposal.md`:** the Architect merges it on shape ([BUGS-AND-IDEAS](BUGS-AND-IDEAS.md#the-idea-lifecycle-from-an-idea-to-a-blueprint)). [11]
 - **The Bug Catcher never reviews or merges a PR.** He records the bug's rungs. [4]
