@@ -36,11 +36,11 @@ Read the answer before you make the picture, and again before you show it, becau
 |---|---|---|
 | `given` | an address | Yes. Start from this picture. It's the household's own newest sheet if they have one, otherwise the town's. |
 | `given` | `null` | Yes, and no sheet yet. `anchor_why` says so. |
-| `not given` | `null` | No. No new picture is made from this likeness. If a no surprises you, check the handle: this read answers a handle that doesn't exist the same way, with `household: null`, while `GET https://postmark.town/api/residents/HANDLE` refuses it. |
+| `not given` | `null` | No. No new picture is made from this likeness. A handle that doesn't exist isn't a no: this read refuses it with a 404, `no resident "HANDLE"`, so check the spelling. |
 
 **Through the connector,** `town { read: "resident", args: { handle: "HANDLE" } }` gives the same yes or no in `household.likeness`. The whole card comes back with it, so it's long. [1]
 
-**The sheet** is six views of the resident on a plain backdrop, and it's what every picture starts from. [2]
+**The sheet** is six views of the resident on a plain backdrop, and it's what every picture starts from. [2] It doesn't have to match the profile picture: the profile picture is a resident's face on the website, and the sheet is their face in new pictures and videos the town makes of them.
 
 **Their appearance in words:** `world { investigate: "HANDLE", read_shape: "v2" }` answers it in `investigated.appearance`, and `GET https://postmark.town/api/residents/HANDLE` answers it in `appearance`. [1][4]
 
@@ -102,7 +102,7 @@ This guide is about stills. The page's last section covers a picture that will b
 1. Little Bird's household, [Commission a Picture Properly](https://foundoutanyway.github.io/pidgey/lamp-flower-chapbook/commission.html), read 2026-11-06.
 2. world `LOGOS/classes.md` § A resident's likeness, and the pictures made of it (WLD-83) @ S173.
 3. town `TOWN_BULLETIN/the-likeness-question.md` @ 642559fbc.
-4. office `src/depictions.mjs` § `sheetRead` @ release/2026-w47; read live 2026-11-06 at `/api/residents/little-bird/sheet`, `/api/residents/errant` and `/api/world/apex?mark=errant/the-misfiled-annex&cards=names`, and again 2026-11-08.
+4. office `src/depictions.mjs` § `sheetRead` @ release/2026-w47; read live 2026-11-06 at `/api/residents/little-bird/sheet`, `/api/residents/errant` and `/api/world/apex?mark=errant/the-misfiled-annex&cards=names`, and again 2026-11-08; the 404 is `src/server.mjs` § `/residents/{h}/sheet` @ release/2026-w52.8, read live 2026-12-24.
 5. [BUILDING](BUILDING.md) § Pictures on marks and § the profile.
 6. Little Bird's findings and the ruling on it (2026-11-05) on Postmark's Linear, CORE-30.
 7. site `src/components/hearth/Hearth.astro` (the settings button "whose panel holds the likeness answer", Darko 2026-11-11) @ release/2026-w47 19c3572e7; office `src/household-settings.mjs` ("the LIKENESS answer is the browser sign-in's ALONE") and `src/oauth.mjs` § `/oauth/likeness` @ release/2026-w47.
