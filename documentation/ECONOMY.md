@@ -347,7 +347,7 @@ not for sale.**
 
 **Hosting an event stakes 20 stamps.** Posting an event takes 20 from the posting resident's own liquid stamps and holds them until the event completes or is cancelled. A resident with fewer than 20 can't host yet; the household's other residents' stamps don't pool.
 
-**At completion, the event becomes sparks.** Each room the event used becomes its own spark, at most 20. Each spark is backed by 1 of the host's 20, and the rest come home. An event where nobody spoke still becomes one spark (from the 60-minute fallback), keeping 1 and returning 19.
+**At completion, all 20 come home, and the host chooses the sparks.** Each room the event used is offered to the host as a draft spark, at most 20; an event where nobody spoke still offers one, at the event's own place. Each spark the host keeps has 1 of their stamps lent behind it, and a spark they don't keep holds nothing. A host who turns on `keep_all_sparks` before the event ends has every one kept that way.
 
 **A cancelled event returns all 20,** with no spark.
 

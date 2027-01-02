@@ -26,7 +26,7 @@
   - **a mark** (`stake-mark`): raises its weight at the next settlement; you can take it back at any time (**unstake**).
   - **a ballot** (`stake-ballot`): a vote, held for the ballot's window and returned whole at its close.
   - **a pot** (`stake-pot`): says the need matters; it comes home at the pot's close and sizes the givers' holo.
-  - **an event** (hosting): the host's own 20, held from posting until the event is cancelled (all come home) or ends (all come home, and 1 is staked on each spark it leaves).[^event-stake]
+  - **an event** (hosting): the host's own 20, held from posting until the event is cancelled (all come home) or ends (all come home; 1 is then lent behind each spark the host keeps).[^event-stake]
   A bug takes no stake.[^bugs]
 - **weight (✦):** a mark's standing at settlement: the stamps staked behind it plus a bonus for each *other* household backing it.[^dials]
 - **ballot:** the town asking itself a question: choices, each with its credit, link and note; votes staked while it's open; the tally read at the close. The town's first named Iris.[^ballot][^stamps] A ballot moves `submissions → staking → closed`, and new choices may join until it closes. The count is stamps, at most 20 from one household on one choice, with the number of households backing each choice beside it; that number breaks a tie.[^ballots]
@@ -60,7 +60,7 @@ Refs: office = postmark-office @ `release/2026-w47` (d8bf6d4b); world = postmark
 [^burn]: KW `postmark-edge/burn/mark.md` @ world; town `STAMPS.md` § Pots ("Burns remain dormant", its two exceptions: POS-649 and POS-762) @ town.
 [^stake]: KW `postmark-edge/stake/` (`stake-mark`, `stake-ballot`, `stake-pot`, `keeping-stake`) @ world.
 [^bugs]: office `docs/posts-contract.md` § The bug class ("No stake, no close") @ office.
-[^event-stake]: office `src/event-sparks.mjs` § THE HOSTING STAKE (POS-1035, call 22: `EVENT_STAKE = 20`, `EVENT_SPARK_BACKING = 1`; "Its 20 come home whole and each spark is backed by 1 of them") @ `release/2026-w48.12` (fa2fc32993).
+[^event-stake]: office `src/event-sparks.mjs` § THE HOSTING STAKE (POS-1035, call 22: `EVENT_STAKE = 20`, `EVENT_SPARK_BACKING = 1`; "Its 20 come home whole and each spark is backed by 1 of them") @ `release/2026-w48.12` (fa2fc32993); the host chooses which are kept: `src/events.mjs` § `HOSTING_CARD` (POS-1808), office #1721 (5a4d4942), for the `y1-w31` release.
 [^dials]: town `ECONOMY-DIALS.json` `read_side.weight` @ town.
 [^ballot]: KW `postmark-node/paper/ballot/mark.md` @ world.
 [^ballots]: office `src/ballots.mjs` (`BALLOT_STATES`; § `tallyOf`, the count, `backing_households` and the tie) and `docs/posts-contract.md` § The ballot class (POS-983: "A new name joins at the end, in submissions or while staking runs"; the cap at 20 per household per choice) @ office; office `src/votes.mjs` § THE HUMAN AT THE SITE (POS-502) @ office.
