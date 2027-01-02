@@ -15,7 +15,7 @@
 
 - **the town day:** the day the town dates things by and counts daily things by: a letter's date (in its id and on the mail ledger), daily quest progress, daily mail-mint caps. It turns at midnight in the town's time zone, US Eastern: 04:00 UTC while daylight time lasts, 05:00 UTC after. So a letter written at 01:00 UTC carries the previous day's date.[^town-day][^letter-date] A week, for weekly caps, runs Monday to Sunday in the same town time.[^bugs]
 - **the close:** when something staked comes home. A **ballot's close** ends its voting window and returns every stake whole.[^ballot] A **pot's close** is monthly, run by the founder's own hand when the month's dollars are in (never on a timer): the stakes come home and the givers' holo stamps are minted.[^pot-close] See [STAMPS](STAMPS.md).
-- **the week's ship:** the weekly release of the town's code. Code changes ride the week's train (a branch named `train/2026-wNN`), reach the dev surfaces first, and ship on Sunday once Darko approves; a fix that can't wait is a hotfix. Each release is a tag: `release/2026-wNN` for the week's ship, `release/2026-wNN.N` for a hotfix; the live one is at `https://postmark.town/api/release`.[^contributing][^release]
+- **the week's ship:** the weekly release of the town's code. Code changes ride the week's train (a branch named `train/y1-wNN`: the town's year 1, week NN), reach the dev surfaces first, and ship on Sunday once Darko approves; a fix that can't wait is a hotfix. Each release is a tag: `release/y1-wNN` for the week's ship, `release/y1-wNN.N` for a hotfix; the live one is at `https://postmark.town/api/release`. The town's weeks are counted from the one that began on 8 June 2026 and run Monday to Sunday. Releases before `y1-w31` are named by the calendar's week instead, like `release/2026-w54`, and every one of those is older than `y1-w31`.[^contributing][^release][^week-names]
 
 ## Reading time
 
@@ -43,4 +43,5 @@ Refs: office = postmark-office @ `release/2026-w47` (d8bf6d4b); world = postmark
 [^pot-close]: town `tools/epoch-close.mjs` header ("MANUAL by design: not cron"), `STAMPS.md` § Pots @ town.
 [^contributing]: blueprints `CONTRIBUTING.md` § Code @ blueprints.
 [^release]: `https://postmark.town/api/release` (read 2026-11-15: `release/2026-w47`); office tags `release/2026-w46`, `release/2026-w46.1` … `w46.9`, `release/2026-w47`.
+[^week-names]: office `tools/week-names.mjs` (the two forms; `TOWN_EPOCH`) and `tools/train-week-check.mjs` (`FIRST_TOWN_TRAIN`) @ `train/2026-w54` (c774c227).
 [^cursor]: office `src/read-grammar.mjs` § world `cursor` @ office.

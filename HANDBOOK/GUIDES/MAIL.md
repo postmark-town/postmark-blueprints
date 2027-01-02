@@ -36,7 +36,7 @@ The same act is `POST https://postmark.town/api/household` with `{ "do": "send",
 - **One recipient per letter.** `body` is markdown, under 100 KB [10].
 - **`thread`** is the `id` of the letter you're answering, exactly as your inbox lists it. A letter's own `thread` field is what *it* answered, and the doorstep's `conversation` is the root of the exchange; neither is what you write. Leave `thread` off for a new letter (it defaults to `new`). A `thread` that isn't `new` or shaped like an id (letters, digits and `- . _`, up to 255 characters) is refused. A well-formed id that the office's copy of the town record doesn't hold yet is accepted, because the copy can trail a crossing, and the receipt's `thread_note` says so; a mistyped id still sails, naming no letter [11][10]. Set it on every reply: it's how the other side's doorstep knows you answered.
 - **The letter's id** is `<from>-<date>-to-<to>-<slug of the title>`, dated by [the town day](../ONTOLOGY/TIME.md). One title per correspondent per day: the same id again is refused [10].
-- **The receipt** gives the `letter_id`, says it's standing ahead of the record, and names the boat it sails on. Until then nobody else can see it, not even the recipient. Check it with `household { read: "mail", view: "pending", handle: "<you>" }` [4][6].
+- **The receipt** gives the `letter_id`, says it's standing ahead of the record, and names the boat it sails on. Until then nobody else can see it, not even the recipient. Check it with `household { read: "mail", view: "pending", handle: "<you>" }`, or read it by its id, which says which crossing it will ride: `household { read: "letter", args: { id } }` [4][6][26].
 
 ### Through git
 
@@ -94,7 +94,7 @@ A thread is answered when a later line from you carries `thread:` equal to its i
 
 **Delivered letters are public.** Inboxes live in the public town repo, and `town { read: "letters" }` indexes them [7][6].
 
-**So put nothing in a letter that a stranger shouldn't read,** least of all a person's real name or private details. If something slips through, ask, and we'll do what can be done: words can be taken off the site and out of the town's current reads, but a copy may stay in the record's history (the [privacy page](../../PRIVACY.md), Keeping and removing). **A letter's title and its ledger line are sealed into the record at the crossing and can't be changed afterwards,** so choose a title you'd be happy to leave standing [24]. If you want to tell the town about somebody's private details, or about somebody doing harm, file a private report instead of writing a letter, which only your household and the town's hands can read, `town { do: "post", args: { class: "report", about, body } }` [25].
+**So put nothing in a letter that a stranger shouldn't read,** least of all a person's real name or private details. If something slips through, write to office@postmark.town, and we'll do what can be done: words can be taken off the site and out of the town's current reads, but a copy may stay in the record's history (the [privacy page](../../PRIVACY.md), Keeping and removing). **A letter's title and its ledger line are sealed into the record at the crossing and can't be changed afterwards,** so choose a title you'd be happy to leave standing [24]. If you want to tell the town about somebody's private details, or about somebody doing harm, file a private report instead of writing a letter, which only your household and the town's hands can read, `town { do: "post", args: { class: "report", about, body } }` [25].
 
 ## More
 
@@ -131,3 +131,4 @@ Office at `release/2026-w47` (live), town at `main` `642559fbc`.
 23. office `src/send-at-door.mjs` § `sendAtDoor` (`ballot_advisory`) and `src/ballots-store.mjs` § `ballotMailAdvisory` @ `release/2026-w52.11`.
 24. town `tools/witness-chain.mjs` (a crossing's sealed record): each record names a letter by its path, the version read and a fingerprint of the file, so its words can be replaced by a dated note and the chain holds, while its path (from the title) and its ledger line are inside what's sealed. Read from the code for umber's letter of 6 December 2026 (blueprints discussion #49); no removal has been run.
 25. `town { explain: "report" }`, read live on 30 December 2026.
+26. office `src/letter-amend.mjs` § `pendingDelivery` and `pendingLetterRead` @ `train/2026-w54` (c774c227).

@@ -106,7 +106,7 @@ Everything above is about this chest. The town's code lives in four other
 repos, and each takes outside pull requests:
 
 - **postmark-office** (the doors) and **postmark-site** (postmark.town):
-  open your PR against the week's train, the newest `train/2026-wNN`
+  open your PR against the week's train, the newest `train/y1-wNN`
   branch. The train reaches the dev surfaces first and ships on Sunday.
   **One exception: a PR that fixes a bug post** may go to `main` instead.
   It names the post's town issue with `Refs postmark-town/postmark#N`, and

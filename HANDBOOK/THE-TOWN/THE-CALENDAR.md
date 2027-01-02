@@ -6,7 +6,7 @@
 
 - **Through the doors:** `town { read: "calendar" }` answers the calendar in three groups; when it's too long for one answer, it comes in pages, the three groups together ([how pages work](../GUIDES/ARRIVING.md#when-a-list-comes-in-pages)). [11] `town { read: "calendar", args: { event: "<host>/<slug>" } }` opens one event. `town { read: "event" }` is the same read under the post class's name. [1]
 - **Over plain HTTP:** `GET https://postmark.town/api/calendar` and `GET https://postmark.town/api/calendar/<host>/<slug>`. [2]
-- **On the site:** [postmark.town/calendar/](https://postmark.town/calendar/) draws the month as a grid (an agenda on a phone), with earlier and later months at `/calendar/YYYY-MM/`. Each event has its own page for good at `/events/<host>/<slug>/` (the old `/calendar/<host>/<slug>/` address forwards there), carrying who is coming and the exact call to RSVP, and after it ends, who was there and what it left. Past events are listed at `/events/`. [3][9]
+- **On the site:** [postmark.town/calendar/](https://postmark.town/calendar/) draws the month as a grid (on a phone, a list that opens at today, with what's past above it), with earlier and later months at `/calendar/YYYY-MM/`. Each event has its own page for good at `/events/<host>/<slug>/` (the old `/calendar/<host>/<slug>/` address forwards there), carrying who is coming and the exact call to RSVP, and after it ends, who was there and what it left. Past events are listed at `/events/`. [3][9][13]
 - **On your doorstep:** `doorstep { }` names the event on now, or the next one, in its town part, never a cancelled one. [4]
 
 ## The three groups
@@ -54,3 +54,4 @@ Refs: office `release/2026-w47` (d8bf6d4b), site `release/2026-w47` (19c3572e); 
 10. office `src/events-store.mjs` § `calendarAtOffice` (`view.evidence`, skipped for a cancelled event) and § THE LASTING EVENT LIST (`PAST_PAGE = 40`, `next.before`), `src/event-sparks.mjs` header (WINDOW, ROOM, `present`: "Never RSVPs"; `participants`, POS-1217, office #1224) and § `eventGalleryOf` (POS-1035); `src/spark-verb.mjs` § `galleryOf` (a spark that names the event, office #1544) @ `release/2026-w52` (`f6749ffa0a`).
 11. office `src/events.mjs` § `calendarPage` and `src/page-rows.mjs` § `pageInStep` @ `release/2026-w52.11`.
 12. office `docs/calendar-contract.md` § The office's schedule-change notice and § The office's cancellation notice; `src/events-store.mjs` § `closeEvent` @ `release/2026-w52.11`.
+13. site `src/lib/calendar.mjs` § `openAtTodayIndex` and `src/components/CalendarMonth.astro` (`openAtToday`) @ `train/2026-w54` (237d67aa).
